@@ -397,17 +397,25 @@ function calc(){
 document.querySelectorAll('#quiz input').forEach(i=>i.addEventListener('input',calc));
 calc();
 
-/* ===== HubSpot Forms API（portal 244117180；TODO: 換 FORM_GUID，README §2） ===== */
-const HS_PORTAL_ID="244117180", HS_FORM_GUID="REPLACE_WITH_FORM_GUID";
+/* ===== HubSpot Forms API（NA2 區域，portal 244117180，表單：對外識別基準表） ===== */
+const HS_PORTAL_ID="244117180", HS_FORM_GUID="84e9041f-af26-4d2a-8551-0455ed6e310b";
+const HS_ENDPOINT=`https://api-na2.hsforms.com/submissions/v3/integration/submit/${HS_PORTAL_ID}/${HS_FORM_GUID}`;
+const DIRECT={email:"email",fullname:"firstname",phone:"phone",company:"company",website:"website"};
+const LABELS={tax_id:"統一編號",brand_name:"品牌名稱",trademark_nos:"商標註冊號",tm_owner:"商標權屬人",patents:"專利",copyright_docs:"著作權歸屬文件",license_contracts:"授權合約",revenue_model:"營收模式",citations:"媒體與佐證",role:"角色",goal:"最想解決的一件事",readiness_self_score:"就緒度自評分數",readiness_gaps:"自評前三缺口",gbaa_share_consent:"同意去識別化分享GBAA"};
 document.getElementById("baselineForm").addEventListener("submit", async function(e){
   e.preventDefault();
-  const f=new FormData(this); const fields=[];
-  for(const [name,value] of f.entries()){ if(String(value).trim()!=="") fields.push({name,value}); }
+  const f=new FormData(this); const fields=[]; const extra=[];
+  for(const [name,value] of f.entries()){
+    const v=String(value).trim(); if(v==="") continue;
+    if(DIRECT[name]) fields.push({name:DIRECT[name],value:v});
+    else extra.push((LABELS[name]||name)+"："+v);
+  }
+  if(extra.length) fields.push({name:"baseline_details",value:extra.join("\n")});
   const payload={fields,context:{pageUri:location.href,pageName:document.title},
     legalConsentOptions:{consent:{consentToProcess:true,text:"同意 BrandOS 營運團隊依隱私權政策處理資料",communications:[{value:true,subscriptionTypeId:999,text:"同意接收電子報與服務通知"}]}}};
   const btn=this.querySelector("button[type=submit]"); btn.disabled=true; btn.textContent="送出中…";
   try{
-    const r=await fetch(`https://api.hsforms.com/submissions/v3/integration/submit/${HS_PORTAL_ID}/${HS_FORM_GUID}`,
+    const r=await fetch(HS_ENDPOINT,
       {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
     if(!r.ok) throw new Error(await r.text());
     document.getElementById("form-msg").style.display="block";
