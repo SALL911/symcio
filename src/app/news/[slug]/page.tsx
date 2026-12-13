@@ -93,6 +93,29 @@ export default function NewsDetailPage({ params }: Props) {
             {entry.summary}
           </p>
 
+          {entry.narrativeMode === "civilization-observation" && (
+            <div className="mt-8 overflow-hidden rounded-2xl border border-[#A9C4B2]/30 bg-[#09170F] text-white">
+              <div className="grid md:grid-cols-[1fr_1.2fr]">
+                <div className="border-b border-[#A9C4B2]/12 p-5 md:border-b-0 md:border-r">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                    全識敘事 · 文明尺度觀測
+                  </p>
+                  <p className="mt-3 text-lg font-semibold leading-relaxed">
+                    {entry.storyQuestion}
+                  </p>
+                </div>
+                <div className="p-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/45">
+                    決策觀測窗
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/72">
+                    {entry.decisionWindow}
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
+
           <div className="mt-12 space-y-12">
             {entry.sections.map((s, i) => (
               <section key={i}>

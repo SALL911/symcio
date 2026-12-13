@@ -1,3 +1,5 @@
+import generatedNews from "./generated-news.json";
+
 /**
  * Weekly newsletter content — AI 整理的 ESG / SDG 重點 附 Brand Capital 解讀
  *
@@ -36,9 +38,13 @@ export interface NewsEntry {
   sections: NewsSection[];
   /** Brand Capital 解讀 — Symcio 的觀點段落,獨立於正文。 */
   brandCapitalTake: string[];
+  /** Optional storyline metadata for automated civilization-scale analysis. */
+  narrativeMode?: "civilization-observation";
+  storyQuestion?: string;
+  decisionWindow?: string;
 }
 
-export const NEWS_ENTRIES: NewsEntry[] = [
+export const STATIC_NEWS_ENTRIES: NewsEntry[] = [
   {
     slug: "2026-w22-esg-sdg-ai-governance",
     publishedAt: "2026-05-27",
@@ -82,6 +88,13 @@ export const NEWS_ENTRIES: NewsEntry[] = [
     ],
   },
 ];
+
+export const NEWS_ENTRIES: NewsEntry[] = [
+  ...(generatedNews as NewsEntry[]),
+  ...STATIC_NEWS_ENTRIES,
+].filter((entry, index, entries) =>
+  entries.findIndex((candidate) => candidate.slug === entry.slug) === index
+);
 
 export function findEntry(slug: string): NewsEntry | undefined {
   return NEWS_ENTRIES.find((e) => e.slug === slug);

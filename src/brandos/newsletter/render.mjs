@@ -58,7 +58,7 @@ export function render(i, { footer = "hubspot" } = {}) {
 <tr><td align="center" style="padding:32px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;background:${C.card};border-top:5px solid ${C.green};">
   <tr><td style="padding:28px 32px 8px 32px;font-family:${SANS};">
-    <div style="font-family:${MONO};font-size:12px;letter-spacing:2px;color:${C.gold};">SYMCIO 全識 · 品牌治理雙週刊</div>
+    <div style="font-family:${MONO};font-size:12px;letter-spacing:2px;color:${C.gold};">SYMCIO 全識週報 · BrandOS AI 基礎設施</div>
     <div style="font-size:13px;color:${C.muted};margin-top:4px;">${i.kicker ? esc(i.kicker) : `第 ${esc(i.issueNo)} 期 · ${y} 年 ${Number(m)} 月`}</div>
   </td></tr>
   <tr><td style="padding:12px 32px 20px 32px;font-family:${SANS};">
@@ -74,7 +74,7 @@ export function render(i, { footer = "hubspot" } = {}) {
     <a href="${esc(i.cta.url)}" style="display:inline-block;background:${C.goldSoft};color:${C.ink};font-size:15px;font-weight:bold;text-decoration:none;padding:12px 22px;">${esc(i.cta.button || "了解更多")}</a>
   </td></tr>
   <tr><td style="padding:20px 32px 26px 32px;font-family:${SANS};font-size:12px;line-height:1.7;color:${C.foot};">
-    你收到這封信，是因為你訂閱了 Symcio 品牌治理雙週刊。<br>
+    你收到這封信，是因為你訂閱了 Symcio 全識週報。<br>
     ${footer === "welcome"
       ? `雙週刊在隔週二 09:00 寄出。<br>Symcio 全識（籌備處）· info@symcio.tw<br>
     不想再收到？直接回覆這封信「取消」，我們會把你移出名單。`

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Symcio 品牌治理雙週刊：自動寄送（Resend Broadcasts）
+// Symcio 全識週報：自動寄送（Resend Broadcasts）
 //
 // 為什麼不用 HubSpot 寄：本帳號不是 Marketing Hub Enterprise，HubSpot API 無法寄行銷信。
 // 訂閱入口仍是 symcio.tw/subscribe 的 HubSpot 表單；寄送前把表單訂閱者同步到 Resend。
@@ -25,6 +25,7 @@
 import { readFile, readdir, mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { render, validate } from "./render.mjs";
+import { syncWebArticle, publishGeneratedArticle } from "./sync-web.mjs";
 
 const MODE = process.argv[2] || "send";
 const DRY = String(process.env.DRY_RUN).toLowerCase() === "true";
@@ -195,6 +196,12 @@ async function send() {
   const issue = await loadIssue(date);
   if (!issue) return console.log(`今天（${date}）沒有期數檔，不寄。`);
   if (issue.status !== "ready") return console.log(`issues/${date}.json 的 status 不是 "ready"，不寄。`);
+
+  const web = await syncWebArticle(issue);
+  console.log(`網站文章已生成：/news/${web.article.slug}`);
+  if (String(process.env.AUTO_PUBLISH_WEB).toLowerCase() === "true") {
+    publishGeneratedArticle({ push: true });
+  }
 
   const html = render(issue, { footer: "resend" });
   const name = `Symcio 品牌治理雙週刊 #${issue.issueNo}（${issue.date}）`;
