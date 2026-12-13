@@ -503,12 +503,13 @@ export default function HomePage() {
             從診斷到資本化的完整路徑。左列 ESG,右列 Capital / Sustainable governance,兩條治理軸貫穿四個板塊。
           </p>
 
-          <figure data-reveal-item data-tilt="true" className="motion-card mt-8 overflow-hidden rounded-2xl border border-[#A9C4B2]/30 bg-[#09170F] p-2 shadow-[0_24px_60px_rgba(9,23,15,.12)]">
+          <figure data-reveal-item data-tilt="true" className="stage-map-frame motion-card mt-8 overflow-hidden rounded-xl p-2.5">
+            <div aria-hidden className="stage-map-glow" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/brandos-four-stages.jpg"
               alt="品牌資產升級的四大板塊示意圖"
-              className="h-auto w-full rounded-xl object-contain"
+              className="stage-map-image"
             />
           </figure>
 

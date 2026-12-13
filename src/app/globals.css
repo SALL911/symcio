@@ -104,6 +104,87 @@ a {
   0%, 100% {
     transform: translate3d(0, 0, 0);
   }
+
+  @keyframes stage-sweep {
+    0% {
+      transform: translateX(-130%) skewX(-12deg);
+    }
+    100% {
+      transform: translateX(420%) skewX(-12deg);
+    }
+  }
+
+  @keyframes stage-glow {
+    0%, 100% {
+      opacity: .32;
+    }
+    50% {
+      opacity: .68;
+    }
+  }
+
+  .stage-map-frame {
+    position: relative;
+    isolation: isolate;
+    border: 1px solid rgba(169,196,178,.28);
+    background:
+      linear-gradient(135deg, rgba(169,196,178,.08), transparent 38%),
+      #09170F;
+    box-shadow:
+      inset 0 1px rgba(217,230,222,.06),
+      0 22px 55px rgba(9,23,15,.12);
+  }
+
+  .stage-map-frame::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    z-index: 2;
+    border: 1px solid rgba(169,196,178,.12);
+    border-radius: 10px;
+    pointer-events: none;
+  }
+
+  .stage-map-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 -22%;
+    z-index: 3;
+    width: 18%;
+    background: linear-gradient(90deg, transparent, rgba(217,230,222,.16), transparent);
+    animation: stage-sweep 8s ease-in-out 2.4s infinite;
+    pointer-events: none;
+  }
+
+  .stage-map-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    filter: saturate(.74) contrast(.96) brightness(.98);
+    transition:
+      filter .45s ease,
+      transform .45s cubic-bezier(.22,1,.36,1);
+  }
+
+  .stage-map-frame:hover .stage-map-image {
+    filter: saturate(.92) contrast(1) brightness(1.01);
+    transform: scale(1.012);
+  }
+
+  .stage-map-glow {
+    position: absolute;
+    z-index: -1;
+    right: 7%;
+    bottom: -12%;
+    width: 30%;
+    height: 36%;
+    border-radius: 9999px;
+    background: rgba(169,196,178,.16);
+    filter: blur(42px);
+    animation: stage-glow 5s ease-in-out infinite;
+    pointer-events: none;
+  }
   50% {
     transform: translate3d(-18px, 12px, 0);
   }
@@ -301,6 +382,16 @@ body.has-pointer .visual-cursor {
   .hero-grid,
   .brand-sheen::after {
     animation: none;
+  }
+
+  .stage-map-frame::after,
+  .stage-map-glow {
+    animation: none;
+  }
+
+  .stage-map-frame:hover .stage-map-image {
+    filter: saturate(.74) contrast(.96) brightness(.98);
+    transform: none;
   }
 
   [data-reveal],
