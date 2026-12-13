@@ -164,34 +164,38 @@ export default function HomePage() {
       <Navigation />
 
       {/* Hero — Composio-inspired technical intelligence surface */}
-      <section className="relative isolate overflow-hidden border-b border-white/10 bg-[#0c0f0e] text-white">
+      <section className="relative isolate overflow-hidden border-b border-[#A9C4B2]/10 bg-[#09170F] text-white">
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 opacity-[0.16]"
+          className="absolute inset-0 -z-10 opacity-[0.12]"
           style={{
             backgroundImage:
-              "linear-gradient(rgba(185,246,207,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(185,246,207,.16) 1px, transparent 1px)",
+              "linear-gradient(rgba(169,196,178,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(169,196,178,.18) 1px, transparent 1px)",
             backgroundSize: "64px 64px",
             maskImage: "linear-gradient(to bottom, black, transparent 88%)",
           }}
         />
         <div
           aria-hidden
-          className="absolute left-[58%] top-[-18rem] -z-10 h-[42rem] w-[42rem] rounded-full bg-[#6be59a]/10 blur-[120px]"
+          className="absolute left-[58%] top-[-18rem] -z-10 h-[42rem] w-[42rem] rounded-full bg-[#8FAF99]/10 blur-[120px]"
+        />
+        <div
+          aria-hidden
+          className="absolute bottom-[-22rem] left-[-12rem] -z-10 h-[38rem] w-[38rem] rounded-full border border-[#A9C4B2]/[0.07]"
         />
 
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 lg:min-h-[680px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#b9f6cf]/20 bg-[#b9f6cf]/[0.06] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-[#b9f6cf]">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#b9f6cf] shadow-[0_0_12px_rgba(185,246,207,.8)]" />
+          <div className="hero-copy-enter">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#A9C4B2]/25 bg-[#A9C4B2]/[0.07] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-[#C8D8CE]">
+              <span className="hero-status-dot h-1.5 w-1.5 rounded-full bg-[#A9C4B2]" />
               Symcio · BrandOS
             </div>
             <h1 className="mt-7 max-w-[760px] text-[44px] font-semibold leading-[1.08] tracking-[-0.04em] text-white md:text-[64px]">
               看見品牌在 AI
               <br />
-              <span className="text-[#b9f6cf]">真正被看見的位置</span>
+              <span className="text-[#A9C4B2]">真正被看見的位置</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-[1.7] text-white/68 md:text-xl">
+            <p className="mt-6 max-w-xl text-lg leading-[1.7] text-[#DDE7E1]/75 md:text-xl">
               CMO 還在猜 AI 如何描述你的品牌嗎？
               <br />
               跨四大引擎量化曝光、引用與競品差距，3 分鐘建立品牌可見度基準。
@@ -199,13 +203,13 @@ export default function HomePage() {
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link
                 href="/audit"
-                className="inline-flex h-12 items-center justify-center rounded-md bg-[#b9f6cf] px-6 text-sm font-semibold text-[#0c0f0e] no-underline hover:bg-white"
+                className="group inline-flex h-12 items-center justify-center rounded-md bg-[#A9C4B2] px-6 text-sm font-semibold text-[#09170F] no-underline transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#D9E6DE] hover:shadow-[0_12px_34px_rgba(169,196,178,.18)]"
               >
-                免費品牌 AI 健檢 <span className="ml-2">→</span>
+                免費品牌 AI 健檢 <span className="ml-2 transition-transform duration-300 group-hover:translate-x-1">→</span>
               </Link>
               <Link
                 href="/dashboard"
-                className="inline-flex h-12 items-center justify-center rounded-md border border-white/15 bg-white/[0.04] px-6 text-sm font-semibold text-white no-underline hover:border-[#b9f6cf]/50 hover:text-[#b9f6cf]"
+                className="inline-flex h-12 items-center justify-center rounded-md border border-[#A9C4B2]/20 bg-white/[0.03] px-6 text-sm font-semibold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-[#A9C4B2]/55 hover:bg-[#A9C4B2]/[0.07]"
               >
                 查看能見度排行
               </Link>
@@ -218,17 +222,17 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="relative mx-auto w-full max-w-[520px] lg:max-w-none">
+          <div className="hero-console-enter relative mx-auto w-full max-w-[520px] lg:max-w-none">
             <div
               aria-hidden
-              className="absolute inset-10 rounded-full bg-[#80f2aa]/10 blur-[80px]"
+              className="absolute inset-10 rounded-full bg-[#A9C4B2]/10 blur-[80px]"
             />
-            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#151918] shadow-[0_30px_100px_rgba(0,0,0,.45)]">
-              <div className="flex h-12 items-center justify-between border-b border-white/8 px-5">
+            <div className="hero-console-float relative overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#102018] shadow-[0_30px_100px_rgba(0,0,0,.48)]">
+              <div className="flex h-12 items-center justify-between border-b border-[#A9C4B2]/10 px-5">
                 <div className="flex gap-1.5">
                   <span className="h-2 w-2 rounded-full bg-white/20" />
                   <span className="h-2 w-2 rounded-full bg-white/10" />
-                  <span className="h-2 w-2 rounded-full bg-[#b9f6cf]/40" />
+                  <span className="h-2 w-2 rounded-full bg-[#A9C4B2]/70" />
                 </div>
                 <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
                   Brand Visibility Console
@@ -236,12 +240,12 @@ export default function HomePage() {
               </div>
 
               <div className="grid gap-px bg-white/[0.07] sm:grid-cols-2">
-                <div className="bg-[#111412] p-5">
+                <div className="bg-[#0E1A13] p-5">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                       BCI Score
                     </span>
-                    <span className="rounded-full bg-[#b9f6cf]/10 px-2 py-1 font-mono text-[9px] text-[#b9f6cf]">
+                    <span className="rounded-full bg-[#A9C4B2]/10 px-2 py-1 font-mono text-[9px] text-[#C8D8CE]">
                       LIVE
                     </span>
                   </div>
@@ -249,14 +253,14 @@ export default function HomePage() {
                     <span className="text-6xl font-semibold tracking-[-0.06em] text-white">
                       78
                     </span>
-                    <span className="mb-2 font-mono text-xs text-[#b9f6cf]">▲ 6.4</span>
+                    <span className="mb-2 font-mono text-xs text-[#A9C4B2]">▲ 6.4</span>
                   </div>
                   <div className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/[0.07]">
-                    <div className="h-full w-[78%] rounded-full bg-[#b9f6cf]" />
+                    <div className="h-full w-[78%] rounded-full bg-[#A9C4B2] shadow-[0_0_18px_rgba(169,196,178,.24)]" />
                   </div>
                 </div>
 
-                <div className="bg-[#111412] p-5">
+                <div className="bg-[#0E1A13] p-5">
                   <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                     AI Engines
                   </span>
@@ -275,18 +279,21 @@ export default function HomePage() {
                           </div>
                           <div className="h-1 rounded-full bg-white/[0.07]">
                             <div
-                              className="h-full rounded-full bg-white/55"
-                              style={{ width: `${score}%` }}
+                              className="hero-trend-bar h-full rounded-full bg-[#A9C4B2]/65"
+                              style={{
+                                width: `${score}%`,
+                                animationDelay: `${.55 + Number(score) / 500}s`,
+                              }}
                             />
                           </div>
                         </div>
-                        <span className="text-right font-mono text-[9px] text-[#b9f6cf]">↑</span>
+                        <span className="text-right font-mono text-[9px] text-[#A9C4B2]">↑</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="bg-[#111412] p-5 sm:col-span-2">
+                <div className="bg-[#0E1A13] p-5 sm:col-span-2">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                       Visibility Trend
@@ -297,8 +304,12 @@ export default function HomePage() {
                     {[38, 44, 41, 52, 58, 55, 67, 78].map((height, i) => (
                       <div
                         key={i}
-                        className="flex-1 rounded-t-sm bg-gradient-to-t from-[#6be59a]/20 to-[#b9f6cf]"
-                        style={{ height: `${height}%`, opacity: 0.45 + i * 0.07 }}
+                        className="hero-trend-bar flex-1 rounded-t-sm bg-gradient-to-t from-[#A9C4B2]/15 to-[#A9C4B2]"
+                        style={{
+                          height: `${height}%`,
+                          opacity: 0.42 + i * 0.075,
+                          animationDelay: `${.8 + i * .07}s`,
+                        }}
                       />
                     ))}
                   </div>

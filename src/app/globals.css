@@ -24,6 +24,88 @@ a {
 }
 
 ::selection {
-  background: #B9F6CF;
-  color: #0C0F0E;
+  background: #A9C4B2;
+  color: #07130E;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes console-rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes console-float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes status-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(169, 196, 178, .28);
+  }
+  50% {
+    box-shadow: 0 0 0 7px rgba(169, 196, 178, 0);
+  }
+}
+
+@keyframes bar-rise {
+  from {
+    transform: scaleY(.08);
+    transform-origin: bottom;
+  }
+  to {
+    transform: scaleY(1);
+    transform-origin: bottom;
+  }
+}
+
+.hero-copy-enter {
+  animation: hero-rise .75s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.hero-console-enter {
+  animation: console-rise .9s .12s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.hero-console-float {
+  animation: console-float 7s ease-in-out 1.1s infinite;
+}
+
+.hero-status-dot {
+  animation: status-pulse 2.4s ease-out infinite;
+}
+
+.hero-trend-bar {
+  transform-origin: bottom;
+  animation: bar-rise .7s cubic-bezier(.22, 1, .36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy-enter,
+  .hero-console-enter,
+  .hero-console-float,
+  .hero-status-dot,
+  .hero-trend-bar {
+    animation: none;
+  }
 }

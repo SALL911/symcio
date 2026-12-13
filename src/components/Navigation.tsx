@@ -20,7 +20,7 @@ export function Navigation() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0c0f0e]/95 backdrop-blur-xl">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#09170F]/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link
           href="/"
@@ -50,7 +50,7 @@ export function Navigation() {
             href="https://discord.gg/jGWJr2Sd"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md bg-[#b9f6cf] px-4 py-2 text-sm font-semibold text-[#0c0f0e] no-underline hover:bg-white"
+            className="rounded-md bg-[#A9C4B2] px-4 py-2 text-sm font-semibold text-[#09170F] no-underline transition-colors hover:bg-[#D9E6DE]"
           >
             加入社群
           </a>
@@ -75,7 +75,7 @@ export function Navigation() {
       </div>
 
       {open && (
-        <div className="border-t border-white/10 bg-[#0c0f0e] md:hidden">
+        <div className="border-t border-white/10 bg-[#09170F] md:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3">
             {LINKS.map((l) => (
               <Link
@@ -92,7 +92,7 @@ export function Navigation() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-2 rounded-md bg-[#b9f6cf] px-4 py-3 text-center text-sm font-semibold text-[#0c0f0e] no-underline"
+              className="mt-2 rounded-md bg-[#A9C4B2] px-4 py-3 text-center text-sm font-semibold text-[#09170F] no-underline"
             >
               加入社群
             </a>
