@@ -42,6 +42,9 @@ export interface NewsEntry {
   narrativeMode?: "civilization-observation";
   storyQuestion?: string;
   decisionWindow?: string;
+  universePhase?: string;
+  universeQuestion?: string;
+  audienceLens?: string;
 }
 
 export const STATIC_NEWS_ENTRIES: NewsEntry[] = [

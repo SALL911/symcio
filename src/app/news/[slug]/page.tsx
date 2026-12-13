@@ -116,6 +116,24 @@ export default function NewsDetailPage({ params }: Props) {
             </div>
           )}
 
+          {entry.narrativeMode === "civilization-observation" && entry.universePhase && (
+            <div className="mt-5 grid gap-3 md:grid-cols-2">
+              <div className="rounded-xl border border-[#DCE5DE] bg-[#F8FAF8] p-5">
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#1E4D32]">
+                  品牌宇宙觀位置
+                </p>
+                <p className="mt-2 text-base font-semibold text-[#09170F]">{entry.universePhase}</p>
+                <p className="mt-2 text-sm leading-relaxed text-[#607368]">{entry.universeQuestion}</p>
+              </div>
+              <div className="rounded-xl border border-[#DCE5DE] bg-[#F8FAF8] p-5">
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#1E4D32]">
+                  企業主 × OPC
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-[#607368]">{entry.audienceLens}</p>
+              </div>
+            </div>
+          )}
+
           <div className="mt-12 space-y-12">
             {entry.sections.map((s, i) => (
               <section key={i}>

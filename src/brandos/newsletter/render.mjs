@@ -64,6 +64,11 @@ export function render(i, { footer = "hubspot" } = {}) {
   <tr><td style="padding:12px 32px 20px 32px;font-family:${SANS};">
     <h1 style="margin:0;font-family:${SERIF};font-size:28px;line-height:1.35;color:${C.ink};">${rich(i.headline)}</h1>
     <p style="margin:14px 0 0 0;font-size:15px;line-height:1.8;color:${C.body};">${rich(i.intro)}</p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;border:1px solid ${C.line};">
+      <tr><td style="padding:12px 14px;font-family:${MONO};font-size:10px;letter-spacing:1px;color:${C.green};">
+        訊號觀測　×　制度約束　×　證據分層　×　治理決策
+      </td></tr>
+    </table>
   </td></tr>
   <tr><td style="padding:0 32px;"><div style="border-top:1px solid ${C.line};"></div></td></tr>
   ${sections}
