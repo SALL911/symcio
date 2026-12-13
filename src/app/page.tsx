@@ -164,7 +164,7 @@ export default function HomePage() {
       <Navigation />
 
       {/* Hero — Composio-inspired technical intelligence surface */}
-      <section className="relative isolate overflow-hidden border-b border-[#A9C4B2]/10 bg-[#09170F] text-white">
+      <section data-reveal className="brand-sheen relative isolate overflow-hidden border-b border-[#A9C4B2]/10 bg-[#09170F] text-white">
         <div
           aria-hidden
           className="absolute inset-0 -z-10 opacity-[0.12]"
@@ -227,7 +227,7 @@ export default function HomePage() {
               aria-hidden
               className="absolute inset-10 rounded-full bg-[#A9C4B2]/10 blur-[80px]"
             />
-            <div className="hero-console-float relative overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#102018] shadow-[0_30px_100px_rgba(0,0,0,.48)]">
+            <div className="hero-console-float relative overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#09170F] shadow-[0_30px_100px_rgba(0,0,0,.48)]">
               <div className="flex h-12 items-center justify-between border-b border-[#A9C4B2]/10 px-5">
                 <div className="flex gap-1.5">
                   <span className="h-2 w-2 rounded-full bg-white/20" />
@@ -240,7 +240,7 @@ export default function HomePage() {
               </div>
 
               <div className="grid gap-px bg-white/[0.07] sm:grid-cols-2">
-                <div className="bg-[#0E1A13] p-5">
+                <div className="bg-[#09170F] p-5">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                       BCI Score
@@ -260,7 +260,7 @@ export default function HomePage() {
                   </div>
                 </div>
 
-                <div className="bg-[#0E1A13] p-5">
+                <div className="bg-[#09170F] p-5">
                   <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                     AI Engines
                   </span>
@@ -293,7 +293,7 @@ export default function HomePage() {
                   </div>
                 </div>
 
-                <div className="bg-[#0E1A13] p-5 sm:col-span-2">
+                <div className="bg-[#09170F] p-5 sm:col-span-2">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
                       Visibility Trend
@@ -321,7 +321,7 @@ export default function HomePage() {
       </section>
 
       {/* Four-stage boards */}
-      <section className="border-b border-line">
+      <section data-reveal className="border-b border-line">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
             Brand Capital Upgrade Path
@@ -386,7 +386,7 @@ export default function HomePage() {
       </section>
 
       {/* BCI Formula */}
-      <section className="border-b border-line bg-surface-2">
+      <section data-reveal className="border-b border-line bg-surface-2">
         <div className="mx-auto max-w-5xl px-6 py-20">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
             Brand Capital Index
@@ -451,7 +451,7 @@ export default function HomePage() {
       </section>
 
       {/* Service Flow — 3 Phases */}
-      <section className="border-b border-line">
+      <section data-reveal className="border-b border-line">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
             Service Flow · 三階段服務流程
@@ -524,7 +524,7 @@ export default function HomePage() {
       </section>
 
       {/* AI Visibility Index — Top 8 preview */}
-      <section className="border-b border-line">
+      <section data-reveal className="border-b border-line">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <div className="grid items-center gap-10 md:grid-cols-2 md:gap-14">
             {/* Left — copy */}
@@ -632,7 +632,7 @@ export default function HomePage() {
       </section>
 
       {/* Pricing preview */}
-      <section className="border-b border-line bg-surface-2">
+      <section data-reveal className="border-b border-line bg-surface-2">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
             Pricing
@@ -691,7 +691,7 @@ export default function HomePage() {
       </section>
 
       {/* Community */}
-      <section className="border-b border-line">
+      <section data-reveal className="border-b border-line">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-accent">
             Community
@@ -751,7 +751,7 @@ export default function HomePage() {
       </section>
 
       {/* Policy Research */}
-      <section className="border-b border-line bg-surface-2">
+      <section data-reveal className="border-b border-line bg-surface-2">
         <div className="mx-auto max-w-6xl px-6 py-20">
           <div className="grid items-start gap-10 md:grid-cols-[1.1fr_1fr] md:gap-14">
             <div>
@@ -834,7 +834,7 @@ export default function HomePage() {
       </section>
 
       {/* Newsletter */}
-      <section className="border-b border-line bg-accent text-white">
+      <section data-reveal className="brand-sheen border-b border-[#A9C4B2]/15 bg-[#09170F] text-white">
         <div className="mx-auto max-w-4xl px-6 py-16 text-center">
           <h2 className="text-3xl font-extrabold md:text-4xl">
             BrandOS Weekly
@@ -857,7 +857,7 @@ export default function HomePage() {
             />
             <button
               type="submit"
-              className="rounded-card bg-white px-6 py-3 text-sm font-bold text-accent hover:bg-white/90 transition"
+              className="rounded-card bg-[#A9C4B2] px-6 py-3 text-sm font-bold text-[#09170F] hover:bg-[#D9E6DE] transition"
             >
               訂閱 BrandOS Weekly
             </button>
@@ -869,7 +869,7 @@ export default function HomePage() {
       </section>
 
       {/* Partner logos */}
-      <section className="border-b border-line">
+      <section data-reveal className="border-b border-line">
         <div className="mx-auto max-w-6xl px-6 py-14 text-center">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted">
             Partners · 合作洽談中

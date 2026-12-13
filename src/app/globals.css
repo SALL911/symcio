@@ -73,6 +73,97 @@ a {
     transform: scaleY(.08);
     transform-origin: bottom;
   }
+
+  @keyframes soft-shimmer {
+    0% {
+      transform: translateX(-120%);
+    }
+    100% {
+      transform: translateX(220%);
+    }
+  }
+
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity .8s cubic-bezier(.22, 1, .36, 1),
+      transform .8s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  [data-reveal="delay"] {
+    transition-delay: .12s;
+  }
+
+  main section {
+    position: relative;
+  }
+
+  main section:not(.bg-[#09170F])::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -1px;
+    width: min(56rem, 84%);
+    height: 1px;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, transparent, rgba(42,77,58,.16), transparent);
+    pointer-events: none;
+  }
+
+  main section a,
+  main section button,
+  main section [role="button"] {
+    transition:
+      color .25s ease,
+      background-color .25s ease,
+      border-color .25s ease,
+      box-shadow .25s ease,
+      transform .25s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  main section a:not(.no-underline):hover,
+  main section button:hover,
+  main section [role="button"]:hover {
+    transform: translateY(-1px);
+  }
+
+  main [class*="rounded-card"],
+  main [class*="rounded-2xl"],
+  main [class*="rounded-xl"] {
+    transition:
+      border-color .3s ease,
+      box-shadow .3s ease,
+      transform .3s cubic-bezier(.22, 1, .36, 1);
+  }
+
+  main [class*="rounded-card"]:hover,
+  main [class*="rounded-2xl"]:hover,
+  main [class*="rounded-xl"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 44px rgba(21, 51, 34, .09);
+  }
+
+  .brand-sheen {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .brand-sheen::after {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 -35%;
+    width: 28%;
+    background: linear-gradient(90deg, transparent, rgba(217,230,222,.12), transparent);
+    transform: skewX(-18deg);
+    animation: soft-shimmer 8s ease-in-out 2s infinite;
+    pointer-events: none;
+  }
   to {
     transform: scaleY(1);
     transform-origin: bottom;
@@ -106,6 +197,25 @@ a {
   .hero-console-float,
   .hero-status-dot,
   .hero-trend-bar {
+    animation: none;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  main section a,
+  main section button,
+  main section [role="button"],
+  main [class*="rounded-card"],
+  main [class*="rounded-2xl"],
+  main [class*="rounded-xl"] {
+    transition: none;
+  }
+
+  .brand-sheen::after {
     animation: none;
   }
 }

@@ -20,7 +20,7 @@ export function Navigation() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#09170F]/95 backdrop-blur-xl">
+    <header className="brand-sheen sticky top-0 z-40 border-b border-[#A9C4B2]/15 bg-[#09170F] backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link
           href="/"
