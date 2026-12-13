@@ -18,9 +18,8 @@ export function Footer() {
               AI 能見度的量化標準 · 開源方法論
             </p>
             <p className="mt-4 text-sm leading-relaxed text-white/60">
-              Symcio · BrandOS 是專注於 AI 品牌曝光量化的方法論與工具集,
-              跨 ChatGPT、Claude、Gemini、Perplexity 四引擎輸出可重現的觀察指標。
-              ABVI 計算公式與評分權重於 GitHub 公開,供主管機關、學術單位與媒體查核引用。
+              Symcio OS 建立在 BrandOS AI 基礎設施之上，串接品牌資本、品牌碳指數、
+              ESG AI 模擬與 Evidence 數位證據分層。ESG AI App 再面向政府、媒體與金融族群提供專屬儀表板。
             </p>
           </div>
 

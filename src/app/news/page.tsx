@@ -6,13 +6,13 @@ import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { sortedEntries } from "@/brandos/news-data";
 
 export const metadata: Metadata = {
-  title: "電子報 · AI 整理的 ESG/SDG 重點附 Brand Capital 解讀 — Symcio",
+  title: "電子報 · Symcio 全識週報｜品牌治理 × ESG AI × 碳管理",
   description:
-    "Symcio 每週電子報:AI 整理的 ESG / SDG 監管與政策重點,搭配 BCI 品牌資本三軸(FBV / SCV / AIV)解讀。可訂閱、可隨時退訂。",
+    "Symcio 全識週報整理品牌治理、ESG／SDG、碳管理、AI 可見度與證據鏈變化，並連結 BrandOS 四大基礎模組與 ESG AI App。",
   openGraph: {
-    title: "Symcio 每週電子報 · ESG/SDG × Brand Capital",
+    title: "Symcio 全識週報 · 品牌治理 × ESG AI × 碳管理",
     description:
-      "AI 整理的 ESG / SDG 重點,附 Symcio Brand Capital 解讀。每週發報。",
+      "品牌資本、品牌碳指數、AI 模擬與證據鏈的定期全識解讀。",
     type: "website",
   },
 };
@@ -37,18 +37,14 @@ export default function NewsIndexPage() {
       <section className="border-b border-line">
         <div className="mx-auto max-w-4xl px-6 py-16">
           <p className="font-mono text-xs uppercase tracking-[0.25em] text-accent">
-            Symcio Weekly · 電子報
+            Symcio 全識週報 · 每兩週
           </p>
           <h1 className="mt-4 text-3xl font-extrabold leading-tight md:text-5xl">
-            AI 整理的 ESG / SDG 重點<br />附 Brand Capital 解讀
+            品牌治理與 ESG AI 的<br />全識觀點與行動摘要
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted md:text-lg">
-            每兩週一封,Symcio 用 AI 整理全球 ESG / SDG / AI 治理的關鍵變化,
-            並從 BCI 品牌資本三軸 ——
-            <strong className="text-ink"> 財務品牌價值(FBV)</strong>、
-            <strong className="text-ink">永續合規價值(SCV)</strong>、
-            <strong className="text-ink">AI 可見度價值(AIV)</strong>
-            —— 給出可行動的解讀。
+            每兩週整理 BrandOS 的品牌資本、品牌碳指數、AI 影響模擬與證據分層，
+            並對應政府、媒體與金融決策者需要知道的變化。
           </p>
 
           <div className="mt-10 max-w-xl rounded-card border border-line bg-surface p-6">

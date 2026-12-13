@@ -3,9 +3,9 @@ import Link from "next/link";
 import { TypeformEmbed } from "@/components/TypeformEmbed";
 
 export const metadata: Metadata = {
-  title: "關於全識 | Symcio BrandOS",
+  title: "關於 Symcio | BrandOS AI 基礎設施與 ESG AI",
   description:
-    "Symcio 全識專注 AI 品牌曝光量化：追蹤品牌在 ChatGPT、Claude、Gemini、Perplexity 答案裡的曝光、排名與描述。",
+    "Symcio 建立品牌治理到全識系統的 AI 基礎設施，以 BrandOS 四大模組與 ESG AI 三儀表板服務政府、媒體與金融決策。",
 };
 
 export default function AboutPage() {
@@ -30,24 +30,22 @@ export default function AboutPage() {
             關於全識 · Symcio
           </p>
           <h1 className="mt-4 text-4xl font-semibold leading-tight md:text-5xl">
-            量化品牌在 AI 世代的<br />曝光、排名與影響力。
+            從品牌治理走向<br />可治理的全識系統。
           </h1>
 
           <div className="mt-12 space-y-10 text-base leading-relaxed text-muted">
             <p>
-              <strong className="text-ink">Symcio · BrandOS</strong>
-              是一套專注於 AI 品牌曝光量化的方法論與工具集,於 2026 年首次公開。
-              我們聚焦於一個還沒有標準量測工具的新場景——
-              <strong className="text-accent">AI Visibility Intelligence（AVI）</strong>
-              ——讓企業能像看 Google Analytics 一樣,追蹤品牌在 ChatGPT、Claude、
-              Gemini、Perplexity 答案裡的曝光、排名與引用脈絡。
+              <strong className="text-ink">Symcio OS 建立在 BrandOS AI 基礎設施之上。</strong>
+              BrandOS 由 BCI、BCS、AI Simulator 與 Evidence 四大模組組成，
+              把品牌資本、品牌碳指數、廣告與 ESG 影響模擬，以及數位證據分層串成一套可治理的系統。
+              Symcio 不只量測品牌在 AI 世界如何被看見，也持續把資料變成可比較、可追溯、可決策的證據。
             </p>
 
             <p>
-              越來越多 B2B 採購者在打開 Google 之前,會先問 AI,
-              但多數產業領導品牌在 AI 的答案裡曝光稀薄或描述不準確。
-              這個代間轉換比 Google 取代 Yahoo 來得更快、更徹底,也更少人討論。
-              Symcio 存在的原因,就是把這個盲區變成可量化、可追蹤、可優化的資產。
+              從品牌治理走向全識系統，我們面向三種決策族群配置
+              <strong className="text-accent"> ESG AI App 儀表板</strong>：
+              政府使用全國碳排與政策衝擊模式；媒體使用綠色廣告產品設計模式；
+              金融與會計師族群使用可融資價值與風險評估模式。
             </p>
 
             <div className="border-l-2 border-accent pl-6">
@@ -55,10 +53,10 @@ export default function AboutPage() {
                 我們在做什麼
               </h2>
               <ul className="mt-4 space-y-2 text-ink">
-                <li>· 跨 ChatGPT / Claude / Gemini / Perplexity 四引擎品牌曝光量化方法論</li>
-                <li>· 繁中 / 亞太 query 分佈的標準化測試集</li>
-                <li>· ABVI 計算公式與評分權重 — GitHub 公開,可重現、可查核</li>
-                <li>· Schema.org / Wikidata 實體建置工具,讓 AI 引擎正確認識品牌</li>
+                <li>· BCI 品牌資本指數：將品牌價值、永續與 AI 可見度形成一致指標</li>
+                <li>· BCS 品牌碳指數：串接碳排、廣告活動與溫室氣體管理資訊</li>
+                <li>· AI Simulator：模擬廣告影響、決策碳排與 ESG 情境</li>
+                <li>· Evidence：建立 claim-to-evidence、數位產品護照與可查驗證據分層</li>
               </ul>
             </div>
 

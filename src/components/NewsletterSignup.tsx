@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-// Symcio 品牌治理雙週刊 — HubSpot 表單（訂閱者直接進 HubSpot）
+// Symcio 全識週報 — HubSpot 表單（訂閱者直接進 HubSpot）
 // 舊的 /api/newsletter/subscribe 保留給既有名單，不再從前端呼叫。
 const PORTAL_ID = "244117180";
 const FORM_ID = "dedb5e0d-6df9-4f57-a2e9-b237c50db615";
@@ -36,9 +36,9 @@ export function NewsletterSignup() {
 
   return (
     <div className="space-y-3">
-      <p className="block text-sm font-medium text-ink">訂閱 Symcio 品牌治理雙週刊</p>
+      <p className="block text-sm font-medium text-ink">訂閱 Symcio 全識週報</p>
       <p className="text-xs text-muted">
-        每兩週一封,整理 AI 搜尋、ESG 與外銷合規的變化,附一個當天就能做的動作。可隨時退訂。
+        每兩週整理品牌治理、ESG AI、碳管理、AI 可見度與證據鏈的變化，附三族群決策摘要。可隨時退訂。
       </p>
       <div ref={ref} />
       <p className="text-xs text-muted">

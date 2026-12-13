@@ -11,9 +11,9 @@ import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { VisualMotion } from "@/components/VisualMotion";
 
 export const metadata: Metadata = {
-  title: "Symcio · BrandOS — AI 能見度的量化標準",
+  title: "Symcio — BrandOS AI 基礎設施與 ESG AI 全識系統",
   description:
-    "Symcio 是 BrandOS 品牌治理基礎的服務入口。整合 AI 可見度量測、ESG 行銷治理、品牌價值、渠道 ROI 與可驗證資產。",
+    "Symcio 是 BrandOS AI 基礎設施與 ESG AI Agent 平台，串接品牌資本、品牌碳指數、廣告影響模擬與證據分層。",
   metadataBase: new URL("https://symcio.tw"),
   icons: {
     icon: [

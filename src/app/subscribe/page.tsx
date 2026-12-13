@@ -3,24 +3,24 @@ import Link from "next/link";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  title: "訂閱品牌治理雙週刊 | Symcio BrandOS",
+  title: "訂閱 Symcio 全識週報｜品牌治理 × ESG AI",
   description:
-    "每兩週 3 分鐘，看懂 AI 怎麼介紹你的品牌。整理 AI 搜尋、外銷合規與 ESG 的變化，每期附一個當天就能做的動作。",
+    "每兩週掌握品牌治理、ESG AI、碳管理、AI 可見度與證據鏈的全識觀點。",
   alternates: { canonical: "/subscribe" },
 };
 
 const ITEMS = [
   {
-    title: "產業重點",
-    body: "AI 搜尋、社群平台與品牌曝光的變化，只挑跟台灣企業有關的。",
+    title: "品牌與碳指數",
+    body: "從 BCI、BCS 與 AI 可見度理解品牌資產、碳管理與市場溝通的變化。",
   },
   {
-    title: "外銷與 ESG 提醒",
-    body: "歐盟數位產品護照（DPP）等供應鏈要求，提早知道該準備什麼。",
+    title: "ESG AI 與證據鏈",
+    body: "把政策、廣告影響模擬與 Evidence 數位證據分層整理成可治理的下一步。",
   },
   {
-    title: "3 分鐘自我檢查",
-    body: "每期一個簡單動作，自己就能確認品牌在 AI 和搜尋裡的狀況。",
+    title: "三族群決策摘要",
+    body: "政府、媒體與金融決策者各自需要的指標、情境與風險摘要。",
   },
 ];
 
@@ -43,13 +43,14 @@ export default function SubscribePage() {
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-14 md:grid-cols-[1.05fr_1fr] md:py-20">
         <section className="min-w-0">
           <p className="font-mono text-xs uppercase tracking-widest text-accent">
-            Symcio 全識 · 品牌治理雙週刊
+            Symcio 全識週報 · 每兩週
           </p>
           <h1 className="mt-4 text-4xl font-semibold leading-tight md:text-5xl">
-            每兩週 3 分鐘，<br />看懂 AI 怎麼介紹你的品牌。
+            品牌治理 × ESG AI，<br />每兩週掌握全識觀點。
           </h1>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-muted">
-            客戶找供應商之前，越來越常先問 AI。這份雙週刊整理品牌、AI 搜尋與外銷合規的變化，每期附一個當天就能做的動作。
+            Symcio 從 BrandOS 基礎模組與 ESG AI 三儀表板整理品牌資本、碳指數、影響模擬與證據鏈的變化，
+            每期提供政府、媒體與金融族群可直接使用的決策摘要。
           </p>
 
           <ul className="mt-10 space-y-5">
