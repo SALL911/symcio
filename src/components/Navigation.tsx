@@ -51,16 +51,7 @@ export function Navigation() {
             href="https://symcio.gumroad.com/"
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => setOpen(false)}
-            className="rounded-md px-3 py-3 text-sm text-[#C8D8CE] no-underline hover:bg-white/[0.06] hover:text-white"
-          >
-            工具商店
-          </a>
-          <a
-            href="https://symcio.gumroad.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-sm text-[#C8D8CE] hover:text-white no-underline"
+            className="rounded-md border border-[#A9C4B2]/20 px-3.5 py-2 text-sm text-[#DDE7E1] no-underline transition-colors hover:border-[#A9C4B2]/45 hover:bg-[#1E4D32]/70 hover:text-white"
           >
             工具商店
           </a>
@@ -68,7 +59,7 @@ export function Navigation() {
             href="https://discord.gg/jGWJr2Sd"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-md bg-[#A9C4B2] px-4 py-2 text-sm font-semibold text-[#09170F] no-underline transition-colors hover:bg-[#D9E6DE]"
+            className="rounded-md bg-[#1E4D32] px-4 py-2 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#2A5A3A]"
           >
             加入社群
           </a>
@@ -106,11 +97,20 @@ export function Navigation() {
               </Link>
             ))}
             <a
+              href="https://symcio.gumroad.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setOpen(false)}
+              className="rounded-md px-3 py-3 text-sm text-[#C8D8CE] no-underline hover:bg-white/[0.06] hover:text-white"
+            >
+              工具商店
+            </a>
+            <a
               href="https://discord.gg/jGWJr2Sd"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-2 rounded-md bg-[#A9C4B2] px-4 py-3 text-center text-sm font-semibold text-[#09170F] no-underline"
+              className="mt-2 rounded-md bg-[#1E4D32] px-4 py-3 text-center text-sm font-semibold text-white no-underline"
             >
               加入社群
             </a>
