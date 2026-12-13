@@ -48,6 +48,23 @@ export function Navigation() {
             </Link>
           ))}
           <a
+            href="https://symcio.gumroad.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="rounded-md px-3 py-3 text-sm text-[#C8D8CE] no-underline hover:bg-white/[0.06] hover:text-white"
+          >
+            工具商店
+          </a>
+          <a
+            href="https://symcio.gumroad.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-[#C8D8CE] hover:text-white no-underline"
+          >
+            工具商店
+          </a>
+          <a
             href="https://discord.gg/jGWJr2Sd"
             target="_blank"
             rel="noopener noreferrer"

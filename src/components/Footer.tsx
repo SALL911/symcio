@@ -35,6 +35,11 @@ export function Footer() {
               <li><Link href="/ebook" className="no-underline hover:text-[#D9E6DE]">BCI 方法論電子書 · NT$390</Link></li>
               <li><Link href="/pricing" className="no-underline hover:text-[#D9E6DE]">方案與定價</Link></li>
               <li><Link href="/tools" className="no-underline hover:text-[#D9E6DE]">工具套件</Link></li>
+              <li>
+                <a href="https://symcio.gumroad.com/" target="_blank" rel="noopener noreferrer" className="no-underline hover:text-[#D9E6DE]">
+                  Gumroad 工具商店
+                </a>
+              </li>
               <li><Link href="/faq/enterprise" className="no-underline hover:text-[#D9E6DE]">知識庫</Link></li>
               <li><Link href="/news" className="no-underline hover:text-[#D9E6DE]">每週電子報</Link></li>
               <li>

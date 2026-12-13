@@ -266,9 +266,39 @@ export default function HomePage() {
               <span>PDF 報告</span>
               <span>DPP Ready</span>
             </div>
+            <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#A9C4B2]/35 bg-[#09170F] p-5 text-white sm:flex-row sm:items-center">
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                  Gumroad Tool Store
+                </p>
+                <p className="mt-1 text-sm text-white/72">
+                  先從可下載工具包建立品牌治理基準，再進入完整 BrandOS 系統。
+                </p>
+              </div>
+              <a
+                href="https://symcio.gumroad.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 shrink-0 items-center justify-center rounded-md bg-[#A9C4B2] px-5 text-sm font-semibold text-[#09170F] no-underline hover:bg-[#D9E6DE]"
+              >
+                前往 Symcio 商店 →
+              </a>
+            </div>
           </div>
 
           <div className="hero-console-enter relative mx-auto w-full max-w-[520px] lg:max-w-none">
+            <div
+              aria-hidden
+              className="absolute -left-12 -right-12 -top-8 -bottom-8 -z-10 overflow-hidden rounded-[2rem] opacity-30"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/symcio-hero-eco.jpg"
+                alt=""
+                className="h-full w-full object-cover object-center mix-blend-luminosity"
+              />
+              <div className="absolute inset-0 bg-[#09170F]/55" />
+            </div>
             <div
               aria-hidden
               className="absolute inset-10 rounded-full bg-[#A9C4B2]/10 blur-[80px]"
@@ -473,6 +503,15 @@ export default function HomePage() {
             從診斷到資本化的完整路徑。左列 ESG,右列 Capital / Sustainable governance,兩條治理軸貫穿四個板塊。
           </p>
 
+          <figure data-reveal-item data-tilt="true" className="motion-card mt-8 overflow-hidden rounded-2xl border border-[#A9C4B2]/30 bg-[#09170F] p-2 shadow-[0_24px_60px_rgba(9,23,15,.12)]">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/brandos-four-stages.jpg"
+              alt="品牌資產升級的四大板塊示意圖"
+              className="h-auto w-full rounded-xl object-contain"
+            />
+          </figure>
+
           {/* Legend */}
           <div className="mt-8 flex flex-wrap gap-4 text-xs">
             <div className="flex items-center gap-2">
@@ -523,6 +562,24 @@ export default function HomePage() {
                 </div>
               );
             })}
+          </div>
+          <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#A9C4B2]/35 bg-[#09170F] p-5 text-white sm:flex-row sm:items-center">
+            <div>
+              <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                Gumroad Tool Store
+              </p>
+              <p className="mt-1 text-sm text-white/72">
+                先從可下載工具包建立品牌治理基準，再進入完整 BrandOS 系統。
+              </p>
+            </div>
+            <a
+              href="https://symcio.gumroad.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-11 shrink-0 items-center justify-center rounded-md bg-[#A9C4B2] px-5 text-sm font-semibold text-[#09170F] no-underline hover:bg-[#D9E6DE]"
+            >
+              前往 Symcio 商店 →
+            </a>
           </div>
         </div>
       </section>
