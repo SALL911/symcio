@@ -6,6 +6,7 @@ import { useState } from "react";
 const LINKS: { href: string; label: string }[] = [
   { href: "/", label: "首頁" },
   { href: "/dashboard", label: "排行榜" },
+  { href: "/#brandos-modules", label: "BrandOS 模組" },
   { href: "/audit", label: "診斷" },
   { href: "/service", label: "成交系統" },
   { href: "/pricing", label: "方案" },

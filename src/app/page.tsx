@@ -158,6 +158,51 @@ const TOP8 = [
   { rank: 8, brand: "Brand H", industry: "醫療", abvi: 58, delta: 2 },
 ];
 
+const BRANDOS_MODULES = [
+  {
+    code: "01",
+    title: "AIVI AI 可見度量測",
+    audience: "品牌長 · 行銷長 · CMO",
+    summary: "知道品牌被多少 AI 引擎提及、首段是否出現、描述是否準確，以及與競品差距。",
+    proof: "提及率 · 首次提及 · 推薦率 · 描述準確率",
+  },
+  {
+    code: "02",
+    title: "ESG 行銷治理",
+    audience: "永續長 · 公關 · 內容團隊",
+    summary: "把永續主題轉成可審核草稿，以來源、禁用詞、核准與排程記錄降低內容風險。",
+    proof: "草稿 → 核准 → 排程 → 發布",
+  },
+  {
+    code: "03",
+    title: "品牌價值指標",
+    audience: "CEO · CFO · 資產與投資團隊",
+    summary: "整合財務價值、自然資本與 AI 可見度，形成管理用途的品牌資產指標與估值紀錄。",
+    proof: "FBV · NCV · AIV · IP 指數",
+  },
+  {
+    code: "04",
+    title: "渠道 ROI 與碳排",
+    audience: "行銷運營 · 媒體採購 · 管理總部",
+    summary: "同時比較花費、轉換收入、ROAS 與估算碳排，並保留係數版本與資料來源。",
+    proof: "花費 · ROAS · tCO₂e · 單位比較",
+  },
+  {
+    code: "05",
+    title: "投資人與監管查驗",
+    audience: "投資人 · 監管端 · 查證人員",
+    summary: "只看企業選擇公開的指標與登錄紀錄；單一資產編號可查驗來源、狀態與存證。",
+    proof: "公開檢索 · 登錄查驗 · 彙總監管",
+  },
+  {
+    code: "06",
+    title: "Symcio OS 後台",
+    audience: "營運人員 · 工程團隊 · 系統管理員",
+    summary: "管理會員、品牌別名、量測排程、排放係數、準確率覆核與報告發布；操作全程留存。",
+    proof: "審核 · 量測 · 發布 · 操作日誌",
+  },
+];
+
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-bg text-ink">
@@ -191,14 +236,14 @@ export default function HomePage() {
               Symcio · BrandOS
             </div>
             <h1 className="mt-7 max-w-[760px] text-[44px] font-semibold leading-[1.08] tracking-[-0.04em] text-white md:text-[64px]">
-              看見品牌在 AI
+              品牌治理，從 AI 可見度
               <br />
-              <span className="text-[#A9C4B2]">真正被看見的位置</span>
+              <span className="text-[#A9C4B2]">到可驗證資產</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-[1.7] text-[#DDE7E1]/75 md:text-xl">
-              CMO 還在猜 AI 如何描述你的品牌嗎？
+              Symcio 是 BrandOS 品牌治理基礎的服務入口。
               <br />
-              跨四大引擎量化曝光、引用與競品差距，3 分鐘建立品牌可見度基準。
+              從量測、內容治理、品牌資產到渠道決策，讓每一步都有來源、紀錄與責任人。
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Link
@@ -332,6 +377,83 @@ export default function HomePage() {
               歡迎指正
             </a>
           </p>
+        </div>
+      </section>
+
+      {/* BrandOS modules — audience-oriented system overview */}
+      <section id="brandos-modules" data-reveal className="border-b border-[#A9C4B2]/15 bg-[#09170F] text-white">
+        <div className="mx-auto max-w-6xl px-6 py-20">
+          <div className="grid gap-6 md:grid-cols-[.72fr_1.28fr] md:items-end">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.28em] text-[#A9C4B2]">
+                BrandOS · 六大模組
+              </p>
+              <h2 className="mt-4 text-3xl font-semibold leading-tight md:text-5xl">
+                不只看分數，
+                <br />
+                <span className="text-[#A9C4B2]">看得懂下一步</span>
+              </h2>
+            </div>
+            <p className="max-w-xl text-base leading-relaxed text-white/62 md:justify-self-end md:text-lg">
+              Symcio 對外服務的是品牌治理基礎；BrandOS 則把量測、內容、資產與決策串成可追溯流程。
+              不同角色看到的不是一樣的報表，而是對自己決策有用的證據。
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#A9C4B2]/10 md:grid-cols-2 lg:grid-cols-3">
+            {BRANDOS_MODULES.map((module) => (
+              <article
+                key={module.code}
+                className="group relative min-h-[270px] bg-[#09170F] p-6 transition-all duration-300 hover:z-10 hover:bg-[#0D2116]"
+              >
+                <div className="flex items-center justify-between">
+                  <span className="font-mono text-[11px] tracking-[0.18em] text-[#A9C4B2]">
+                    MOD {module.code}
+                  </span>
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#A9C4B2]/70 transition-all duration-300 group-hover:h-2 group-hover:w-2 group-hover:shadow-[0_0_18px_rgba(169,196,178,.55)]" />
+                </div>
+                <h3 className="mt-5 text-xl font-semibold text-white">{module.title}</h3>
+                <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.12em] text-[#A9C4B2]/75">
+                  {module.audience}
+                </p>
+                <p className="mt-4 text-sm leading-relaxed text-white/60">
+                  {module.summary}
+                </p>
+                <div className="mt-5 border-t border-white/8 pt-4 font-mono text-[10px] leading-relaxed text-white/42">
+                  {module.proof}
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-5 grid gap-3 text-xs text-white/48 md:grid-cols-3">
+            <p className="rounded-lg border border-white/8 bg-white/[0.03] px-4 py-3">
+              <span className="mr-2 text-[#A9C4B2]">●</span>
+              AIVI 自測與正式量測分開，不合併等級
+            </p>
+            <p className="rounded-lg border border-white/8 bg-white/[0.03] px-4 py-3">
+              <span className="mr-2 text-[#A9C4B2]">●</span>
+              ESG 草稿須經人工核准，無依據不得發布
+            </p>
+            <p className="rounded-lg border border-white/8 bg-white/[0.03] px-4 py-3">
+              <span className="mr-2 text-[#A9C4B2]">●</span>
+              品牌資產指標屬管理用途，不作法定財報
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-4 border-t border-[#A9C4B2]/15 pt-8 md:grid-cols-4">
+            {[
+              ["品牌與行銷主管", "先看可見度、競品與下一個內容動作"],
+              ["財務與資產團隊", "先看財務、自然資本與量測紀錄"],
+              ["永續與合規團隊", "先看依據、核准狀態與揭露一致性"],
+              ["投資人與監管端", "先看公開指標、登錄編號與查驗結果"],
+            ].map(([role, need]) => (
+              <div key={role} className="rounded-xl border border-white/8 bg-white/[0.025] p-4">
+                <p className="text-sm font-semibold text-white">{role}</p>
+                <p className="mt-2 text-xs leading-relaxed text-white/48">{need}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

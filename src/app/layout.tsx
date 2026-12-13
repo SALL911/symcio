@@ -12,7 +12,7 @@ import { RevealOnScroll } from "@/components/RevealOnScroll";
 export const metadata: Metadata = {
   title: "Symcio · BrandOS — AI 能見度的量化標準",
   description:
-    "3 分鐘看見 AI 怎麼描述你的品牌。跨 ChatGPT / Claude / Gemini / Perplexity 四引擎品牌曝光量化,ABVI 方法論開源公開。",
+    "Symcio 是 BrandOS 品牌治理基礎的服務入口。整合 AI 可見度量測、ESG 行銷治理、品牌價值、渠道 ROI 與可驗證資產。",
   metadataBase: new URL("https://symcio.tw"),
   icons: {
     icon: [
