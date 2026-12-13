@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Symcio 品牌治理雙週刊 → HubSpot 電子報草稿（只建草稿，永不自動寄出）
+// Symcio 全識週報 → HubSpot 電子報草稿（只建草稿，永不自動寄出）
 //
 // 用法：
 //   node publish.mjs issues/2026-11-24.json        建立草稿
