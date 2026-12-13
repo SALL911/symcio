@@ -163,86 +163,148 @@ export default function HomePage() {
     <main className="min-h-screen bg-bg text-ink">
       <Navigation />
 
-      {/* Hero — eco-themed dark cinematic */}
-      <section className="relative isolate overflow-hidden border-b border-line bg-black text-white">
-        {/* Background: dark tropical-leaf image */}
+      {/* Hero — Composio-inspired technical intelligence surface */}
+      <section className="relative isolate overflow-hidden border-b border-white/10 bg-[#0c0f0e] text-white">
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-cover bg-center"
-          style={{ backgroundImage: "url('/hero-leaves.jpg')" }}
+          className="absolute inset-0 -z-10 opacity-[0.16]"
+          style={{
+            backgroundImage:
+              "linear-gradient(rgba(185,246,207,.16) 1px, transparent 1px), linear-gradient(90deg, rgba(185,246,207,.16) 1px, transparent 1px)",
+            backgroundSize: "64px 64px",
+            maskImage: "linear-gradient(to bottom, black, transparent 88%)",
+          }}
         />
-        {/* Tint + readability gradient */}
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-black/85 via-black/55 to-black/35"
-        />
-        <div
-          aria-hidden
-          className="absolute inset-0 -z-10 bg-gradient-to-t from-black/70 via-transparent to-black/30"
+          className="absolute left-[58%] top-[-18rem] -z-10 h-[42rem] w-[42rem] rounded-full bg-[#6be59a]/10 blur-[120px]"
         />
 
-        <div className="mx-auto max-w-5xl px-6 py-24 md:py-32">
-          <p className="font-mono text-xs uppercase tracking-[0.3em] text-emerald-300/90">
-            Symcio · BrandOS
-          </p>
-          <h1 className="mt-5 text-4xl font-extrabold leading-[1.15] text-white md:text-6xl">
-            為品牌和自營商打造的
-            <br />
-            <span className="text-emerald-300">BrandOS</span>
-            <br />
-            量化品牌 AI 基礎設施系統
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80 md:text-xl">
-            你的 CMO 上週又被問「為什麼 ChatGPT 沒提到我們?」嗎?
-            <br />
-            Symcio 跨四引擎量化品牌曝光,3 分鐘看見 AI 怎麼描述你。
-          </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Link
-              href="/audit"
-              className="inline-flex items-center justify-center rounded-card bg-emerald-400 px-7 py-3.5 text-sm font-bold text-black no-underline hover:bg-emerald-300 transition"
-            >
-              免費品牌 AI 健檢 →
-            </Link>
-            <Link
-              href="/ebook"
-              className="inline-flex items-center justify-center rounded-card bg-white px-7 py-3.5 text-sm font-bold text-black no-underline hover:bg-emerald-100 transition"
-            >
-              📘 BCI 方法論電子書 · NT$390
-            </Link>
-            <Link
-              href="/service"
-              className="inline-flex items-center justify-center rounded-card border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-bold text-white no-underline backdrop-blur hover:border-emerald-300 hover:text-emerald-300"
-            >
-              成交系統 →
-            </Link>
-            <a
-              href="https://discord.gg/jGWJr2Sd"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-card border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-bold text-white no-underline backdrop-blur hover:border-emerald-300 hover:text-emerald-300"
-            >
-              💬 Discord 社群
-            </a>
-            <a
-              href="https://github.com/sall911/symcio"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center rounded-card border border-white/30 bg-white/5 px-7 py-3.5 text-sm font-bold text-white no-underline backdrop-blur hover:border-emerald-300 hover:text-emerald-300"
-            >
-              🐙 GitHub 協作
-            </a>
+        <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 lg:min-h-[680px] lg:grid-cols-[1.08fr_.92fr] lg:py-24">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#b9f6cf]/20 bg-[#b9f6cf]/[0.06] px-3 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-[#b9f6cf]">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#b9f6cf] shadow-[0_0_12px_rgba(185,246,207,.8)]" />
+              Symcio · BrandOS
+            </div>
+            <h1 className="mt-7 max-w-[760px] text-[44px] font-semibold leading-[1.08] tracking-[-0.04em] text-white md:text-[64px]">
+              看見品牌在 AI
+              <br />
+              <span className="text-[#b9f6cf]">真正被看見的位置</span>
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-[1.7] text-white/68 md:text-xl">
+              CMO 還在猜 AI 如何描述你的品牌嗎？
+              <br />
+              跨四大引擎量化曝光、引用與競品差距，3 分鐘建立品牌可見度基準。
+            </p>
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link
+                href="/audit"
+                className="inline-flex h-12 items-center justify-center rounded-md bg-[#b9f6cf] px-6 text-sm font-semibold text-[#0c0f0e] no-underline hover:bg-white"
+              >
+                免費品牌 AI 健檢 <span className="ml-2">→</span>
+              </Link>
+              <Link
+                href="/dashboard"
+                className="inline-flex h-12 items-center justify-center rounded-md border border-white/15 bg-white/[0.04] px-6 text-sm font-semibold text-white no-underline hover:border-[#b9f6cf]/50 hover:text-[#b9f6cf]"
+              >
+                查看能見度排行
+              </Link>
+            </div>
+            <div className="mt-10 grid grid-cols-2 gap-x-6 gap-y-3 border-t border-white/10 pt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/45 sm:flex sm:flex-wrap sm:gap-x-6">
+              <span>4-Engine scan</span>
+              <span>BCI 指數</span>
+              <span>PDF 報告</span>
+              <span>DPP Ready</span>
+            </div>
           </div>
 
-          {/* Eco-tagline strip — echoes the PDF's "Modern Eco Solutions" tone */}
-          <div className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-2 font-mono text-[11px] uppercase tracking-[0.25em] text-white/60">
-            <span>BCI 品牌資本指數</span>
-            <span className="hidden h-px w-8 bg-white/30 md:inline-block" />
-            <span>ISO 10668 Spirit</span>
-            <span className="hidden h-px w-8 bg-white/30 md:inline-block" />
-            <span>EU DPP Ready</span>
-            <span className="hidden h-px w-8 bg-white/30 md:inline-block" />
-            <span>4-Engine AI Visibility</span>
+          <div className="relative mx-auto w-full max-w-[520px] lg:max-w-none">
+            <div
+              aria-hidden
+              className="absolute inset-10 rounded-full bg-[#80f2aa]/10 blur-[80px]"
+            />
+            <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#151918] shadow-[0_30px_100px_rgba(0,0,0,.45)]">
+              <div className="flex h-12 items-center justify-between border-b border-white/8 px-5">
+                <div className="flex gap-1.5">
+                  <span className="h-2 w-2 rounded-full bg-white/20" />
+                  <span className="h-2 w-2 rounded-full bg-white/10" />
+                  <span className="h-2 w-2 rounded-full bg-[#b9f6cf]/40" />
+                </div>
+                <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/35">
+                  Brand Visibility Console
+                </span>
+              </div>
+
+              <div className="grid gap-px bg-white/[0.07] sm:grid-cols-2">
+                <div className="bg-[#111412] p-5">
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
+                      BCI Score
+                    </span>
+                    <span className="rounded-full bg-[#b9f6cf]/10 px-2 py-1 font-mono text-[9px] text-[#b9f6cf]">
+                      LIVE
+                    </span>
+                  </div>
+                  <div className="mt-5 flex items-end gap-3">
+                    <span className="text-6xl font-semibold tracking-[-0.06em] text-white">
+                      78
+                    </span>
+                    <span className="mb-2 font-mono text-xs text-[#b9f6cf]">▲ 6.4</span>
+                  </div>
+                  <div className="mt-5 h-1.5 overflow-hidden rounded-full bg-white/[0.07]">
+                    <div className="h-full w-[78%] rounded-full bg-[#b9f6cf]" />
+                  </div>
+                </div>
+
+                <div className="bg-[#111412] p-5">
+                  <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
+                    AI Engines
+                  </span>
+                  <div className="mt-5 space-y-3">
+                    {[
+                      ["ChatGPT", "92"],
+                      ["Claude", "84"],
+                      ["Gemini", "71"],
+                      ["Perplexity", "68"],
+                    ].map(([name, score]) => (
+                      <div key={name} className="grid grid-cols-[1fr_2.25rem] items-center gap-3">
+                        <div>
+                          <div className="mb-1 flex justify-between text-xs text-white/65">
+                            <span>{name}</span>
+                            <span className="font-mono text-white/40">{score}</span>
+                          </div>
+                          <div className="h-1 rounded-full bg-white/[0.07]">
+                            <div
+                              className="h-full rounded-full bg-white/55"
+                              style={{ width: `${score}%` }}
+                            />
+                          </div>
+                        </div>
+                        <span className="text-right font-mono text-[9px] text-[#b9f6cf]">↑</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="bg-[#111412] p-5 sm:col-span-2">
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/45">
+                      Visibility Trend
+                    </span>
+                    <span className="font-mono text-[10px] text-white/35">LAST 8 WEEKS</span>
+                  </div>
+                  <div className="mt-5 flex h-24 items-end gap-2">
+                    {[38, 44, 41, 52, 58, 55, 67, 78].map((height, i) => (
+                      <div
+                        key={i}
+                        className="flex-1 rounded-t-sm bg-gradient-to-t from-[#6be59a]/20 to-[#b9f6cf]"
+                        style={{ height: `${height}%`, opacity: 0.45 + i * 0.07 }}
+                      />
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>

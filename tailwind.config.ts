@@ -6,7 +6,7 @@ const config: Config = {
     extend: {
       colors: {
         // Page background — warm off-white
-        bg: "#F7F6F3",
+        bg: "#F7F8F6",
         // Primary dark text / deepest brand tone
         ink: "#1A2E22",
         // Symcio brand green — primary CTA

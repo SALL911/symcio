@@ -20,7 +20,7 @@ export function Navigation() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0c0f0e]/95 backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link
           href="/"
@@ -30,7 +30,7 @@ export function Navigation() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/symcio-logo.svg"
+            src="/symcio-logo-white.svg"
             alt="Symcio"
             className="h-7 w-auto md:h-8"
           />
@@ -41,7 +41,7 @@ export function Navigation() {
             <Link
               key={l.href}
               href={l.href}
-              className="text-sm text-muted hover:text-accent no-underline"
+              className="text-sm text-white/65 hover:text-white no-underline"
             >
               {l.label}
             </Link>
@@ -50,7 +50,7 @@ export function Navigation() {
             href="https://discord.gg/jGWJr2Sd"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-card bg-accent px-4 py-2 text-sm font-semibold text-white no-underline hover:bg-accent-dim"
+            className="rounded-md bg-[#b9f6cf] px-4 py-2 text-sm font-semibold text-[#0c0f0e] no-underline hover:bg-white"
           >
             加入社群
           </a>
@@ -61,7 +61,7 @@ export function Navigation() {
           aria-label="開啟選單"
           aria-expanded={open}
           onClick={() => setOpen((s) => !s)}
-          className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line text-ink"
+          className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-lg border border-white/15 text-white"
         >
           <span className="sr-only">menu</span>
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
@@ -75,14 +75,14 @@ export function Navigation() {
       </div>
 
       {open && (
-        <div className="border-t border-line md:hidden">
+        <div className="border-t border-white/10 bg-[#0c0f0e] md:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3">
             {LINKS.map((l) => (
               <Link
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="rounded-card px-3 py-3 text-sm text-ink no-underline hover:bg-surface-2"
+                className="rounded-md px-3 py-3 text-sm text-white/65 no-underline hover:bg-white/[0.06] hover:text-white"
               >
                 {l.label}
               </Link>
@@ -92,7 +92,7 @@ export function Navigation() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpen(false)}
-              className="mt-2 rounded-card bg-accent px-4 py-3 text-center text-sm font-semibold text-white no-underline"
+              className="mt-2 rounded-md bg-[#b9f6cf] px-4 py-3 text-center text-sm font-semibold text-[#0c0f0e] no-underline"
             >
               加入社群
             </a>

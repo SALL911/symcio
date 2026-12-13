@@ -9,8 +9,8 @@
 }
 
 html, body {
-  background: #F7F6F3;
-  color: #1A2E22;
+  background: #F7F8F6;
+  color: #17211B;
 }
 
 body {
@@ -24,6 +24,6 @@ a {
 }
 
 ::selection {
-  background: #2A4D3A;
-  color: #F7F6F3;
+  background: #B9F6CF;
+  color: #0C0F0E;
 }
