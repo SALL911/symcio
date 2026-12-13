@@ -23,7 +23,14 @@ export function RevealOnScroll() {
       { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
     );
 
-    document.querySelectorAll("[data-reveal]").forEach((element) => {
+    document.querySelectorAll("[data-reveal]").forEach((element, sectionIndex) => {
+      (element as HTMLElement).style.setProperty(
+        "--reveal-delay",
+        `${Math.min(sectionIndex * 35, 140)}ms`,
+      );
+      element.querySelectorAll("[data-reveal-item]").forEach((item, itemIndex) => {
+        item.setAttribute("style", `--item-index:${itemIndex}`);
+      });
       observer.observe(element);
     });
 

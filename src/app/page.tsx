@@ -210,9 +210,10 @@ export default function HomePage() {
 
       {/* Hero — Composio-inspired technical intelligence surface */}
       <section data-reveal className="brand-sheen relative isolate overflow-hidden border-b border-[#A9C4B2]/10 bg-[#09170F] text-white">
+        <div aria-hidden className="hero-orbit" />
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 opacity-[0.12]"
+          className="hero-grid absolute inset-0 -z-10 opacity-[0.12]"
           style={{
             backgroundImage:
               "linear-gradient(rgba(169,196,178,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(169,196,178,.18) 1px, transparent 1px)",
@@ -404,7 +405,9 @@ export default function HomePage() {
             {BRANDOS_MODULES.map((module) => (
               <article
                 key={module.code}
-                className="group relative min-h-[270px] bg-[#09170F] p-6 transition-all duration-300 hover:z-10 hover:bg-[#0D2116]"
+                data-reveal-item
+                data-tilt="true"
+                className="motion-card group relative min-h-[270px] bg-[#09170F] p-6 hover:z-10 hover:bg-[#0D2116]"
               >
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-[11px] tracking-[0.18em] text-[#A9C4B2]">
@@ -493,7 +496,9 @@ export default function HomePage() {
               return (
                 <div
                   key={s.idx}
-                  className={`relative rounded-card border ${tone} bg-surface p-6 transition hover:translate-y-[-2px] hover:border-accent hover:shadow-sm`}
+                  data-reveal-item
+                  data-tilt="true"
+                  className={`motion-card relative rounded-card border ${tone} bg-surface p-6 hover:border-accent`}
                 >
                   <div className="mb-4 flex items-center justify-between">
                     <span className="font-mono text-[11px] uppercase tracking-[2px] text-muted">
@@ -604,8 +609,8 @@ export default function HomePage() {
 
           <div className="relative mt-10 grid gap-5 md:grid-cols-3">
             {PHASES.map((p, i) => (
-              <div key={p.code} className="relative flex">
-                <div className="flex w-full flex-col rounded-card border border-accent/30 bg-surface p-6 transition hover:border-accent hover:shadow-sm md:p-7">
+              <div key={p.code} data-reveal-item className="relative flex">
+                <div data-tilt="true" className="motion-card flex w-full flex-col rounded-card border border-accent/30 bg-surface p-6 hover:border-accent md:p-7">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-[11px] uppercase tracking-[2px] text-accent">
                       {p.code} · {p.label}
@@ -698,7 +703,7 @@ export default function HomePage() {
             </div>
 
             {/* Right — Top 8 dark green card */}
-            <div className="rounded-card bg-accent p-1 shadow-sm">
+            <div data-reveal-item data-tilt="true" className="motion-card rounded-card bg-accent p-1 shadow-sm">
               <div className="rounded-[10px] bg-accent px-6 py-7 md:px-8 md:py-8">
                 <div className="flex items-center justify-between">
                   <div>
@@ -782,7 +787,9 @@ export default function HomePage() {
             {PLANS.map((p) => (
               <div
                 key={p.name}
-                className={`rounded-card border ${p.featured ? "border-accent shadow-sm" : "border-line"} bg-surface p-7 relative`}
+                data-reveal-item
+                data-tilt="true"
+                className={`motion-card rounded-card border ${p.featured ? "border-accent shadow-sm" : "border-line"} bg-surface p-7 relative`}
               >
                 {p.featured && (
                   <span className="absolute -top-3 right-6 rounded-full bg-accent px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-[1px] text-white">
@@ -950,7 +957,9 @@ export default function HomePage() {
               ].map((item) => (
                 <li
                   key={item.title}
-                  className="rounded-card border border-line bg-surface p-5 transition hover:border-accent hover:shadow-sm"
+                  data-reveal-item
+                  data-tilt="true"
+                  className="motion-card rounded-card border border-line bg-surface p-5 hover:border-accent"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <span className="rounded-full bg-accent-soft px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-[1px] text-accent">

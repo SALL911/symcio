@@ -8,6 +8,7 @@ import { MetaPixel } from "@/components/MetaPixel";
 import { FunnelBeacon } from "@/components/FunnelBeacon";
 import { META_PIXEL_ID } from "@/brandos/meta/pixel";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
+import { VisualMotion } from "@/components/VisualMotion";
 
 export const metadata: Metadata = {
   title: "Symcio · BrandOS — AI 能見度的量化標準",
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <UtmCapture />
         <FunnelBeacon />
         <RevealOnScroll />
+        <VisualMotion />
         {children}
         {/* Meta Pixel noscript fallback。用 innerHTML 避免 React 對 <img> 自動 preload 造成 PageView 重複計算 */}
         <noscript
