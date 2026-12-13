@@ -318,6 +318,21 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+
+        <div className="mx-auto max-w-6xl px-6 pb-7 text-center">
+          <p className="border-t border-white/10 pt-5 text-[11px] leading-relaxed text-white/45 md:text-xs">
+            本站部分文章由 AI 輔助產生初稿，所有內容持續由社群審核改善中。
+            <span className="mx-1">發現錯誤？</span>
+            <a
+              href="https://github.com/SALL911/symcio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#C8D8CE] underline decoration-[#A9C4B2]/40 underline-offset-4 no-underline hover:text-white"
+            >
+              歡迎指正
+            </a>
+          </p>
+        </div>
       </section>
 
       {/* Four-stage boards */}
