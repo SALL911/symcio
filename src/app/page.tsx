@@ -558,16 +558,16 @@ export default function HomePage() {
             {STAGES.map((s, i) => {
               const tone =
                 s.tone === "excellent"
-                  ? "border-excellent/40"
+                  ? "border-[#A9C4B2]/30"
                   : s.tone === "warning"
-                    ? "border-warning/40"
-                    : "border-accent/40";
+                    ? "border-[#8FAF99]/30"
+                    : "border-[#A9C4B2]/25";
               return (
                 <div
                   key={s.idx}
                   data-reveal-item
                   data-tilt="true"
-                  className={`motion-card relative rounded-card border ${tone} bg-surface p-6 hover:border-accent`}
+                  className={`motion-card relative rounded-xl border ${tone} bg-[#F8FAF8] p-6 shadow-[0_12px_35px_rgba(9,23,15,.04)] hover:border-[#1E4D32]/45`}
                 >
                   <div className="mb-4 flex items-center justify-between">
                     <span className="font-mono text-[11px] uppercase tracking-[2px] text-muted">

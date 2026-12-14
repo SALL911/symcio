@@ -4,19 +4,14 @@ import Link from "next/link";
 import { useState } from "react";
 
 const LINKS: { href: string; label: string }[] = [
-  { href: "/", label: "首頁" },
-  { href: "/dashboard", label: "排行榜" },
   { href: "/brandos", label: "BrandOS 基礎" },
   { href: "/cosmos", label: "品牌宇宙觀" },
-  { href: "/audit", label: "診斷" },
+  { href: "/dashboard", label: "能見度排行榜" },
+  { href: "/tools", label: "工具與診斷" },
   { href: "/baseline", label: "估值就緒度" },
-  { href: "/service", label: "成交系統" },
   { href: "/pricing", label: "方案" },
-  { href: "/ebook", label: "電子書" },
-  { href: "/faq/enterprise", label: "知識庫" },
   { href: "/news", label: "電子報" },
-  { href: "/tools", label: "工具" },
-  { href: "/about", label: "關於" },
+  { href: "/about", label: "關於全識" },
 ];
 
 export function Navigation() {

@@ -32,7 +32,7 @@
 ]}
 </script>
 <style>
-:root{--forest:#2A4D3A;--ink:#1C2A22;--brass:#B8945F;--sage:#5A8A65;--pale:#DCE0C8;--paper:#FFFFFF;--grey:#8A9890;--line:#E3E7E1;}
+:root{--forest:#09170F;--ink:#102B1B;--brass:#A9C4B2;--sage:#1E4D32;--pale:#DCE5DE;--paper:#F8FAF8;--grey:#607368;--line:#A9C4B2;}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Noto Serif TC',serif;font-size:17.5px;line-height:1.85;color:var(--ink);background:var(--paper)}
@@ -44,16 +44,16 @@ a{color:var(--forest)}
 .hairline{border:none;border-top:1px solid var(--brass);width:64px;margin:14px 0 0}
 .num-it{font-style:italic;font-weight:600;color:var(--brass)}
 /* header */
-header{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:50;border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;background:rgba(9,23,15,.97);z-index:50;border-bottom:1px solid rgba(169,196,178,.18)}
 .nav{display:flex;align-items:center;gap:30px;height:66px}
-.logo{font-family:'Noto Sans TC',sans-serif;font-weight:700;letter-spacing:.4em;color:var(--forest);font-size:16px;text-decoration:none}
+.logo{font-family:'Noto Sans TC',sans-serif;font-weight:700;letter-spacing:.4em;color:#FFFFFF;font-size:16px;text-decoration:none}
 .nav-left{display:flex;gap:22px;font-family:'Noto Sans TC',sans-serif;font-size:14px}
-.nav-left a{text-decoration:none;color:var(--ink)}
+.nav-left a{text-decoration:none;color:rgba(255,255,255,.68)}
 .nav-left a:hover{color:var(--brass)}
 .nav-cta{margin-left:auto}
-.btn{display:inline-block;font-family:'Noto Sans TC',sans-serif;background:var(--forest);color:#fff;padding:13px 30px;text-decoration:none;font-weight:700;border:none;font-size:15.5px;cursor:pointer;letter-spacing:.06em}
-.btn:hover{background:#1F3D2C}
-.btn.ghost{background:transparent;color:var(--forest);border:1px solid var(--forest)}
+.btn{display:inline-block;font-family:'Noto Sans TC',sans-serif;background:#A9C4B2;color:#09170F;padding:13px 30px;text-decoration:none;font-weight:700;border:none;font-size:15.5px;cursor:pointer;letter-spacing:.06em;border-radius:6px;transition:.25s ease}
+.btn:hover{background:#D9E6DE;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:#C8D8CE;border:1px solid rgba(169,196,178,.35);border-radius:6px}
 /* masthead */
 .masthead{padding:84px 0 72px}
 .mast-grid{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center}
@@ -62,7 +62,7 @@ header{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:50;border-
 .byline{font-family:'Noto Sans TC',sans-serif;font-size:12.5px;color:var(--grey);letter-spacing:.12em;margin-top:26px}
 .mast-cta{margin-top:34px;display:flex;gap:16px;flex-wrap:wrap}
 /* duotone photo */
-.photo{position:relative;overflow:hidden}
+.photo{position:relative;overflow:hidden;border:1px solid rgba(169,196,178,.24);border-radius:10px}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.02) brightness(.98)}
 .photo::after{content:"";position:absolute;inset:0;background:var(--forest);mix-blend-mode:soft-light;opacity:.85}
 .photo::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(42,77,58,.22),rgba(184,148,95,.10));z-index:1}
@@ -75,14 +75,14 @@ h2{font-size:clamp(25px,3.2vw,33px)}
 .ex-sub{color:#4a584f;max-width:40em;margin-top:6px}
 /* big numbers row */
 .bignums{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid var(--line)}
-.bignum{padding:30px 26px 6px;border-left:1px solid var(--line)}
+.bignum{padding:30px 26px 6px;border-left:1px solid rgba(169,196,178,.24)}
 .bignum:first-child{border-left:none;padding-left:0}
 .bignum b{font-size:clamp(38px,4.6vw,56px);font-style:italic;font-weight:600;color:var(--forest);display:block;line-height:1.1}
 .bignum span{display:block;font-size:15px;color:#3c4a41;margin-top:8px}
 .bignum i{display:block;font-style:normal;font-family:'Noto Sans TC',sans-serif;font-size:11.5px;color:var(--grey);margin-top:10px;letter-spacing:.04em}
 /* four groups editorial rows */
-.rows{margin-top:38px;border-top:1px solid var(--line)}
-.rowx{display:grid;grid-template-columns:72px 56px 1fr 1.25fr;gap:22px;align-items:start;padding:26px 0;border-bottom:1px solid var(--line)}
+.rows{margin-top:38px;border-top:1px solid rgba(169,196,178,.30)}
+.rowx{display:grid;grid-template-columns:72px 56px 1fr 1.25fr;gap:22px;align-items:start;padding:26px 0;border-bottom:1px solid rgba(169,196,178,.22)}
 .rowx .n{font-size:30px;font-style:italic;font-weight:600;color:var(--brass);line-height:1.2}
 .rowx h3{font-size:19px;padding-top:2px}
 .rowx p{font-size:15.5px;color:#3c4a41}
@@ -106,7 +106,7 @@ h2{font-size:clamp(25px,3.2vw,33px)}
 .rangeitem .rhead{display:flex;justify-content:space-between;margin-bottom:10px}
 .rangeitem output{font-family:'Noto Serif TC',serif;font-style:italic;font-weight:600;color:var(--brass);font-size:18px}
 input[type=range]{width:100%;accent-color:#2A4D3A;height:26px;cursor:pointer}
-.scorebox{position:sticky;top:90px;border:1px solid var(--line);background:#fff;padding:34px 32px}
+.scorebox{position:sticky;top:90px;border:1px solid rgba(169,196,178,.28);background:#09170F;color:#fff;padding:34px 32px;border-radius:10px}
 .scorebox .label{display:block}
 #scoreVal{font-size:96px;font-style:italic;font-weight:600;color:var(--forest);line-height:1;display:block;margin:14px 0 2px}
 #scoreVal small{font-size:28px;color:var(--grey);font-style:normal}
@@ -126,46 +126,47 @@ input[type=range]{width:100%;accent-color:#2A4D3A;height:26px;cursor:pointer}
 .step .g{font-size:15px;color:#4a584f}
 /* form */
 .formwrap{max-width:820px;margin:44px auto 0}
-fieldset{border:none;margin-bottom:34px;border-top:1px solid var(--brass);padding-top:22px}
+fieldset{border:none;margin-bottom:34px;border-top:1px solid rgba(169,196,178,.35);padding-top:22px}
 legend{font-weight:900;color:var(--forest);font-size:19px;transform:translateY(-50%);background:#fff;padding-right:16px}
 legend small{font-family:'Noto Sans TC',sans-serif;font-weight:400;color:var(--grey);font-size:12.5px;margin-left:10px;letter-spacing:.05em}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px}
 label{font-family:'Noto Sans TC',sans-serif;font-size:13.5px;font-weight:500;display:block;color:#3c4a41}
-input,select,textarea{width:100%;padding:11px 2px;border:none;border-bottom:1px solid #C9D1C9;font-family:'Noto Sans TC',sans-serif;font-size:15.5px;margin-top:2px;background:transparent;border-radius:0}
-input:focus,select:focus,textarea:focus{outline:none;border-bottom:2px solid var(--forest)}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid rgba(169,196,178,.38);font-family:'Noto Sans TC',sans-serif;font-size:15.5px;margin-top:5px;background:#fff;border-radius:6px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#1E4D32;box-shadow:0 0 0 3px rgba(169,196,178,.18)}
 .full{grid-column:1/-1}
 .consent{display:flex;gap:12px;align-items:flex-start;margin:6px 0 22px;font-family:'Noto Sans TC',sans-serif;font-size:13.5px;font-weight:400;color:#3c4a41}
 .consent input{width:auto;margin-top:5px}
 .finehint{font-family:'Noto Sans TC',sans-serif;font-size:12px;color:var(--grey);margin-top:12px;line-height:1.7}
 #form-msg{display:none;background:var(--pale);color:var(--forest);padding:18px;font-weight:700;margin-top:16px;font-family:'Noto Sans TC',sans-serif}
 /* faq */
-details{border-bottom:1px solid var(--line);padding:18px 0}
-details:first-of-type{border-top:1px solid var(--line);margin-top:34px}
+details{border-bottom:1px solid rgba(169,196,178,.28);padding:18px 0}
+details:first-of-type{border-top:1px solid rgba(169,196,178,.28);margin-top:34px}
 summary{font-weight:700;color:var(--forest);cursor:pointer;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
 summary::after{content:"+";color:var(--brass);font-style:italic;font-size:22px;flex:none}
 details[open] summary::after{content:"−"}
 details p{margin-top:12px;font-size:15.5px;color:#3c4a41;max-width:46em}
 /* footer */
-footer{background:var(--forest);color:var(--pale);padding:56px 0 36px;font-family:'Noto Sans TC',sans-serif;font-size:14px;margin-top:40px}
+footer{background:#09170F;color:var(--pale);padding:56px 0 36px;font-family:'Noto Sans TC',sans-serif;font-size:14px;margin-top:40px}
 .f-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}
 .f-grid h4{color:#fff;letter-spacing:.2em;font-size:13px;margin-bottom:14px;font-weight:700}
 footer a{color:var(--pale);text-decoration:none}
 footer a:hover{color:var(--brass)}
 .socials{display:flex;gap:14px;margin-top:16px}
-.socials a{display:inline-flex;width:38px;height:38px;border:1px solid var(--sage);border-radius:50%;align-items:center;justify-content:center}
+.socials a{display:inline-flex;width:38px;height:38px;border:1px solid rgba(169,196,178,.28);border-radius:50%;align-items:center;justify-content:center}
 .socials svg{width:17px;height:17px;fill:var(--pale)}
-.disclaim{border-top:1px solid #3d5c4a;margin-top:38px;padding-top:20px;font-size:11.5px;color:var(--grey);line-height:1.9}
+.disclaim{border-top:1px solid rgba(169,196,178,.18);margin-top:38px;padding-top:20px;font-size:11.5px;color:rgba(220,229,222,.58);line-height:1.9}
 @media(max-width:880px){.mast-grid,.tool-grid{grid-template-columns:1fr}.mast-photo{aspect-ratio:16/9;border-left:none;border-top:1px solid var(--brass)}.bignums{grid-template-columns:1fr}.bignum{border-left:none;padding-left:0;border-top:1px solid var(--line)}.bignum:first-child{border-top:none}.rowx{grid-template-columns:48px 1fr;grid-template-rows:auto auto}.rowx .gicon{display:none}.rowx p{grid-column:1/-1}.step{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.f-grid{grid-template-columns:1fr}.nav-left{display:none}.scorebox{position:static}}
 </style>
 </head>
 <body id="top">
 
 <header><div class="wrap nav">
-  <a class="logo" href="#top">BRANDOS</a>
+  <a class="logo" href="/"><img src="/symcio-logo-white.svg" alt="Symcio" style="height:28px;width:auto;vertical-align:middle"></a>
   <nav class="nav-left">
-    <!-- TODO: 會員登入／註冊 連到 HubSpot 會員入口（README §3） -->
-    <a href="#login" data-todo="hubspot-member-login">會員登入</a>
-    <a href="#register" data-todo="hubspot-member-register">註冊</a>
+    <a href="/brandos">BrandOS 基礎</a>
+    <a href="/cosmos">品牌宇宙觀</a>
+    <a href="/tools">工具與診斷</a>
+    <a href="/news">全識週報</a>
     <a href="mailto:sall@symcio.tw">聯絡我們</a>
   </nav>
   <div class="nav-cta"><a class="btn" href="#readiness">自評就緒度</a></div>

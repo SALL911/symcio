@@ -28,32 +28,13 @@ export function Footer() {
               產品
             </div>
             <ul className="mt-4 space-y-2 text-sm text-white/60">
-              <li><Link href="/dashboard" className="no-underline hover:text-[#D9E6DE]">AI 能見度排行榜</Link></li>
-              <li><Link href="/audit" className="no-underline hover:text-[#D9E6DE]">Brand AI Audit</Link></li>
-              <li><Link href="/baseline" className="no-underline hover:text-[#D9E6DE]">品牌估值就緒度檢核</Link></li>
-              <li><Link href="/service" className="no-underline hover:text-[#D9E6DE]">AI 獲客成交系統</Link></li>
-              <li><Link href="/ebook" className="no-underline hover:text-[#D9E6DE]">BCI 方法論電子書 · NT$390</Link></li>
-              <li><Link href="/pricing" className="no-underline hover:text-[#D9E6DE]">方案與定價</Link></li>
-              <li><Link href="/tools" className="no-underline hover:text-[#D9E6DE]">工具套件</Link></li>
               <li><Link href="/brandos" className="no-underline hover:text-[#D9E6DE]">BrandOS 基礎</Link></li>
               <li><Link href="/cosmos" className="no-underline hover:text-[#D9E6DE]">品牌治理宇宙觀</Link></li>
-              <li>
-                <a href="https://symcio.gumroad.com/" target="_blank" rel="noopener noreferrer" className="no-underline hover:text-[#D9E6DE]">
-                  Gumroad 工具商店
-                </a>
-              </li>
+              <li><Link href="/tools" className="no-underline hover:text-[#D9E6DE]">工具與診斷</Link></li>
+              <li><Link href="/baseline" className="no-underline hover:text-[#D9E6DE]">品牌估值就緒度檢核</Link></li>
+              <li><Link href="/pricing" className="no-underline hover:text-[#D9E6DE]">方案與定價</Link></li>
+              <li><Link href="/news" className="no-underline hover:text-[#D9E6DE]">Symcio 全識週報</Link></li>
               <li><Link href="/faq/enterprise" className="no-underline hover:text-[#D9E6DE]">知識庫</Link></li>
-              <li><Link href="/news" className="no-underline hover:text-[#D9E6DE]">每週電子報</Link></li>
-              <li>
-                <a
-                  href="https://symcio-research.netlify.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="no-underline hover:text-[#D9E6DE]"
-                >
-                  Policy Research ↗
-                </a>
-              </li>
               <li><Link href="/about" className="no-underline hover:text-[#D9E6DE]">關於 Symcio</Link></li>
             </ul>
           </div>
