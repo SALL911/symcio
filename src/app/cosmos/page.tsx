@@ -112,6 +112,50 @@ const OBSERVATION_STORIES = [
     source:
       "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
   },
+  {
+    code: "CASE 05",
+    title: "專業局處比多領域部會更聚焦",
+    signal: "新北地政局 1,002 筆，全部集中不動產與地政",
+    story:
+      "地方專業局處常圍繞單一領域發布，中央大型部會則跨多領域。數量相近不代表治理複雜度相同。",
+    lens: "品牌敘事不能只看資料量；要看核心領域、跨領域依賴與專業責任是否清楚。",
+    module: "Evidence × BCS",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 06",
+    title: "主計冠軍不代表每筆都活躍",
+    signal: "主計總處 1,950 筆，近一年更新 347 筆",
+    story:
+      "主計總處的資料集量冠軍，但近一年更新率只有 17.8%；臺北市主計處 714 筆資料則全部維持活躍。",
+    lens: "發布量、更新率與可用性要分欄，不應只以總量替代資料品質結論。",
+    module: "BCS × Evidence",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 07",
+    title: "冠軍機關也會遇到檔案失聯",
+    signal: "主計總處檔案主機失回應，1,533 筆資料受影響",
+    story:
+      "目錄上的冠軍機關不是例外。檔案伺服器失聯後，單一發布總量會連帶失去可下載性與可信度。",
+    lens: "穩定性不是一個機關的美稱，而是持續監看、備援與可用性健康度的治理結果。",
+    module: "Evidence × AI Simulator",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 08",
+    title: "長尾機關同樣構成總體",
+    signal: "81 個機關只發布 1 筆資料，801 個機關合計 30,100 筆",
+    story:
+      "最終圖譜不是由少數大戶獨占。超過一半資料集散落在前 44 名以外的長尾機關。",
+    lens: "品牌或政策治理不能只盯大名單；長尾來源、地方單位與小機關同樣需要被納入證據地圖。",
+    module: "Evidence × BCI",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
 ];
 
 const QUESTION_OBSERVATORIES = [
