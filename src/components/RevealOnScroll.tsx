@@ -4,6 +4,7 @@ import { useEffect } from "react";
 
 export function RevealOnScroll() {
   useEffect(() => {
+    document.documentElement.classList.add("js-motion");
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       document.querySelectorAll("[data-reveal]").forEach((element) => {
         element.classList.add("is-visible");
