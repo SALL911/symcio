@@ -405,6 +405,33 @@ const HS_PORTAL_ID="244117180", HS_FORM_GUID="84e9041f-af26-4d2a-8551-0455ed6e31
 const HS_ENDPOINT=`https://api-na2.hsforms.com/submissions/v3/integration/submit/${HS_PORTAL_ID}/${HS_FORM_GUID}`;
 const DIRECT={email:"email",fullname:"firstname",phone:"phone",company:"company",website:"website"};
 const LABELS={tax_id:"統一編號",brand_name:"品牌名稱",trademark_nos:"商標註冊號",tm_owner:"商標權屬人",patents:"專利",copyright_docs:"著作權歸屬文件",license_contracts:"授權合約",revenue_model:"營收模式",citations:"媒體與佐證",role:"角色",goal:"最想解決的一件事",readiness_self_score:"就緒度自評分數",readiness_gaps:"自評前三缺口",gbaa_share_consent:"同意去識別化分享GBAA"};
+/* ===== 來源歸因：擷取 UTM 與外部連入，存 sessionStorage，提交時併入 baseline_details ===== */
+const ATTRIB_KEY="brandos_attrib";
+const ATTRIB_LABELS={utm_source:"來源平台",utm_medium:"來源管道",utm_campaign:"行銷活動",utm_content:"素材識別",utm_term:"關鍵字",landing:"到達頁",referrer:"外部連入"};
+(function captureAttrib(){
+  try{
+    const q=new URLSearchParams(location.search), hit={};
+    ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"].forEach(k=>{
+      const v=q.get(k); if(v) hit[k]=v.slice(0,120);
+    });
+    const ref=document.referrer||"";
+    const external=ref && ref.indexOf(location.hostname)===-1;
+    if(Object.keys(hit).length===0 && !external) return;   // 直接流量：保留既有歸因，不覆蓋
+    hit.landing=location.origin+location.pathname;
+    if(external) hit.referrer=ref.slice(0,200);
+    sessionStorage.setItem(ATTRIB_KEY,JSON.stringify(hit));
+  }catch(e){}
+})();
+function attribLines(){
+  try{
+    const raw=sessionStorage.getItem(ATTRIB_KEY); if(!raw) return [];
+    const a=JSON.parse(raw);
+    return Object.keys(ATTRIB_LABELS).filter(k=>a[k]).map(k=>ATTRIB_LABELS[k]+"："+a[k]);
+  }catch(e){ return []; }
+}
+function hsCookie(){
+  const m=document.cookie.match(/(?:^|;\s*)hubspotutk=([^;]+)/); return m?m[1]:null;
+}
 document.getElementById("baselineForm").addEventListener("submit", async function(e){
   e.preventDefault();
   const f=new FormData(this); const fields=[]; const extra=[];
@@ -413,8 +440,11 @@ document.getElementById("baselineForm").addEventListener("submit", async functio
     if(DIRECT[name]) fields.push({name:DIRECT[name],value:v});
     else extra.push((LABELS[name]||name)+"："+v);
   }
+  const attrib=attribLines(); if(attrib.length) extra.unshift.apply(extra,attrib);
   if(extra.length) fields.push({name:"baseline_details",value:extra.join("\n")});
-  const payload={fields,context:{pageUri:location.href,pageName:document.title},
+  const ctx={pageUri:location.href,pageName:document.title};
+  const hutk=hsCookie(); if(hutk) ctx.hutk=hutk;
+  const payload={fields,context:ctx,
     legalConsentOptions:{consent:{consentToProcess:true,text:"同意 BrandOS 營運團隊依隱私權政策處理資料",communications:[{value:true,subscriptionTypeId:999,text:"同意接收電子報與服務通知"}]}}};
   const btn=this.querySelector("button[type=submit]"); btn.disabled=true; btn.textContent="送出中…";
   try{
