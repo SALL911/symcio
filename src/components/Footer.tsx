@@ -30,6 +30,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2 text-sm text-white/60">
               <li><Link href="/dashboard" className="no-underline hover:text-[#D9E6DE]">AI 能見度排行榜</Link></li>
               <li><Link href="/audit" className="no-underline hover:text-[#D9E6DE]">Brand AI Audit</Link></li>
+              <li><Link href="/baseline" className="no-underline hover:text-[#D9E6DE]">品牌估值就緒度檢核</Link></li>
               <li><Link href="/service" className="no-underline hover:text-[#D9E6DE]">AI 獲客成交系統</Link></li>
               <li><Link href="/ebook" className="no-underline hover:text-[#D9E6DE]">BCI 方法論電子書 · NT$390</Link></li>
               <li><Link href="/pricing" className="no-underline hover:text-[#D9E6DE]">方案與定價</Link></li>

@@ -9,6 +9,7 @@ const LINKS: { href: string; label: string }[] = [
   { href: "/brandos", label: "BrandOS 基礎" },
   { href: "/cosmos", label: "品牌宇宙觀" },
   { href: "/audit", label: "診斷" },
+  { href: "/baseline", label: "估值就緒度" },
   { href: "/service", label: "成交系統" },
   { href: "/pricing", label: "方案" },
   { href: "/ebook", label: "電子書" },

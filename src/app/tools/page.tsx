@@ -11,6 +11,14 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    code: "00",
+    name: "品牌估值前置檢核",
+    desc: "一次收齊身分、商標權屬、授權收入與第三方佐證，60 秒得到可估值就緒度與優先缺口。",
+    href: "/baseline",
+    cta: "開始檢核",
+    free: true,
+  },
+  {
     code: "01",
     name: "Brand AI Audit",
     desc: "3 分鐘完成 BCI 品牌資本指數診斷。跨 4 引擎 + 雷達圖 + 競品對比 + PDF 報告。",

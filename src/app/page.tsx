@@ -269,6 +269,12 @@ export default function HomePage() {
               >
                 查看能見度排行
               </Link>
+              <Link
+                href="/baseline"
+                className="inline-flex h-12 items-center justify-center rounded-md border border-[#A9C4B2]/20 bg-[#A9C4B2]/[0.05] px-6 text-sm font-semibold text-[#C8D8CE] no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-[#A9C4B2]/55"
+              >
+                品牌估值就緒度檢核
+              </Link>
             </div>
             <div className="mt-10 grid grid-cols-2 gap-x-6 gap-y-3 border-t border-white/10 pt-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/45 sm:flex sm:flex-wrap sm:gap-x-6">
               <span>4-Engine scan</span>
