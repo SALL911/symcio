@@ -1,0 +1,674 @@
+.ecosystem {
+  overflow: hidden;
+  padding: 72px 28px 56px;
+  background: #f5f2ea;
+  color: #20352c;
+}
+
+.shell {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.6fr) minmax(380px, 1.4fr);
+  gap: 16px 48px;
+  align-items: start;
+  padding: 0 6px 40px;
+}
+
+.eyebrow {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  margin: 0;
+  color: #315746;
+  font: 500 11px/1.5 "IBM Plex Mono", monospace;
+  letter-spacing: 0.16em;
+}
+
+.eyebrowMark {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #b29662;
+  box-shadow: 0 0 0 4px rgb(178 150 98 / 14%);
+}
+
+.introCopy {
+  max-width: 720px;
+}
+
+.kicker {
+  margin: 0 0 14px;
+  color: #9a8050;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.introCopy h2 {
+  margin: 0;
+  color: #102a20;
+  font: 600 clamp(32px, 4.7vw, 54px) / 1.42 "Noto Serif TC", "Songti TC", serif;
+  letter-spacing: 0.035em;
+  overflow-wrap: anywhere;
+}
+
+.lede {
+  max-width: 675px;
+  margin: 18px 0 0;
+  color: #647267;
+  font-size: 15px;
+  line-height: 1.95;
+}
+
+.introMeta {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  color: #6f786e;
+  font-size: 11px;
+}
+
+.metaDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6d9477;
+}
+
+.metaSeparator {
+  width: 1px;
+  height: 12px;
+  margin: 0 3px;
+  background: #d6cfbf;
+}
+
+.diagramCard {
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 42% 52%, rgb(78 116 91 / 18%), transparent 44%),
+    linear-gradient(140deg, #173629, #10271e 76%);
+  box-shadow: 0 24px 70px rgb(32 53 44 / 13%);
+  color: #f2f0e7;
+}
+
+.diagramHeading {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 30px 34px 0;
+}
+
+.eyebrowLight {
+  color: #bbcca9;
+  font-size: 10px;
+}
+
+.diagramHeading h3 {
+  margin: 8px 0 0;
+  color: #f4f1e7;
+  font: 500 clamp(20px, 2.5vw, 27px) / 1.55 "Noto Serif TC", "Songti TC", serif;
+  letter-spacing: 0.03em;
+}
+
+.motionToggle {
+  display: inline-flex;
+  min-width: 122px;
+  min-height: 40px;
+  gap: 9px;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgb(231 221 193 / 36%);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 4%);
+  color: #eee8d8;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.motionToggle:hover,
+.motionToggle:focus-visible {
+  border-color: #e1cc9a;
+  background: rgb(255 255 255 / 9%);
+}
+
+.motionToggle:focus-visible,
+.stepButton:focus-visible,
+.diagramScroll:focus-visible {
+  outline: 2px solid #e6ce93;
+  outline-offset: 3px;
+}
+
+.motionIcon {
+  font: 500 11px "IBM Plex Mono", monospace;
+}
+
+.diagramScroll {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #708b76 transparent;
+  scrollbar-width: thin;
+}
+
+.systemDiagram {
+  display: block;
+  width: 100%;
+  min-width: 820px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.diagramGuides path {
+  fill: none;
+  stroke: rgb(216 223 207 / 12%);
+  stroke-width: 1;
+}
+
+.diagramGuides text,
+.branchCount {
+  fill: #a4b8a4;
+  font: 10px "IBM Plex Mono", monospace;
+  letter-spacing: 0.08em;
+}
+
+.rootHalo {
+  fill: rgb(151 191 160 / 9%);
+  stroke: rgb(151 191 160 / 22%);
+  stroke-width: 1;
+}
+
+.rootRing {
+  fill: #214634;
+  stroke: #b7c8a9;
+  stroke-opacity: 0.65;
+  stroke-width: 1;
+}
+
+.mountainMark {
+  fill: none;
+  stroke: #dfc990;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+}
+
+.rootTitle {
+  fill: #f1eee3;
+  font: 600 14px "Noto Serif TC", "Songti TC", serif;
+}
+
+.rootCaption {
+  fill: #b0bead;
+  font: 9px "Noto Sans TC", sans-serif;
+}
+
+.watershedBranches path {
+  fill: none;
+  stroke: url("#ecosystem-river-gradient");
+  stroke-dasharray: 4 7;
+  stroke-linecap: round;
+  stroke-width: 1.5;
+  opacity: 0.82;
+}
+
+.watershedBranches circle {
+  fill: #d7c58c;
+}
+
+.watershedLabels text:not(.branchCount) {
+  fill: #d7e0d1;
+  font: 10px "Noto Sans TC", sans-serif;
+}
+
+.nodeLink {
+  fill: none;
+  stroke: rgb(210 205 177 / 34%);
+  stroke-dasharray: 3 6;
+  stroke-width: 1.2;
+}
+
+.node {
+  stroke-width: 1;
+}
+
+.nodeDemand {
+  fill: #3a644d;
+  stroke: #88ae91;
+}
+
+.nodePlatform {
+  fill: #7d7651;
+  stroke: #dbca94;
+}
+
+.nodeSupply {
+  fill: #2e5e58;
+  stroke: #91c2af;
+}
+
+.threeNodes text:not(.triadLabel, .triadNote) {
+  fill: #f7f2e7;
+  font: 11px "Noto Sans TC", sans-serif;
+}
+
+.nodeSub {
+  fill: #d5dac9;
+  font: 8px "Noto Sans TC", sans-serif;
+}
+
+.triadLabel {
+  fill: #e2d7b4;
+  font: 11px "Noto Serif TC", serif;
+}
+
+.triadNote {
+  fill: #a6b7a5;
+  font: 8px "IBM Plex Mono", monospace;
+}
+
+.flowPath {
+  fill: none;
+  stroke: url("#ecosystem-river-gradient");
+  stroke-dasharray: 5 7;
+  stroke-linecap: round;
+  stroke-width: 2;
+  animation: riverFlow 1.7s linear infinite;
+}
+
+.flowPathSecondary {
+  stroke: #cbb57d;
+  animation-duration: 2.1s;
+}
+
+.flowIn {
+  stroke-width: 1.5;
+}
+
+.feedbackPath {
+  fill: none;
+  stroke: #88ad91;
+  stroke-dasharray: 2 7;
+  stroke-linecap: round;
+  stroke-width: 1.5;
+  opacity: 0.85;
+  animation: riverFlow 3s linear infinite;
+}
+
+.stackOutline {
+  fill: rgb(235 240 227 / 4%);
+  stroke: rgb(218 226 208 / 28%);
+  stroke-width: 1;
+}
+
+.layerRect {
+  stroke-width: 0.75;
+}
+
+.layer5 {
+  fill: #af9157;
+  stroke: #d5bc83;
+}
+
+.layer4 {
+  fill: #3a624c;
+  stroke: #74957a;
+}
+
+.layer3 {
+  fill: #587a61;
+  stroke: #93aa8c;
+}
+
+.layer2 {
+  fill: #365c4e;
+  stroke: #6f9986;
+}
+
+.layer1 {
+  fill: #294d3f;
+  stroke: #668d7c;
+}
+
+.layerNumber {
+  fill: #f0dfb0;
+  font: 500 11px "IBM Plex Mono", monospace;
+}
+
+.layerName {
+  fill: #f1f0e6;
+  font: 500 11px "Noto Sans TC", sans-serif;
+}
+
+.stackCaption {
+  fill: #a9bbac;
+  font: 9px "Noto Sans TC", sans-serif;
+}
+
+.orbit {
+  fill: none;
+  stroke: rgb(198 210 188 / 38%);
+  stroke-width: 1;
+}
+
+.orbitOne {
+  stroke-dasharray: 3 7;
+  animation: orbit 36s linear infinite;
+  transform-origin: 1018px 260px;
+}
+
+.orbitTwo {
+  stroke: rgb(209 190 139 / 30%);
+  stroke-dasharray: 2 6;
+  animation: orbitReverse 48s linear infinite;
+  transform-origin: 1018px 260px;
+}
+
+.orbitSpoke {
+  fill: none;
+  stroke: rgb(198 210 188 / 14%);
+  stroke-width: 1;
+}
+
+.governanceCenter {
+  fill: #e1c98f;
+  stroke: #f3e7c7;
+  stroke-width: 1;
+}
+
+.governanceCenterLabel {
+  fill: #263d2f;
+  font: 600 11px "Noto Sans TC", sans-serif;
+}
+
+.orbitCard {
+  fill: #214332;
+  stroke: #79947a;
+  stroke-width: 0.8;
+}
+
+.orbitCardGold {
+  fill: #88734d;
+  stroke: #d2bd86;
+}
+
+.orbitLabel {
+  fill: #f0eee3;
+  font: 9px "Noto Sans TC", sans-serif;
+}
+
+.governanceCaption {
+  fill: #bec9b7;
+  font: 9px "Noto Sans TC", sans-serif;
+}
+
+.movingParticles {
+  filter: drop-shadow(0 0 5px rgb(225 201 143 / 70%));
+}
+
+.feedbackLabel rect {
+  fill: #1b3a2c;
+  stroke: #809679;
+  stroke-width: 0.8;
+}
+
+.feedbackLabel text {
+  fill: #e8dfc7;
+  font: 9px "Noto Sans TC", sans-serif;
+}
+
+.systemDiagram[data-stage="0"] .watershedRoot,
+.systemDiagram[data-stage="0"] .watershedBranches,
+.systemDiagram[data-stage="0"] .watershedLabels,
+.systemDiagram[data-stage="1"] .threeNodes,
+.systemDiagram[data-stage="2"] .brandosStack,
+.systemDiagram[data-stage="3"] .governanceNodes,
+.systemDiagram[data-stage="4"] .feedbackPath,
+.systemDiagram[data-stage="4"] .feedbackLabel {
+  filter: drop-shadow(0 0 7px rgb(225 201 143 / 55%));
+}
+
+.flowLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 28px;
+  align-items: center;
+  padding: 2px 34px 22px;
+  color: #bbc8b7;
+  font-size: 10px;
+}
+
+.flowLegend span {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.flowLegend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.legendWater {
+  background: #8db9a2;
+}
+
+.legendGold {
+  background: #d5bc83;
+}
+
+.legendSage {
+  background: #b6d5bd;
+}
+
+.flowCaption {
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 16px;
+  align-items: center;
+  min-height: 115px;
+  padding: 20px 34px 24px;
+  border-top: 1px solid rgb(222 224 207 / 16%);
+  background: rgb(6 20 14 / 20%);
+}
+
+.captionIndex {
+  color: #e1cc9a;
+  font: 500 20px "IBM Plex Mono", monospace;
+}
+
+.captionCopy h4 {
+  margin: 0;
+  color: #f0ead9;
+  font: 500 14px/1.6 "Noto Serif TC", "Songti TC", serif;
+}
+
+.captionCopy p {
+  max-width: 680px;
+  margin: 5px 0 0;
+  color: #b9c5b6;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.stepControls {
+  display: flex;
+  gap: 6px;
+}
+
+.stepButton {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgb(215 221 202 / 28%);
+  border-radius: 50%;
+  background: transparent;
+  color: #b5c3b4;
+  cursor: pointer;
+  font: 10px "IBM Plex Mono", monospace;
+  transition: background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.stepButton:hover {
+  border-color: #c8b47d;
+  color: #f2e8ce;
+}
+
+.stepButton[aria-current="step"] {
+  border-color: #ddc98e;
+  background: #dfca91;
+  color: #20362a;
+}
+
+.sourceNote {
+  display: grid;
+  gap: 5px;
+  margin: 28px 6px 0;
+  padding-top: 14px;
+  border-top: 1px solid #d6cfbf;
+  color: #777d72;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.diagramCard[data-paused="true"] .flowPath,
+.diagramCard[data-paused="true"] .feedbackPath,
+.diagramCard[data-paused="true"] .orbit {
+  animation-play-state: paused;
+}
+
+.diagramCard[data-paused="true"] .movingParticles {
+  visibility: hidden;
+}
+
+@keyframes riverFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (max-width: 760px) {
+  .ecosystem {
+    padding: 48px 18px 40px;
+  }
+
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 2px 28px;
+  }
+
+  .introMeta {
+    grid-column: auto;
+  }
+
+  .introCopy h2 {
+    font-size: clamp(31px, 8.2vw, 45px);
+  }
+
+  .lede {
+    font-size: 13px;
+  }
+
+  .diagramCard {
+    border-radius: 16px;
+  }
+
+  .diagramHeading {
+    padding: 24px 20px 0;
+  }
+
+  .motionToggle {
+    min-width: 42px;
+    width: 42px;
+    padding: 0;
+  }
+
+  .motionLabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  .systemDiagram {
+    min-width: 790px;
+  }
+
+  .flowLegend {
+    gap: 9px 16px;
+    padding: 2px 20px 20px;
+    font-size: 9px;
+  }
+
+  .flowCaption {
+    grid-template-columns: 34px 1fr;
+    gap: 11px;
+    padding: 18px 20px 20px;
+  }
+
+  .stepControls {
+    grid-column: 2;
+    margin-top: 4px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ecosystem {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .introMeta {
+    font-size: 10px;
+  }
+
+  .flowLegend {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecosystem *,
+  .ecosystem *::before,
+  .ecosystem *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .movingParticles {
+    display: none;
+  }
+}
