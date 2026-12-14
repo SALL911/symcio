@@ -532,14 +532,51 @@ export default function HomePage() {
             從診斷到資本化的完整路徑。左列 ESG,右列 Capital / Sustainable governance,兩條治理軸貫穿四個板塊。
           </p>
 
-          <figure data-reveal-item data-tilt="true" className="stage-map-frame motion-card mt-8 overflow-hidden rounded-xl p-2.5">
+          <figure data-reveal-item className="mt-8 overflow-hidden rounded-2xl border border-[#A9C4B2]/20 bg-[#09170F] p-5 md:p-8">
             <div aria-hidden className="stage-map-glow" />
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/brandos-four-stages.jpg"
-              alt="品牌資產升級的四大板塊示意圖"
-              className="stage-map-image"
-            />
+            <div className="relative">
+              <div className="flex items-center justify-between border-b border-[#A9C4B2]/12 pb-4">
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                  Brand Capital Upgrade Path
+                </p>
+                <p className="hidden font-mono text-[10px] uppercase tracking-[0.16em] text-white/35 sm:block">
+                  Stage 0 → Stage 8
+                </p>
+              </div>
+              <div className="mt-6 grid gap-3 md:grid-cols-4">
+                {STAGES.map((stage, index) => (
+                  <div
+                    key={stage.idx}
+                    className="group relative overflow-hidden rounded-lg border border-[#A9C4B2]/18 bg-white/[0.025] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#A9C4B2]/45 hover:bg-[#A9C4B2]/[0.055]"
+                  >
+                    <div className="flex items-center justify-between">
+                      <span className="font-mono text-[10px] text-[#A9C4B2]">
+                        STAGE {String(index * 2).padStart(2, "0")}
+                      </span>
+                      <span className="text-sm font-semibold text-white/35">{stage.idx}</span>
+                    </div>
+                    <h3 className="mt-5 text-base font-semibold leading-snug text-white">
+                      {stage.title.replace(/^板塊[一二三四] · /, "")}
+                    </h3>
+                    <p className="mt-3 font-mono text-[9px] uppercase leading-relaxed tracking-[0.08em] text-white/40">
+                      {stage.sub}
+                    </p>
+                    <div className="mt-5 h-px bg-gradient-to-r from-[#A9C4B2]/35 to-transparent" />
+                    <p className="mt-4 text-xs leading-relaxed text-white/52">
+                      {stage.desc}
+                    </p>
+                    {index < STAGES.length - 1 && (
+                      <span
+                        aria-hidden
+                        className="absolute -right-3 top-1/2 hidden h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full border border-[#A9C4B2]/20 bg-[#09170F] font-mono text-xs text-[#A9C4B2] md:flex"
+                      >
+                        →
+                      </span>
+                    )}
+                  </div>
+                ))}
+              </div>
+            </div>
           </figure>
 
           {/* Legend */}
@@ -567,7 +604,7 @@ export default function HomePage() {
                   key={s.idx}
                   data-reveal-item
                   data-tilt="true"
-                  className={`motion-card relative rounded-xl border ${tone} bg-[#F8FAF8] p-6 shadow-[0_12px_35px_rgba(9,23,15,.04)] hover:border-[#1E4D32]/45`}
+                  className={`motion-card relative rounded-lg border ${tone} bg-[#F8FAF8] p-5 shadow-none hover:border-[#1E4D32]/45`}
                 >
                   <div className="mb-4 flex items-center justify-between">
                     <span className="font-mono text-[11px] uppercase tracking-[2px] text-muted">
