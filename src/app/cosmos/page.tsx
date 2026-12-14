@@ -67,6 +67,53 @@ const OBSERVATION_LAYERS = [
   ["第四觀測窗", "下一個決策是什麼", "責任人、欄位、期限、覆核與行動"],
 ];
 
+const OBSERVATION_STORIES = [
+  {
+    code: "CASE 01",
+    title: "資料地圖顛覆直覺",
+    signal: "53,346 筆資料集、845 個發布機關",
+    story:
+      "中央部會不是唯一資料地圖。六都市政府合計占 28.8%，地方專業局處也能形成高度集中的領域資料。",
+    lens: "品牌不能只追品牌聲量；也要看資料是由誰發布、誰更新、誰真正承擔維護責任。",
+    module: "Evidence × BCI",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 02",
+    title: "目錄活躍，不等於檔案可用",
+    signal: "776 筆資料、2,328 條下載連結指向同一台主機",
+    story:
+      "宜蘭縣政府目錄九成資料曾在近一年更新，但檔案主機失聯，抽測結果為 0 條可回應。目錄與內容不是同一個證據。",
+    lens: "AIV 或品牌可見度之外，資料可用性、下載韌性與來源可查性同樣構成信任資本。",
+    module: "Evidence × BCS",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 03",
+    title: "發布得多，也可能用得少",
+    signal: "證券期貨局瀏覽 662 萬次、下載 117 萬次",
+    story:
+      "發布資料集數量排名第九的機關，卻成為瀏覽與下載需求最高的來源之一。供給量不是需求價值。",
+    lens: "品牌與渠道治理也要區分曝光、使用、轉換與長期價值，避免把產量誤當成果。",
+    module: "BCI × AI Simulator",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+  {
+    code: "CASE 04",
+    title: "下架不是消失的代名詞",
+    signal: "627 筆下架資料仍保留副本",
+    story:
+      "政府資料可能因改版而整批換發、下架或更名。沒有歷史快照，AI 與品牌只會記住當下，卻看不見時間中的變化。",
+    lens: "版本、快照、更新日期與下架紀錄，應成為品牌證據鏈與企業治理的基本欄位。",
+    module: "BCI × Evidence",
+    source:
+      "https://hub.twinkleai.tw/zh-TW/findings/taiwan-agency-source-map-2026-09",
+  },
+];
+
 const QUESTION_OBSERVATORIES = [
   {
     code: "I",
@@ -375,6 +422,74 @@ export default function CosmosPage() {
                 </div>
               </article>
             ))}
+          </div>
+
+          <div className="mt-12">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
+              <div>
+                <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                  敘事案例
+                </p>
+                <h3 className="mt-3 text-2xl font-semibold md:text-3xl">
+                  從公開資料看品牌治理的反差
+                </h3>
+              </div>
+              <a
+                href="https://hub.twinkleai.tw/zh-TW/findings"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm text-[#C8D8CE] no-underline hover:text-white"
+              >
+                查看 Twinkle Hub 觀星台 →
+              </a>
+            </div>
+
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              {OBSERVATION_STORIES.map((story) => (
+                <article
+                  key={story.code}
+                  data-reveal-item
+                  data-tilt="true"
+                  className="motion-card overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-white/[0.025]"
+                >
+                  <div className="border-b border-[#A9C4B2]/10 px-6 py-5">
+                    <div className="flex items-center justify-between gap-4">
+                      <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#A9C4B2]">
+                        {story.code}
+                      </p>
+                      <span className="rounded-full border border-[#A9C4B2]/20 px-3 py-1 font-mono text-[9px] text-white/42">
+                        {story.module}
+                      </span>
+                    </div>
+                    <h4 className="mt-3 text-xl font-semibold">{story.title}</h4>
+                  </div>
+                  <div className="p-6">
+                    <p className="font-mono text-[11px] leading-relaxed text-[#C8D8CE]">
+                      {story.signal}
+                    </p>
+                    <p className="mt-4 text-sm leading-relaxed text-white/62">
+                      {story.story}
+                    </p>
+                    <div className="mt-5 border-t border-white/8 pt-4">
+                      <p className="text-[10px] uppercase tracking-[0.16em] text-[#A9C4B2]">
+                        品牌治理觀測
+                      </p>
+                      <p className="mt-2 text-sm leading-relaxed text-white/58">
+                        {story.lens}
+                      </p>
+                      <a
+                        href={story.source}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-4 inline-flex text-xs text-[#C8D8CE] no-underline hover:text-white"
+                      >
+                        原始觀星台案例來源 →
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
 
           <div className="mt-10 grid gap-4 border-t border-[#A9C4B2]/15 pt-8 md:grid-cols-2">
