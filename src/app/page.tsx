@@ -423,7 +423,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#A9C4B2]/10 md:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#A9C4B2]/15 bg-[#A9C4B2]/10 md:grid-cols-2 lg:grid-cols-4">
             {BRANDOS_MODULES.map((module) => (
               <article
                 key={module.code}
