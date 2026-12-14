@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
+import { EcosystemAnimation } from "@/components/brandos/EcosystemAnimation";
 
 export const metadata: Metadata = {
   title: "BrandOS｜Symcio 的品牌治理 AI 基礎設施",
@@ -128,6 +129,8 @@ export default function BrandOSPage() {
           </div>
         </div>
       </section>
+
+      <EcosystemAnimation />
 
       <section data-reveal className="border-b border-[#DCE5DE] bg-[#F8FAF8]">
         <div className="mx-auto max-w-6xl px-6 py-20">
