@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { createClient } from "@supabase/supabase-js";
 import { hasKitConfig, subscribeToKit } from "@/brandos/kit/client";
+import { send as sendEmail } from "@/brandos/email/resend";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -38,6 +39,29 @@ async function syncToKit(email: string): Promise<void> {
   }
 }
 
+// 訂閱確認信直接經 Resend 寄出，不依賴 Kit：Kit 只建立訂閱者，不保證寄任何信。
+async function sendWelcome(email: string): Promise<{ ok: boolean; error?: string }> {
+  const from = process.env.RESEND_FROM_ADDRESS || "Symcio <info@symcio.tw>";
+  const html = `<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"></head>
+<body style="margin:0;font-family:-apple-system,Segoe UI,Noto Sans TC,sans-serif;background:#f7f7f7;color:#0B0F19;">
+<table width="100%" style="padding:32px 16px;"><tr><td align="center"><table width="560" style="background:#fff;max-width:560px;">
+<tr><td style="padding:24px 32px;border-bottom:1px solid #eee;"><h1 style="margin:0;font-size:22px;">已收到你的訂閱</h1></td></tr>
+<tr><td style="padding:24px 32px;font-size:14px;line-height:1.7;">
+<p style="margin:0 0 14px;">謝謝訂閱 Symcio 品牌治理雙週刊。這個信箱（${email.replace(/[<>&"]/g, "")}）已加入名單，下一期發刊時會寄給你。</p>
+<p style="margin:0 0 14px;">先看最新內容：<a href="https://symcio.tw/news" style="color:#0B0F19;">symcio.tw/news</a></p>
+<p style="margin:0;font-size:12px;color:#6B7280;">不是你本人訂閱，或想取消，直接回覆這封信即可，我們會移除。</p>
+</td></tr></table></td></tr></table></body></html>`;
+  return sendEmail({ from, to: email, subject: "[Symcio] 已收到你的訂閱", html, replyTo: "info@symcio.tw" });
+}
+
+async function notifyOwner(email: string, welcome: boolean, kit: string, db: string) {
+  const to = process.env.LEAD_NOTIFY_EMAIL?.trim() || "info@symcio.tw";
+  const from = process.env.RESEND_FROM_ADDRESS || "Symcio <info@symcio.tw>";
+  const html = `<p>新電子報訂閱：<b>${email.replace(/[<>&"]/g, "")}</b></p><ul><li>資料庫：${db}</li><li>Kit：${kit}</li><li>確認信：${welcome ? "已寄出" : "未寄出"}</li></ul>`;
+  const r = await sendEmail({ from, to, subject: `[Symcio] 電子報新訂閱 ${email}`, html });
+  if (!r.ok) console.error("[newsletter] owner notify failed", r.error);
+}
+
 export async function POST(req: Request) {
   let parsed: z.infer<typeof BodySchema>;
   try {
@@ -53,9 +77,16 @@ export async function POST(req: Request) {
   const sb = supa();
   if (!sb) {
     console.warn("[newsletter] supabase not configured; email=%s", parsed.email);
-    await syncToKit(parsed.email);
+    const [w] = await Promise.all([sendWelcome(parsed.email), syncToKit(parsed.email)]);
+    if (!w.ok) console.error("[newsletter] welcome failed", w.error);
+    await notifyOwner(parsed.email, w.ok, hasKitConfig() ? "已嘗試同步" : "未設定", "未寫入（Supabase 未設定）");
     return NextResponse.json(
-      { ok: true, message: "已收到訂閱,首期會寄到你的信箱。" },
+      {
+        ok: true,
+        message: w.ok
+          ? "已收到訂閱，確認信已寄出，請查收（沒看到請檢查垃圾信件匣）。"
+          : "已收到訂閱，我們會手動補寄確認信。",
+      },
       { status: 202 },
     );
   }
@@ -77,10 +108,14 @@ export async function POST(req: Request) {
     );
   }
 
-  await syncToKit(parsed.email);
+  const [w] = await Promise.all([sendWelcome(parsed.email), syncToKit(parsed.email)]);
+  if (!w.ok) console.error("[newsletter] welcome failed", w.error);
+  await notifyOwner(parsed.email, w.ok, hasKitConfig() ? "已嘗試同步" : "未設定", "已寫入 Supabase");
 
   return NextResponse.json({
     ok: true,
-    message: "已收到訂閱,下次發報會寄到你的信箱。",
+    message: w.ok
+      ? "已收到訂閱，確認信已寄出，請查收（沒看到請檢查垃圾信件匣）。"
+      : "已收到訂閱，我們會手動補寄確認信。",
   });
 }
