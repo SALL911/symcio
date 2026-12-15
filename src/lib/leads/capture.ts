@@ -58,7 +58,12 @@ function esc(v: string): string {
     .replace(/"/g, "&quot;");
 }
 
-async function notify(lead: LeadInput, stored: boolean, g: GradeResult | null): Promise<boolean> {
+async function notify(
+  lead: LeadInput,
+  stored: boolean,
+  g: GradeResult | null,
+  dbNote?: string,
+): Promise<boolean> {
   const to = process.env.LEAD_NOTIFY_EMAIL?.trim() || "info@symcio.tw";
   const from = process.env.RESEND_FROM_ADDRESS || "Symcio <info@symcio.tw>";
   const a = lead.attribution || {};
@@ -72,7 +77,14 @@ async function notify(lead: LeadInput, stored: boolean, g: GradeResult | null): 
     ["內容", lead.notes],
     ["UTM", [a.utm_source, a.utm_medium, a.utm_campaign].filter(Boolean).join(" / ")],
     ["Referrer", a.referrer || ""],
-    ["資料庫", stored ? "已寫入 Supabase" : "未寫入（Supabase 未設定或寫入失敗）— 這封信是唯一紀錄"],
+    [
+      "資料庫",
+      stored
+        ? dbNote
+          ? `已寫入 Supabase（${dbNote}）`
+          : "已寫入 Supabase"
+        : `未寫入（${dbNote || "原因不明"}）— 這封信是唯一紀錄`,
+    ],
   ];
   const html = `<!DOCTYPE html><html lang="zh-Hant"><body style="font-family:-apple-system,Segoe UI,Noto Sans TC,sans-serif;color:#0B0F19;">
 <h2 style="font-size:18px;">新名單：${esc(lead.company || lead.name)}</h2>
@@ -103,6 +115,7 @@ export async function captureLead(req: Request, lead: LeadInput): Promise<LeadRe
   let error: string | undefined;
 
   let leadId: string | undefined;
+  let dbNote: string | undefined;
 
   const sb = leadsSupabase();
   if (sb) {
@@ -128,13 +141,37 @@ export async function captureLead(req: Request, lead: LeadInput): Promise<LeadRe
     leadId = (row?.id as string | undefined) ?? undefined;
     if (dbErr) {
       console.error(`[leads] insert failed (${lead.source})`, dbErr);
-      error = dbErr.message;
+      error = `${dbErr.code ?? "db-error"}: ${dbErr.message}`.slice(0, 200);
+      // 欄位飄移（線上 leads 表缺少行銷歸因欄位）時，退回核心欄位重試，避免名單遺失
+      const core = await sb
+        .from("leads")
+        .insert({
+          name: lead.name,
+          company: lead.company,
+          email: lead.email,
+          source: lead.source,
+          status: "new",
+          notes: lead.notes,
+        })
+        .select("id")
+        .maybeSingle();
+      if (core.error) {
+        console.error(`[leads] core insert failed (${lead.source})`, core.error);
+        error = `${error}｜核心欄位重試也失敗：${core.error.code ?? ""} ${core.error.message}`.slice(0, 300);
+      } else {
+        stored = true;
+        leadId = (core.data?.id as string | undefined) ?? undefined;
+        dbNote = `核心欄位寫入；歸因欄位被略過，原因：${error}`.slice(0, 240);
+        error = undefined;
+      }
     } else {
       stored = true;
     }
   } else {
     error = "supabase-not-configured";
   }
+  if (!sb) dbNote = "Vercel 未設定 SUPABASE_URL 或 SUPABASE_SERVICE_ROLE_KEY";
+  else if (!stored) dbNote = error;
 
   // 分級：規則一定有結果，AI 逾時或失敗時自動退回規則。失敗不影響名單擷取。
   let grade: GradeResult | null = null;
@@ -153,7 +190,7 @@ export async function captureLead(req: Request, lead: LeadInput): Promise<LeadRe
 
   // 通知信、CAPI、分級回寫、確認信互不依賴，平行送出
   const [notified] = await Promise.all([
-    notify(lead, stored, grade),
+    notify(lead, stored, grade, dbNote),
     sb && leadId && grade
       ? sb
           .from("leads")

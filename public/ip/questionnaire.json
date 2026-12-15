@@ -1,0 +1,255 @@
+{
+  "id": "ip-positioning",
+  "version": "0.1",
+  "as_of": "2026-12-14",
+  "status": "試用版草稿",
+  "license": "尚未決定（建議 CC BY 4.0；須由權責方確認後公告）",
+  "language": "zh-Hant-TW",
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": {
+      "1": "完全不同意",
+      "5": "完全同意"
+    }
+  },
+  "constructs": [
+    {
+      "code": "C",
+      "name": "連結與感染力",
+      "type": "連結型",
+      "advice": "以人與人的連結放大影響力：優先經營社群互動、對談與共創，並把互動留存成可查證的紀錄。",
+      "factor": "influence"
+    },
+    {
+      "code": "P",
+      "name": "專業深度",
+      "type": "專業型",
+      "advice": "以專業信任為核心：把案例、成果與來源整理成可查證的證據包，用專業內容建立可信度。",
+      "factor": "influence"
+    },
+    {
+      "code": "K",
+      "name": "創作與表達",
+      "type": "創作型",
+      "advice": "以風格與內容辨識度取勝：建立固定的內容形式與系列，並保留作品權屬與授權文件。",
+      "factor": "influence"
+    },
+    {
+      "code": "D",
+      "name": "自律與一致性",
+      "type": "紀律型",
+      "advice": "以穩定與一致性為優勢：把產出節奏與數據檢視制度化，穩定性是這類人最容易被量測的加分項。",
+      "factor": "stability"
+    },
+    {
+      "code": "B",
+      "name": "商業敏感度",
+      "type": "商業型",
+      "advice": "變現路徑最清楚：優先補齊合約、收入來源紀錄與授權文件，並留意與公司品牌的重複計價。",
+      "factor": "monetization"
+    },
+    {
+      "code": "S",
+      "name": "責任與風險意識",
+      "type": "責任型",
+      "advice": "以風險意識取信於人：把廣告揭露、來源查核與更正流程寫成可展示的做法，作為穩定性佐證。",
+      "factor": "stability"
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "construct": "C",
+      "text": "陌生人通常很快就願意跟我聊起來。",
+      "reverse": false
+    },
+    {
+      "id": "C2",
+      "construct": "C",
+      "text": "我發表的內容常讓人主動留言或私訊我。",
+      "reverse": false
+    },
+    {
+      "id": "C3",
+      "construct": "C",
+      "text": "我能把複雜的事說到讓不同背景的人都聽懂。",
+      "reverse": false
+    },
+    {
+      "id": "C4",
+      "construct": "C",
+      "text": "我很少主動經營人脈，也不太與人互動。",
+      "reverse": true
+    },
+    {
+      "id": "C5",
+      "construct": "C",
+      "text": "別人遇到問題時，常會想到來問我的看法。",
+      "reverse": false
+    },
+    {
+      "id": "P1",
+      "construct": "P",
+      "text": "我在某個領域累積的深度，同行會認可。",
+      "reverse": false
+    },
+    {
+      "id": "P2",
+      "construct": "P",
+      "text": "我能舉出至少三個證明我專業的具體成果或案例。",
+      "reverse": false
+    },
+    {
+      "id": "P3",
+      "construct": "P",
+      "text": "我持續學習，並定期更新自己的專業知識。",
+      "reverse": false
+    },
+    {
+      "id": "P4",
+      "construct": "P",
+      "text": "我說的內容常常沒有資料或來源可以佐證。",
+      "reverse": true
+    },
+    {
+      "id": "P5",
+      "construct": "P",
+      "text": "我清楚知道自己的專業界線，不熟的領域不亂表態。",
+      "reverse": false
+    },
+    {
+      "id": "K1",
+      "construct": "K",
+      "text": "我有一套讓人一眼認出是我的表達風格。",
+      "reverse": false
+    },
+    {
+      "id": "K2",
+      "construct": "K",
+      "text": "我能穩定產出新的內容或作品，而不是靠一次爆紅。",
+      "reverse": false
+    },
+    {
+      "id": "K3",
+      "construct": "K",
+      "text": "我習慣把想法整理成故事、比喻或畫面來傳達。",
+      "reverse": false
+    },
+    {
+      "id": "K4",
+      "construct": "K",
+      "text": "我的內容多半是模仿別人現有的做法。",
+      "reverse": true
+    },
+    {
+      "id": "K5",
+      "construct": "K",
+      "text": "我願意嘗試新的形式，即使一開始反應不好。",
+      "reverse": false
+    },
+    {
+      "id": "D1",
+      "construct": "D",
+      "text": "我有固定的產出節奏，並且大多能守住。",
+      "reverse": false
+    },
+    {
+      "id": "D2",
+      "construct": "D",
+      "text": "我會定期回頭檢查數據，並依結果調整做法。",
+      "reverse": false
+    },
+    {
+      "id": "D3",
+      "construct": "D",
+      "text": "遇到負評或批評時，我能維持穩定的做法，而不是情緒反應。",
+      "reverse": false
+    },
+    {
+      "id": "D4",
+      "construct": "D",
+      "text": "我的更新常常中斷好幾週都沒有動靜。",
+      "reverse": true
+    },
+    {
+      "id": "D5",
+      "construct": "D",
+      "text": "我的對外承諾（交期、說法）通常都能兌現。",
+      "reverse": false
+    },
+    {
+      "id": "B1",
+      "construct": "B",
+      "text": "我清楚知道誰會為我的內容或專業付費。",
+      "reverse": false
+    },
+    {
+      "id": "B2",
+      "construct": "B",
+      "text": "我至少有兩種以上不同的收入或合作來源。",
+      "reverse": false
+    },
+    {
+      "id": "B3",
+      "construct": "B",
+      "text": "我會用書面合約約定報酬、授權與權利歸屬。",
+      "reverse": false
+    },
+    {
+      "id": "B4",
+      "construct": "B",
+      "text": "我不太清楚自己每月收入主要從哪裡來。",
+      "reverse": true
+    },
+    {
+      "id": "B5",
+      "construct": "B",
+      "text": "我能說明我的服務或作品和同類相比的價值差異。",
+      "reverse": false
+    },
+    {
+      "id": "S1",
+      "construct": "S",
+      "text": "發布內容前，我會確認來源、授權，以及是否涉及他人隱私。",
+      "reverse": false
+    },
+    {
+      "id": "S2",
+      "construct": "S",
+      "text": "我清楚知道自己行業有哪些廣告或言論限制。",
+      "reverse": false
+    },
+    {
+      "id": "S3",
+      "construct": "S",
+      "text": "我曾因內容爭議被投訴或下架，卻沒有檢討。",
+      "reverse": true
+    },
+    {
+      "id": "S4",
+      "construct": "S",
+      "text": "與品牌或客戶合作時，我會明確標示業配或利益關係。",
+      "reverse": false
+    },
+    {
+      "id": "S5",
+      "construct": "S",
+      "text": "我有處理危機的基本做法（誰回應、怎麼更正）。",
+      "reverse": false
+    }
+  ],
+  "scoring": {
+    "item_score": "反向題 = 6 - 作答；其餘 = 作答",
+    "construct_mean": "同構面 5 題計分平均",
+    "construct_score_0_100": "(平均 - 1) / 4 × 100",
+    "factors": {
+      "influence": "C、P、K 構面分數平均",
+      "monetization": "B 構面分數",
+      "stability": "D、S 構面分數平均"
+    },
+    "tie_break": "同分時，構面順序較後者排前（與 GBAA v7 草稿試算表一致）"
+  },
+  "sources": "題目為原創；構念分類參考公有領域 IPIP（ipip.ori.org）；不含任何商業測驗題庫的題目",
+  "limitations": "自評工具，不是心理測驗，無信度與效度驗證；不得用於聘用、診斷或對外排名；不構成評價、確信或投資建議。"
+}
