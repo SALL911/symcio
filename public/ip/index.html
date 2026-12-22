@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IP 定位自評｜30 題找出你的定位強項 — Symcio</title>
-<meta name="description" content="30 題、約 6 分鐘的個人 IP 定位自評：從連結、專業、創作、自律、商業、責任六個構面找出最強的兩項。結果只留在你的瀏覽器，不上傳。">
+<meta name="description" content="30 題、約 6 分鐘的個人 IP 定位自評：從連結、專業、創作、自律、商業、責任六個構面找出最強的兩項。結果預設只留在你的瀏覽器；你同意後才會傳送。">
 <link rel="canonical" href="https://symcio.tw/ip/">
 <meta property="og:title" content="IP 定位自評｜30 題找出你的定位強項 — Symcio">
-<meta property="og:description" content="約 6 分鐘，六個構面，結果只留在你的瀏覽器。試用版 v0.1。">
+<meta property="og:description" content="約 6 分鐘，六個構面，結果預設只留在你的瀏覽器。試用版 v0.1。">
 <meta property="og:type" content="website"><meta property="og:locale" content="zh_TW">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet">
@@ -84,6 +84,77 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background
 footer{border-top:1px solid var(--brass);padding:40px 0 60px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:13.5px;color:var(--grey);line-height:1.8}
 footer b{color:var(--forest);letter-spacing:.3em}
 .hidden{display:none}
+.who{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 22px}
+.who button{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15.5px;padding:10px 18px;border:1px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer;line-height:1.4}
+.who button[aria-selected=true]{background:var(--forest);color:#fff;font-weight:700}
+.story{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:start}
+.story blockquote{font-size:19px;line-height:1.9;border-left:3px solid var(--brass);padding-left:22px;color:var(--ink)}
+.story .gain{background:#F4F6F1;padding:22px 24px}
+.story .gain h3{font-size:18px;margin-bottom:8px}
+.story .gain p{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15.5px;line-height:1.8}
+.tri{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:30px}
+.tri svg text,.path svg text,.gap svg text{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.tri-photo{margin:26px 0 0}
+.tri-photo img{display:block;width:100%;height:auto;aspect-ratio:1600/520;object-fit:cover;background:#E9ECE4}
+.tri-photo figcaption{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:12.5px;color:var(--grey);margin-top:6px;text-align:right}
+.tri-photo a{color:inherit}
+.tri-stage{position:relative}
+#tri-svg{touch-action:none;user-select:none;-webkit-user-select:none;display:block}
+.hd{fill:#fff;stroke:#2A4D3A;stroke-width:3;cursor:grab;transition:r .15s}
+.hd:hover,.hd.on{fill:#B8945F;stroke:#2A4D3A}
+.hd.on{cursor:grabbing}
+.tri-hint{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:14px;color:var(--brass);text-align:center;margin-top:4px;font-weight:700}
+.tri-hint.pulse{animation:tp 1.6s ease-in-out infinite}
+@keyframes tp{50%{opacity:.35}}
+.tri-score{display:grid;gap:4px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.tri-score>div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:6px}
+.tri-score .k{font-size:15px;color:var(--ink)}
+.tri-score .v{font-family:'Noto Serif TC',serif;font-size:56px;font-weight:900;color:var(--forest);line-height:1;font-variant-numeric:tabular-nums}
+.tri-score .sub .k{color:var(--grey);font-size:14px}
+.tri-score .sub .v{font-size:26px;color:var(--grey);font-weight:700}
+.tri-msg{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15.5px;line-height:1.7;min-height:3.4em;margin:12px 0 6px;color:var(--ink)}
+.tri-msg b{color:#9A3B2E}
+.tri-sl label{display:grid;grid-template-columns:1fr auto;column-gap:10px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:16px;margin-top:14px}
+.tri-sl label b{color:var(--forest)}
+.tri-sl label span{font-variant-numeric:tabular-nums;font-weight:700}
+.tri-sl label small{grid-column:1/-1;font-size:13px;color:var(--grey);line-height:1.5}
+.tri-sl input[type=range]{width:100%;accent-color:#2A4D3A;height:28px;margin:2px 0 0}
+.tri-pre{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:14px;color:var(--grey)}
+.tri-pre button,.tri-bet button{font-family:inherit;font-size:14.5px;padding:8px 14px;border:1px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer}
+.tri-pre button:hover,.tri-bet button:hover:not(:disabled){background:var(--forest);color:#fff}
+.tri-game{margin-top:36px;background:#F4F6F1;padding:26px 28px}
+.tri-game h3{font-size:21px;margin-bottom:4px}
+.tri-bet{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.tri-bet button{font-size:16px;padding:11px 20px;font-weight:700}
+.tri-bet button:disabled{opacity:.45;cursor:default}
+.tri-bet button.best{background:var(--forest);color:#fff;opacity:1}
+.tri-bet button.pick{outline:3px solid var(--brass);outline-offset:2px;opacity:1}
+.tri-res{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:16px;line-height:1.8;margin-top:14px;min-height:1.8em}
+@media(prefers-reduced-motion:reduce){.tri-hint.pulse{animation:none}}
+@media(max-width:820px){.tri-score .v{font-size:46px}}
+.path{margin-top:44px}
+.path h3,.gap h3,.diff h3{font-size:22px;margin-bottom:10px}
+.path ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:18px;counter-reset:st}
+.path li{counter-increment:st;padding:18px 18px 18px 0;border-top:3px solid var(--line);font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15px;line-height:1.7}
+.path li.on{border-top-color:var(--forest)}
+.path li::before{content:counter(st);display:block;font-family:'Noto Serif TC',serif;font-style:italic;font-size:30px;color:var(--brass);line-height:1.1;margin-bottom:6px}
+.path li b{display:block;font-size:17px;color:var(--forest)}
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:44px}
+.diff{margin-top:44px}
+.diff ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px;font-size:16.5px}
+.diff li{padding:12px 0;border-top:1px solid var(--line)}
+.diff li b{color:var(--forest)}
+@media(max-width:820px){.story,.tri,.gap,.diff ul{grid-template-columns:1fr}.path ol{grid-template-columns:1fr 1fr}}
+.share{margin-top:32px;padding:24px;border:1px solid var(--forest);background:#fff}
+.share h3{margin:0 0 6px}
+.share .fields{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}
+.share .fields label{display:flex;flex-direction:column;gap:6px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:14px;flex:1 1 240px}
+.share input[type=text],.share input[type=email]{font-size:16px;padding:10px 12px;border:1px solid var(--grey);background:#fff;font-family:inherit}
+.share .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.share .agree{display:flex;gap:10px;align-items:flex-start;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15px;margin:8px 0 12px}
+.share .agree input{width:20px;height:20px;margin-top:3px;flex:none}
+.share .notice{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:13.5px;color:var(--grey);border-left:3px solid var(--brass);padding:4px 0 4px 14px;margin-bottom:16px}
+.share .notice ul{margin:6px 0 0;padding-left:18px}
 @media(max-width:820px){.mast-grid,.two,.top2{grid-template-columns:1fr}.radar{display:none}.factors{grid-template-columns:1fr}.factor{border-left:none;padding-left:0;border-top:1px solid var(--line)}.bar{grid-template-columns:110px 1fr 54px;gap:10px}.masthead{padding-top:56px;padding-bottom:44px}body{font-size:16.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -96,9 +167,9 @@ footer b{color:var(--forest);letter-spacing:.3em}
  <div>
   <div class="label">IP POSITIONING</div><hr class="hairline">
   <h1>你的 IP，強在哪裡？</h1>
-  <p class="standfirst">30 題、約 6 分鐘，從六個構面找出你最強的兩項。作答與結果只留在你的瀏覽器，不會上傳。</p>
+  <p class="standfirst">30 題、約 6 分鐘，從六個構面找出你最強的兩項。作答與結果預設只留在你的瀏覽器；做完後你可以自己決定要不要傳給 Symcio。</p>
   <p class="byline">版本 v0.1　截至 2026-12-14　自評工具，非心理測驗</p>
-  <div class="mast-cta"><a class="btn" href="#quiz">開始作答</a></div>
+  <div class="mast-cta"><a class="btn" href="#quiz">開始作答</a> <a class="btn ghost" href="#triangle">先看 IP 價值三角</a></div>
  </div>
  <div class="radar" aria-hidden="true">
   <svg viewBox="0 0 240 240" width="100%" role="img" aria-label="六構面示意圖">
@@ -113,8 +184,124 @@ footer b{color:var(--forest);letter-spacing:.3em}
  </div>
 </div></div>
 
+<section id="who"><div class="wrap">
+ <div class="ex-head"><span class="ex-no">1</span><h2>你現在在哪個處境？</h2></div>
+ <p class="ex-sub">選一個最像你的，看看這份自評能幫上什麼。以下故事是情境示意，不是真實個案。</p>
+ <div class="who" role="tablist" aria-label="選擇你的身分">
+  <button type="button" role="tab" aria-selected="true" data-who="creator">創作者、KOL、一人公司</button>
+  <button type="button" role="tab" aria-selected="false" data-who="owner">中小企業主</button>
+  <button type="button" role="tab" aria-selected="false" data-who="agency">設計公司、代理商</button>
+  <button type="button" role="tab" aria-selected="false" data-who="brand">已有品牌或吉祥物的企業</button>
+  <button type="button" role="tab" aria-selected="false" data-who="other">其他</button>
+ </div>
+ <div class="story" aria-live="polite">
+  <blockquote id="who-story"></blockquote>
+  <div class="gain"><h3>這份自評能幫你</h3><p id="who-gain"></p></div>
+ </div>
+</div></section>
+
+<section id="triangle"><div class="wrap">
+ <div class="ex-head"><span class="ex-no">2</span><h2>Symcio 怎麼看 IP：價值三角</h2></div>
+ <p class="ex-sub">一個名字、一個角色或一個品牌值不值錢，我們看三件事。三件事是相乘，不是相加：只要一個角很弱，整體就會被拉下來。</p>
+ <figure class="tri-photo">
+  <img src="https://images.unsplash.com/photo-1585416847683-64c505faf145?auto=format&fit=crop&w=1600&h=520&q=70" alt="倫敦邱園溫帶植物溫室，從高處看玻璃屋頂下的植物" loading="lazy" decoding="async" width="1600" height="520" onerror="this.parentNode.style.display='none'">
+  <figcaption>照片：<a href="https://unsplash.com/photos/green-plants-inside-greenhouse-during-daytime-K7TOE1L8Q2g" rel="noopener" target="_blank">Nick Page</a>／Unsplash</figcaption>
+ </figure>
+ <div class="tri" id="lab">
+  <div class="tri-stage">
+   <svg id="tri-svg" viewBox="0 0 420 380" width="100%" role="img" aria-label="可以拖拉的 IP 價值三角">
+    <polygon points="210,40 380,330 40,330" fill="#2A4D3A" fill-opacity=".05" stroke="#2A4D3A" stroke-width="2"/>
+    <polygon points="210,136.5 295,281.5 125,281.5" fill="none" stroke="#B8945F" stroke-width="1" opacity=".5"/>
+    <line x1="210" y1="233" x2="210" y2="40" stroke="#B8945F" stroke-width="1"/><line x1="210" y1="233" x2="380" y2="330" stroke="#B8945F" stroke-width="1"/><line x1="210" y1="233" x2="40" y2="330" stroke="#B8945F" stroke-width="1"/>
+    <polygon id="tri-shape" points="210,233 210,233 210,233" fill="#2A4D3A" fill-opacity=".28" stroke="#2A4D3A" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="210" y="24" text-anchor="middle" font-size="19" font-weight="700" fill="#2A4D3A">影響力</text>
+    <text x="380" y="362" text-anchor="end" font-size="19" font-weight="700" fill="#2A4D3A">變現力</text>
+    <text x="40" y="362" text-anchor="start" font-size="19" font-weight="700" fill="#2A4D3A">穩定性</text>
+    <g id="tri-handles">
+     <circle class="hd" data-k="0" r="13" cx="210" cy="233"/><circle class="hd" data-k="1" r="13" cx="210" cy="233"/><circle class="hd" data-k="2" r="13" cx="210" cy="233"/>
+    </g>
+   </svg>
+   <p class="tri-hint" id="tri-hint">拖拉三個圓點，或用右邊的拉桿</p>
+  </div>
+  <div class="tri-panel">
+   <div class="tri-score" aria-live="polite">
+    <div><span class="k">整體（三個角相乘）</span><span class="v" id="tri-mul">0</span></div>
+    <div class="sub"><span class="k">如果只是相加平均</span><span class="v" id="tri-avg">0</span></div>
+   </div>
+   <p class="tri-msg" id="tri-msg"></p>
+   <div class="tri-sl">
+    <label for="sl0"><b>影響力</b><span id="sv0">0</span><small>多少人知道你，而且相信你。對應自評：連結與感染力、專業深度、創作與表達</small></label>
+    <input type="range" id="sl0" min="0" max="100" step="1" value="60">
+    <label for="sl1"><b>變現力</b><span id="sv1">0</span><small>這份信任能不能換成收入。對應自評：商業敏感度</small></label>
+    <input type="range" id="sl1" min="0" max="100" step="1" value="60">
+    <label for="sl2"><b>穩定性</b><span id="sv2">0</span><small>能不能持續產出，而且不出事。對應自評：自律與一致性、責任與風險意識</small></label>
+    <input type="range" id="sl2" min="0" max="100" step="1" value="60">
+   </div>
+   <div class="tri-pre" role="group" aria-label="範例">
+    <span>試試這幾種：</span>
+    <button type="button" data-p="95,30,25">一夕爆紅</button>
+    <button type="button" data-p="45,70,92">在地老字號</button>
+    <button type="button" data-p="38,88,55">接案高手</button>
+    <button type="button" data-p="66,66,66">平均發展</button>
+   </div>
+  </div>
+ </div>
+ <div class="tri-game" id="tri-game">
+  <h3>小挑戰：再給你 20 分，加在哪一角，整體升最多？</h3>
+  <p class="ex-sub">先猜，再按。用的是你上面調好的三角。</p>
+  <div class="tri-bet">
+   <button type="button" data-g="0">加在影響力</button>
+   <button type="button" data-g="1">加在變現力</button>
+   <button type="button" data-g="2">加在穩定性</button>
+   <button type="button" id="tri-again" class="hidden">再玩一次</button>
+  </div>
+  <p class="tri-res" id="tri-res" aria-live="polite"></p>
+ </div>
+ <p class="note">以上是示意：三個角用相同比重相乘。這不是 Symcio 的正式計分，也不是量測結果；正式量測用的是客觀數據，不是自己填的數字。</p>
+
+ <div class="gap">
+  <div>
+   <h3>自評，是你怎麼看自己；量測，是數據怎麼說</h3>
+   <p class="ex-sub">這份自評只回答前半句。後半句要用平台數據、合約、收款紀錄和公開報導來算。兩者常常有落差，而落差本身就是最有用的資訊：它告訴你，哪些強項還沒有留下證據。</p>
+  </div>
+  <svg viewBox="0 0 420 210" width="100%" role="img" aria-label="自評與量測的落差示意圖">
+   <g font-size="14" fill="#1C2A22">
+    <text x="0" y="38">影響力</text><text x="0" y="100">變現力</text><text x="0" y="162">穩定性</text>
+   </g>
+   <g>
+    <rect x="70" y="20" width="270" height="12" fill="#2A4D3A"/><rect x="70" y="36" width="150" height="12" fill="#B8945F"/>
+    <rect x="70" y="82" width="180" height="12" fill="#2A4D3A"/><rect x="70" y="98" width="165" height="12" fill="#B8945F"/>
+    <rect x="70" y="144" width="230" height="12" fill="#2A4D3A"/><rect x="70" y="160" width="120" height="12" fill="#B8945F"/>
+   </g>
+   <g font-size="13" fill="#6E7C74"><rect x="70" y="192" width="12" height="12" fill="#2A4D3A"/><text x="88" y="203">自評</text><rect x="140" y="192" width="12" height="12" fill="#B8945F"/><text x="158" y="203">量測</text><text x="420" y="203" text-anchor="end">示意圖，非實際數據</text></g>
+  </svg>
+ </div>
+
+ <div class="path">
+  <h3>這份自評，在估值之前的哪一步？</h3>
+  <p class="ex-sub">自評分數不會算進估值。它的用處，是讓你知道該先準備哪一種證據。</p>
+  <ol>
+   <li class="on"><b>自評</b>找出最強的兩項，知道別人目前為什麼相信你。<br>你現在在這裡。</li>
+   <li><b>整理證據</b>把權屬、授權合約、收入紀錄整理成查得到的資料。</li>
+   <li><b>量測</b>用客觀數據算出價值三角，並與自評對照。</li>
+   <li><b>評價</b>由依法登錄的評價機構與會計師出具結論。</li>
+  </ol>
+  <p class="note">Symcio 做前三步，不出具估值，也不保證估值結果。第四步由具資格的專業機構負責。</p>
+ </div>
+
+ <div class="diff">
+  <h3>我們的做法有什麼不同</h3>
+  <ul>
+   <li><b>把「感覺」和「證據」分開。</b>自評與量測各算各的，不混在同一個分數裡。</li>
+   <li><b>題目與計分規則公開。</b>30 題和算法都放在同一個檔案，任何人都能檢查。</li>
+   <li><b>只量測，不代做優化。</b>我們不賣曝光，所以沒有把分數做高的動機。</li>
+   <li><b>資料由你決定。</b>作答預設只留在你的瀏覽器，你同意才會傳送。</li>
+  </ul>
+ </div>
+</div></section>
+
 <section id="quiz"><div class="wrap">
- <div class="ex-head"><span class="ex-no">1</span><h2>作答</h2></div>
+ <div class="ex-head"><span class="ex-no">3</span><h2>作答</h2></div>
  <p class="ex-sub">請依「最近一年的真實情況」作答，1＝完全不同意，5＝完全同意。沒有標準答案。</p>
  <div id="quizbox">
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -129,13 +316,35 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section id="result" class="hidden"><div class="wrap">
- <div class="ex-head"><span class="ex-no">2</span><h2>你的定位結果</h2></div>
+ <div class="ex-head"><span class="ex-no">4</span><h2>你的定位結果</h2></div>
  <div class="banner hidden" id="demo">這是範例作答，不是你的結果。</div>
  <p class="ex-sub">分數是你對自己的看法，只代表六個構面之間的相對高低。</p>
  <div class="top2" id="top2"></div>
  <div class="bars" id="bars"></div>
  <div class="factors" id="factors"></div>
  <p class="note">三項數字是自評的粗略歸納，僅供定位參考，不是影響力、變現力或穩定性的量測結果；要量測，須改用平台數據、合約與公開紀錄等客觀證據。</p>
+ <div class="share" id="share">
+  <h3>要把結果傳給 Symcio 嗎？（自願）</h3>
+  <p class="ex-sub">不傳也可以，結果一樣看得到。傳送後，Symcio 才看得到你的作答，用來改進題目，並在你留下 email 時與你聯絡。</p>
+  <div class="fields">
+   <label>稱呼（可不填）<input type="text" id="s-name" maxlength="100" autocomplete="name"></label>
+   <label>Email（可不填）<input type="email" id="s-email" maxlength="255" autocomplete="email"></label>
+   <label class="hp" aria-hidden="true">網站<input type="text" id="s-website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <label class="agree"><input type="checkbox" id="s-agree"> 我已閱讀下方說明，同意把這次的作答與上面填寫的資料傳送給 Symcio。</label>
+  <div class="notice" id="notice">
+   <p><b>個人資料蒐集告知（草稿版 2026-12-22，待律師確認）</b></p>
+   <ul>
+    <li>蒐集者：全識股份有限公司籌備處（Symcio）。</li>
+    <li>蒐集項目：30 題作答、依作答計算的分數、你自願填寫的稱呼與 email、轉介代碼、同意時間。不蒐集 IP 位址與裝置資訊。</li>
+    <li>用途：改進這份自評的題目；你留下 email 時，就這次結果與你聯絡。不會出售或提供給第三方，也不會對外公開個別結果。</li>
+    <li>保存期間：自送出日起 12 個月，到期刪除。</li>
+    <li>你的權利：可隨時來信 <a href="mailto:sall@symcio.tw">sall@symcio.tw</a> 要求查詢、更正或刪除。不同意傳送不影響你使用本頁。</li>
+   </ul>
+  </div>
+  <div class="actions"><button class="btn" id="send" type="button" disabled>傳送我的結果</button></div>
+  <p class="note" id="sendmsg" role="status" aria-live="polite"></p>
+ </div>
  <div class="next">
   <h3>下一步：把定位換成證據</h3>
   <p class="ex-sub">定位是起點。想知道你的品牌或 IP 在評價前還缺哪些權屬與收入證據，可以做免費的前置檢核。</p>
@@ -144,7 +353,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section><div class="wrap">
- <div class="ex-head"><span class="ex-no">3</span><h2>這份問卷是什麼，不是什麼</h2></div>
+ <div class="ex-head"><span class="ex-no">5</span><h2>這份問卷是什麼，不是什麼</h2></div>
  <div class="two">
   <div><h3>是</h3><ul><li>幫你整理「我的 IP 目前靠什麼取信於人」的自評工具</li><li>六個構面：連結與感染力、專業深度、創作與表達、自律與一致性、商業敏感度、責任與風險意識</li><li>題目為原創，構念分類參考公有領域的 IPIP 題庫；不含任何商業測驗的題目</li></ul></div>
   <div><h3>不是</h3><ul><li>心理測驗。沒有信度與效度驗證，也沒有常模</li><li>評價、確信或認證；分數不代表 IP 的價值</li><li>聘用、診斷或對外排名的依據</li></ul></div>
@@ -152,7 +361,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section><div class="wrap">
- <div class="ex-head"><span class="ex-no">4</span><h2>開源與系統整合</h2></div>
+ <div class="ex-head"><span class="ex-no">6</span><h2>開源與系統整合</h2></div>
  <p class="ex-sub">題目、計分規則與限制聲明放在同一個 JSON 檔：<a href="/ip/questionnaire.json" target="_blank" rel="noopener"><code>questionnaire.json</code></a>。其他系統可直接讀取並用相同規則計分。</p>
  <p class="note">開源授權尚未決定，確定後會在此公告；在那之前，請勿轉載或改作。</p>
 </div></section>
@@ -160,7 +369,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 
 <footer><div class="wrap">
  <p><b>SYMCIO</b>　<a href="mailto:sall@symcio.tw">sall@symcio.tw</a></p>
- <p>版本 v0.1　截至 2026-12-14。本頁為自評工具，無信度與效度驗證，不得用於聘用、診斷或對外排名；不構成評價、確信或投資建議。作答資料不會傳送到任何伺服器。</p>
+ <p>版本 v0.1　截至 2026-12-14。本頁為自評工具，無信度與效度驗證，不得用於聘用、診斷或對外排名；不構成評價、確信或投資建議。作答預設只留在你的瀏覽器；只有你在結果頁勾選同意並按下傳送，才會送到 Symcio。</p>
 </div></footer>
 
 <script id="qdata" type="application/json">{"id": "ip-positioning", "version": "0.1", "as_of": "2026-12-14", "status": "試用版草稿", "license": "尚未決定（建議 CC BY 4.0；須由權責方確認後公告）", "language": "zh-Hant-TW", "scale": {"min": 1, "max": 5, "labels": {"1": "完全不同意", "5": "完全同意"}}, "constructs": [{"code": "C", "name": "連結與感染力", "type": "連結型", "advice": "以人與人的連結放大影響力：優先經營社群互動、對談與共創，並把互動留存成可查證的紀錄。", "factor": "influence"}, {"code": "P", "name": "專業深度", "type": "專業型", "advice": "以專業信任為核心：把案例、成果與來源整理成可查證的證據包，用專業內容建立可信度。", "factor": "influence"}, {"code": "K", "name": "創作與表達", "type": "創作型", "advice": "以風格與內容辨識度取勝：建立固定的內容形式與系列，並保留作品權屬與授權文件。", "factor": "influence"}, {"code": "D", "name": "自律與一致性", "type": "紀律型", "advice": "以穩定與一致性為優勢：把產出節奏與數據檢視制度化，穩定性是這類人最容易被量測的加分項。", "factor": "stability"}, {"code": "B", "name": "商業敏感度", "type": "商業型", "advice": "變現路徑最清楚：優先補齊合約、收入來源紀錄與授權文件，並留意與公司品牌的重複計價。", "factor": "monetization"}, {"code": "S", "name": "責任與風險意識", "type": "責任型", "advice": "以風險意識取信於人：把廣告揭露、來源查核與更正流程寫成可展示的做法，作為穩定性佐證。", "factor": "stability"}], "items": [{"id": "C1", "construct": "C", "text": "陌生人通常很快就願意跟我聊起來。", "reverse": false}, {"id": "C2", "construct": "C", "text": "我發表的內容常讓人主動留言或私訊我。", "reverse": false}, {"id": "C3", "construct": "C", "text": "我能把複雜的事說到讓不同背景的人都聽懂。", "reverse": false}, {"id": "C4", "construct": "C", "text": "我很少主動經營人脈，也不太與人互動。", "reverse": true}, {"id": "C5", "construct": "C", "text": "別人遇到問題時，常會想到來問我的看法。", "reverse": false}, {"id": "P1", "construct": "P", "text": "我在某個領域累積的深度，同行會認可。", "reverse": false}, {"id": "P2", "construct": "P", "text": "我能舉出至少三個證明我專業的具體成果或案例。", "reverse": false}, {"id": "P3", "construct": "P", "text": "我持續學習，並定期更新自己的專業知識。", "reverse": false}, {"id": "P4", "construct": "P", "text": "我說的內容常常沒有資料或來源可以佐證。", "reverse": true}, {"id": "P5", "construct": "P", "text": "我清楚知道自己的專業界線，不熟的領域不亂表態。", "reverse": false}, {"id": "K1", "construct": "K", "text": "我有一套讓人一眼認出是我的表達風格。", "reverse": false}, {"id": "K2", "construct": "K", "text": "我能穩定產出新的內容或作品，而不是靠一次爆紅。", "reverse": false}, {"id": "K3", "construct": "K", "text": "我習慣把想法整理成故事、比喻或畫面來傳達。", "reverse": false}, {"id": "K4", "construct": "K", "text": "我的內容多半是模仿別人現有的做法。", "reverse": true}, {"id": "K5", "construct": "K", "text": "我願意嘗試新的形式，即使一開始反應不好。", "reverse": false}, {"id": "D1", "construct": "D", "text": "我有固定的產出節奏，並且大多能守住。", "reverse": false}, {"id": "D2", "construct": "D", "text": "我會定期回頭檢查數據，並依結果調整做法。", "reverse": false}, {"id": "D3", "construct": "D", "text": "遇到負評或批評時，我能維持穩定的做法，而不是情緒反應。", "reverse": false}, {"id": "D4", "construct": "D", "text": "我的更新常常中斷好幾週都沒有動靜。", "reverse": true}, {"id": "D5", "construct": "D", "text": "我的對外承諾（交期、說法）通常都能兌現。", "reverse": false}, {"id": "B1", "construct": "B", "text": "我清楚知道誰會為我的內容或專業付費。", "reverse": false}, {"id": "B2", "construct": "B", "text": "我至少有兩種以上不同的收入或合作來源。", "reverse": false}, {"id": "B3", "construct": "B", "text": "我會用書面合約約定報酬、授權與權利歸屬。", "reverse": false}, {"id": "B4", "construct": "B", "text": "我不太清楚自己每月收入主要從哪裡來。", "reverse": true}, {"id": "B5", "construct": "B", "text": "我能說明我的服務或作品和同類相比的價值差異。", "reverse": false}, {"id": "S1", "construct": "S", "text": "發布內容前，我會確認來源、授權，以及是否涉及他人隱私。", "reverse": false}, {"id": "S2", "construct": "S", "text": "我清楚知道自己行業有哪些廣告或言論限制。", "reverse": false}, {"id": "S3", "construct": "S", "text": "我曾因內容爭議被投訴或下架，卻沒有檢討。", "reverse": true}, {"id": "S4", "construct": "S", "text": "與品牌或客戶合作時，我會明確標示業配或利益關係。", "reverse": false}, {"id": "S5", "construct": "S", "text": "我有處理危機的基本做法（誰回應、怎麼更正）。", "reverse": false}], "scoring": {"item_score": "反向題 = 6 - 作答；其餘 = 作答", "construct_mean": "同構面 5 題計分平均", "construct_score_0_100": "(平均 - 1) / 4 × 100", "factors": {"influence": "C、P、K 構面分數平均", "monetization": "B 構面分數", "stability": "D、S 構面分數平均"}, "tie_break": "同分時，構面順序較後者排前（與 GBAA v7 草稿試算表一致）"}, "sources": "題目為原創；構念分類參考公有領域 IPIP（ipip.ori.org）；不含任何商業測驗題庫的題目", "limitations": "自評工具，不是心理測驗，無信度與效度驗證；不得用於聘用、診斷或對外排名；不構成評價、確信或投資建議。"}</script>
@@ -214,7 +423,7 @@ function show(demo){
 }
 $('next').addEventListener('click',function(){if(step<order.length-1){step++;render();$('quiz').scrollIntoView()}else show(false)});
 $('prev').addEventListener('click',function(){if(step>0){step--;render();$('quiz').scrollIntoView()}});
-$('again').addEventListener('click',function(){ans={};step=0;$('result').classList.add('hidden');render();$('quiz').scrollIntoView()});
+$('again').addEventListener('click',function(){sent=false;$('send').textContent='傳送我的結果';$('sendmsg').textContent='';$('s-agree').checked=false;syncSend();ans={};step=0;$('result').classList.add('hidden');render();$('quiz').scrollIntoView()});
 $('csv').addEventListener('click',function(){
  var sc=compute(),rows=['item,construct,answer'];
  D.items.forEach(function(i){rows.push([i.id,i.construct,ans[i.id]].join(','))});
@@ -223,7 +432,83 @@ $('csv').addEventListener('click',function(){
  var b=new Blob(['﻿'+rows.join('\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');
  a.href=URL.createObjectURL(b);a.download='ip-positioning-result.csv';document.body.appendChild(a);a.click();a.remove();
 });
-if(location.hash==='#demo'){var ex=[4,4,5,2,4,4,3,5,2,4,3,4,4,2,5,3,4,3,2,4,3,2,4,3,3,5,3,1,5,3];D.items.forEach(function(it,i){ans[it.id]=ex[i]});step=order.length-1;render();show(true)}
+var WHO={
+ creator:{s:'小安經營頻道五年，有八萬粉絲。品牌來談合作，問她：「你的受眾是誰？過去合作的成效如何？」她打開後台截了幾張圖，卻說不出自己到底強在哪裡。最後，價碼是對方開的。',g:'找出你最強的兩項，知道談合作時該先拿出哪一種證據，而不是只給粉絲數。'},
+ owner:{s:'陳老闆做了二十五年的醬料，品牌在地方上人人知道。孩子準備接手，銀行和買家卻只看得到廠房和存貨。他知道品牌值錢，但帳上沒有這一筆。',g:'看清楚品牌現在靠什麼讓人信任。在傳承、融資或談價之前，知道該先補哪一塊證據。'},
+ agency:{s:'Mia 的團隊幫客戶做完一整套識別和吉祥物。結案那天，客戶問：「這個以後值多少？」她答不出來。隔年，客戶把預算拿去比價。',g:'在提案的第一次會議用這份自評打開話題，把「做設計」談成「建立資產」，讓客戶留下來。'},
+ brand:{s:'一家開了十年的烘焙坊，吉祥物印在包裝上、做成貼圖，也有廠商來問聯名。但授權給了誰、收過多少錢，沒有一張表說得清楚。有人出價想買品牌時，老闆不知道該怎麼開口。',g:'先看定位強項，再接上免費的前置檢核，盤點權屬和收入證據，為估值或出售做準備。'},
+ other:{s:'不在上面幾種也沒關係。只要你有一個名字、一個角色或一個品牌，想知道別人為什麼相信它，這份自評就適用。',g:'用六分鐘整理出你目前最強的兩項，以及下一步該累積什麼。'}
+};
+function setWho(k){var w=WHO[k]||WHO.creator;$('who-story').textContent=w.s;$('who-gain').textContent=w.g;
+ document.querySelectorAll('.who button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-who')===k?'true':'false')})}
+document.querySelectorAll('.who button').forEach(function(b){b.addEventListener('click',function(){setWho(b.getAttribute('data-who'))})});
+setWho('creator');
+(function(){
+ var C=[210,233],V=[[210,40],[380,330],[40,330]],N=['影響力','變現力','穩定性'];
+ var val=[60,60,60],shown=[0,0,0],raf=0,touched=false,auto=0,ai=0,locked=false,base=null;
+ var svg=$('tri-svg'),shape=$('tri-shape'),hs=svg.querySelectorAll('.hd'),reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function pt(k,v){return [C[0]+(V[k][0]-C[0])*v/100,C[1]+(V[k][1]-C[1])*v/100]}
+ function mul(a){return Math.pow(Math.max(a[0],0)*Math.max(a[1],0)*Math.max(a[2],0),1/3)}
+ function avg(a){return (a[0]+a[1]+a[2])/3}
+ function paint(){var ps=[];for(var k=0;k<3;k++){var p=pt(k,shown[k]);ps.push(p[0].toFixed(1)+','+p[1].toFixed(1));hs[k].setAttribute('cx',p[0]);hs[k].setAttribute('cy',p[1])}
+  shape.setAttribute('points',ps.join(' '));
+  var m=mul(shown),a=avg(shown);$('tri-mul').textContent=Math.round(m);$('tri-avg').textContent=Math.round(a);
+  shape.setAttribute('fill-opacity',(0.12+0.4*m/100).toFixed(2))}
+ function text(){for(var k=0;k<3;k++){$('sv'+k).textContent=Math.round(val[k]);$('sl'+k).value=Math.round(val[k])}
+  var lo=0;for(var k=1;k<3;k++)if(val[k]<val[lo])lo=k;var d=Math.round(avg(val)-mul(val)),hi=Math.max(val[0],val[1],val[2]);
+  $('tri-msg').innerHTML=val[lo]<=0?'<b>'+N[lo]+'是 0，整體就是 0。</b>另外兩個角再高也救不回來。':
+   (hi-val[lo]<12?'三個角很平均，相乘和相加幾乎一樣。這時候要一起往外推。':
+   '最短的一角是<b>'+N[lo]+'</b>，它讓整體比相加平均少了 <b>'+d+'</b> 分。')}
+ function step(){var mv=false;for(var k=0;k<3;k++){var df=val[k]-shown[k];if(Math.abs(df)>0.3){shown[k]+=df*0.2;mv=true}else shown[k]=val[k]}
+  paint();raf=mv?requestAnimationFrame(step):0}
+ function set(a,instant){for(var k=0;k<3;k++)val[k]=Math.max(0,Math.min(100,a[k]));text();
+  if(instant||reduce){shown=val.slice();paint()}else if(!raf)raf=requestAnimationFrame(step)}
+ function touch(){if(touched)return;touched=true;clearInterval(auto);$('tri-hint').classList.remove('pulse')}
+ function unlock(){if(!locked)return;locked=false;base=null;$('tri-res').textContent='';$('tri-again').classList.add('hidden');
+  document.querySelectorAll('.tri-bet button[data-g]').forEach(function(b){b.disabled=false;b.classList.remove('best','pick')})}
+ for(var k=0;k<3;k++)(function(k){$('sl'+k).addEventListener('input',function(){touch();unlock();var a=val.slice();a[k]=+this.value;set(a,true)})})(k);
+ var drag=-1;
+ function fromEvt(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)*420/r.width,y=(e.clientY-r.top)*380/r.height,
+   ax=V[drag][0]-C[0],ay=V[drag][1]-C[1],t=((x-C[0])*ax+(y-C[1])*ay)/(ax*ax+ay*ay);var a=val.slice();a[drag]=Math.round(t*100);set(a,true)}
+ hs.forEach(function(h){h.addEventListener('pointerdown',function(e){touch();unlock();drag=+h.getAttribute('data-k');h.classList.add('on');h.setPointerCapture(e.pointerId);e.preventDefault()});
+  h.addEventListener('pointermove',function(e){if(drag>=0)fromEvt(e)});
+  var end=function(){drag=-1;h.classList.remove('on')};h.addEventListener('pointerup',end);h.addEventListener('pointercancel',end)});
+ var PRE=[];document.querySelectorAll('.tri-pre button').forEach(function(b){var a=b.getAttribute('data-p').split(',').map(Number);PRE.push(a);
+  b.addEventListener('click',function(){touch();unlock();set(a)})});
+ document.querySelectorAll('.tri-bet button[data-g]').forEach(function(b){b.addEventListener('click',function(){if(locked)return;touch();locked=true;base=val.slice();
+  var g=+b.getAttribute('data-g'),gain=[],best=0;for(var k=0;k<3;k++){var a=base.slice();a[k]=Math.min(100,a[k]+20);gain.push(mul(a)-mul(base));if(gain[k]>gain[best]+1e-9)best=k}
+  var a=base.slice();a[g]=Math.min(100,a[g]+20);set(a);
+  document.querySelectorAll('.tri-bet button[data-g]').forEach(function(x){var i=+x.getAttribute('data-g');x.disabled=true;if(Math.abs(gain[i]-gain[best])<0.05)x.classList.add('best');if(i===g)x.classList.add('pick')});
+  var ok=Math.abs(gain[g]-gain[best])<0.05,f=function(v){return (Math.round(v*10)/10).toFixed(1)};
+  $('tri-res').textContent=(ok?'答對了。':'差一點。')+'加在'+N[0]+'升 '+f(gain[0])+'、'+N[1]+'升 '+f(gain[1])+'、'+N[2]+'升 '+f(gain[2])+' 分。'+
+   (Math.max.apply(0,gain)-Math.min.apply(0,gain)<0.05?'三個角一樣高時，加在哪裡都一樣。':'同樣 20 分，補在最短的一角最划算。');
+  $('tri-again').classList.remove('hidden')})});
+ $('tri-again').addEventListener('click',function(){var b=base;unlock();if(b)set(b)});
+ set([60,60,60],true);
+ if(!reduce&&'IntersectionObserver' in window){$('tri-hint').classList.add('pulse');
+  new IntersectionObserver(function(es,ob){if(!es[0].isIntersecting||touched)return;ob.disconnect();
+   set(PRE[0]);auto=setInterval(function(){if(touched)return;ai=(ai+1)%PRE.length;set(PRE[ai])},2600)},{threshold:.4}).observe(svg)}
+})();
+var CONSENT_VERSION='2026-12-22-draft',isDemo=false,sent=false;
+var refM=/[?&]ref=([A-Za-z0-9_-]{1,64})(?:&|$)/.exec(location.search);
+function syncSend(){$('send').disabled=sent||isDemo||!$('s-agree').checked}
+$('s-agree').addEventListener('change',syncSend);
+$('send').addEventListener('click',function(){
+ if(sent||isDemo||!$('s-agree').checked)return;
+ var email=$('s-email').value.trim();
+ if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$('sendmsg').textContent='Email 格式不正確，請修改或留空。';return}
+ var payload={answers:ans,consent:true,consent_version:CONSENT_VERSION,name:$('s-name').value.trim(),email:email,website:$('s-website').value};
+ if(refM)payload.ref=refM[1];
+ $('send').disabled=true;$('sendmsg').textContent='傳送中…';
+ fetch('/api/ip-assessment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+ .then(function(r){return r.json().catch(function(){return {ok:false}})})
+ .then(function(j){
+  if(j&&j.ok){sent=true;$('sendmsg').textContent='已傳送，謝謝。要刪除請來信 sall@symcio.tw。';$('send').textContent='已傳送'}
+  else{$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()}
+ })
+ .catch(function(){$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()});
+});
+if(location.hash==='#demo'){var ex=[4,4,5,2,4,4,3,5,2,4,3,4,4,2,5,3,4,3,2,4,3,2,4,3,3,5,3,1,5,3];D.items.forEach(function(it,i){ans[it.id]=ex[i]});step=order.length-1;isDemo=true;$('share').classList.add('hidden');render();show(true)}
 else render();
 })();
 </script>
