@@ -44,9 +44,17 @@ export type LeadResult = {
 };
 
 export function leadsSupabase(): SupabaseClient | null {
-  const url = process.env.SUPABASE_URL;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (!url || !key) return null;
+  const raw = process.env.SUPABASE_URL?.trim();
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
+  if (!raw || !key) return null;
+  // 只取網域：環境變數若誤貼成 https://xxx.supabase.co/rest/v1/ 之類帶路徑的網址，
+  // Supabase 會回「Invalid path specified in request URL」，所有寫入都會失敗。
+  let url = raw;
+  try {
+    url = new URL(raw).origin;
+  } catch {
+    return null;
+  }
   return createClient(url, key, { auth: { persistSession: false } });
 }
 
