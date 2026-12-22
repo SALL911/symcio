@@ -83,6 +83,62 @@ h2{font-size:clamp(25px,3.2vw,33px)}
 code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;background:#F2F4F0;padding:1px 6px}
 footer{border-top:1px solid var(--brass);padding:40px 0 60px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:13.5px;color:var(--grey);line-height:1.8}
 footer b{color:var(--forest);letter-spacing:.3em}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.vil{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;margin-top:26px}
+.vil svg{display:block;width:100%;height:auto}
+.vil svg text{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.shop rect.h{fill:#fff;stroke:#2A4D3A;stroke-width:2;transition:fill .5s}
+.shop.ai rect.h{fill:#2A4D3A}
+.shop text.t{fill:#fff;font-size:15px;font-weight:700;opacity:0;transition:opacity .5s}
+.shop.ai text.t{opacity:1}
+.shop circle{fill:#B8945F;stroke:#B8945F;stroke-width:1.5;transition:fill .5s,opacity .5s,transform .6s}
+.shop.ai circle{fill:none;opacity:.45;transform:translateY(10px)}
+.shop rect.b{fill:#5A8A65;transition:width .6s}
+.shop rect.bb{fill:#E3E7E1}
+.vil-side{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.vil-num{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vil-num div{border-top:3px solid var(--forest);padding-top:8px}
+.vil-num b{display:block;font-family:'Noto Serif TC',serif;font-size:44px;font-weight:900;color:var(--forest);line-height:1.1;font-variant-numeric:tabular-nums}
+.vil-num span{font-size:14px;color:var(--grey)}
+.vil-msg{font-size:16.5px;line-height:1.8;min-height:5.4em;margin:16px 0 8px;color:var(--ink)}
+.vil-ctl label{display:flex;justify-content:space-between;font-size:15px;font-weight:700;color:var(--forest)}
+.vil-ctl input{width:100%;accent-color:#2A4D3A;height:28px}
+.vil-ctl button{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:14.5px;padding:8px 14px;border:1px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer;margin-top:8px}
+.vil-ctl button:hover{background:var(--forest);color:#fff}
+.why h3,.ipis h3,.sdo h3{font-size:22px;margin:44px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:18px}
+.stats div{border-top:1px solid var(--line);padding-top:14px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.stats b{display:block;font-family:'Noto Serif TC',serif;font-size:50px;font-weight:900;color:var(--forest);line-height:1.05;font-variant-numeric:tabular-nums}
+.stats p{font-size:14.5px;line-height:1.7;color:var(--ink);margin-top:6px}
+.stats a{font-size:12.5px;color:var(--grey)}
+.gapline{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.gapline svg{display:block;width:100%;height:auto}
+.gapline svg text{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.gapline path.d{stroke-dasharray:520;stroke-dashoffset:520;transition:stroke-dashoffset 2.2s ease .2s}
+.gapline.in path.d{stroke-dashoffset:0}
+.gapline .lead{font-size:21px;line-height:1.8;color:var(--ink)}
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}
+.roles div{background:#F4F6F1;padding:18px 18px 20px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.roles b{display:block;font-family:'Noto Serif TC',serif;font-size:20px;color:var(--forest);margin-bottom:10px}
+.roles small{display:block;font-size:12px;color:var(--grey);letter-spacing:.08em;margin-top:10px}
+.roles .lost{font-size:15px;color:#6E7C74;background:linear-gradient(#9A3B2E,#9A3B2E) no-repeat 0 55%/0 1.5px;transition:background-size .9s ease .5s;display:inline}
+.roles.in .lost{background-size:100% 1.5px}
+.roles .keep{font-size:15.5px;font-weight:700;color:var(--ink);opacity:0;transition:opacity .8s ease 1.3s;display:block}
+.roles.in .keep{opacity:1}
+.proof{font-size:24px;font-weight:900;color:var(--forest);margin-top:26px}
+.q3{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:14px;counter-reset:q}
+.q3 li{counter-increment:q;border-top:3px solid var(--brass);padding-top:10px;font-size:17px}
+.q3 li::before{content:counter(q);display:block;font-style:italic;font-size:28px;color:var(--brass);line-height:1.1}
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.types div{border:1px solid var(--line);padding:16px 18px;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:14.5px;line-height:1.7}
+.types b{display:block;font-family:'Noto Serif TC',serif;font-size:19px;color:var(--forest)}
+.types small{display:block;color:var(--grey);font-size:13px;margin-top:6px}
+.sdo ul{list-style:none;font-size:16.5px}
+.sdo li{padding:11px 0;border-top:1px solid var(--line)}
+.sdo li b{color:var(--forest)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.gapline path.d{stroke-dashoffset:0;transition:none}.roles .lost{background-size:100% 1.5px;transition:none}.roles .keep{opacity:1;transition:none}}
+@media(max-width:820px){.vil,.gapline{grid-template-columns:1fr}.stats,.roles,.types{grid-template-columns:1fr 1fr}.q3{grid-template-columns:1fr}.stats b{font-size:40px}}
 .hidden{display:none}
 .who{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 22px}
 .who button{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15.5px;padding:10px 18px;border:1px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer;line-height:1.4}
@@ -169,7 +225,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
   <h1>你的 IP，強在哪裡？</h1>
   <p class="standfirst">30 題、約 6 分鐘，從六個構面找出你最強的兩項。作答與結果預設只留在你的瀏覽器；做完後你可以自己決定要不要傳給 Symcio。</p>
   <p class="byline">版本 v0.1　截至 2026-12-14　自評工具，非心理測驗</p>
-  <div class="mast-cta"><a class="btn" href="#quiz">開始作答</a> <a class="btn ghost" href="#triangle">先看 IP 價值三角</a></div>
+  <div class="mast-cta"><a class="btn" href="#quiz">開始作答</a> <a class="btn ghost" href="#why">為什麼是現在</a></div>
  </div>
  <div class="radar" aria-hidden="true">
   <svg viewBox="0 0 240 240" width="100%" role="img" aria-label="六構面示意圖">
@@ -184,8 +240,88 @@ footer b{color:var(--forest);letter-spacing:.3em}
  </div>
 </div></div>
 
+<section id="why" class="why"><div class="wrap">
+ <div class="ex-head"><span class="ex-no">1</span><h2>AI 奇點來了：為什麼都需要「品牌治理」</h2></div>
+ <p class="ex-sub">AI 讓「做出東西」變得便宜，卻沒有讓「被相信」變便宜。個人和企業現在都需要品牌治理，原因就在這個落差。先看一個小村莊。</p>
+
+ <div class="vil" id="vil">
+  <svg id="vil-svg" viewBox="0 0 600 262" role="img" aria-label="十家店的村莊：越多店改用 AI，有薪水的人越少，每家店的客人也變少"></svg>
+  <div class="vil-side">
+   <div class="vil-num" aria-live="polite">
+    <div><b id="vil-emp">30</b><span>位有薪水的同事</span></div>
+    <div><b id="vil-idx">100</b><span>全村的生意（原本是 100）</span></div>
+   </div>
+   <p class="vil-msg" id="vil-msg"></p>
+   <div class="vil-ctl">
+    <label for="vil-n">改用 AI 的店<span id="vil-nv">0 家</span></label>
+    <input type="range" id="vil-n" min="0" max="10" step="1" value="0">
+    <button type="button" id="vil-play">重播</button>
+   </div>
+  </div>
+ </div>
+ <p class="note">這是一個用來思考的故事，數字是示意，不是預測。但故事裡的壓力，已經在幾個行業留下數字。</p>
+
+ <h3>已經公開的四組數字</h3>
+ <div class="stats rv" id="stats">
+  <div><b data-count="21" data-suf="%">21%</b><p>ChatGPT 推出後八個月內，接案平台上寫作與程式類案件的刊登數減少的幅度。影像創作類少了 17%。</p><a href="https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2024.05420" target="_blank" rel="noopener">《Management Science》論文</a></div>
+  <div><b data-count="46" data-suf="%">46%</b><p>2026 年受訪的 549 位英國插畫師中，遇過客戶改用生成式 AI 的比例。</p><a href="https://ocula.com/magazine/art-news/almost-half-uk-illustrators-lost-work-ai-survey/" target="_blank" rel="noopener">英國插畫家協會調查，Ocula 報導</a></div>
+  <div><b data-count="40" data-suf=" 家">40 家</b><p>日本設計業 2026 年上半年的倒閉家數，其中 36 家員工不到 5 人。原因除了 AI，還有廣告與建商客戶不振。</p><a href="https://www.tsr-net.co.jp/data/detail/1203096_1527.html" target="_blank" rel="noopener">東京商工研究</a></div>
+  <div><b data-count="40" data-suf="%" data-pre="近 ">近 40%</b><p>全球就業中會受到 AI 影響的比例。</p><a href="https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity" target="_blank" rel="noopener">國際貨幣基金（IMF）</a></div>
+ </div>
+ <p class="note">這些數字說明特定行業已經感受到壓力，原因也不只 AI 一項。它們不代表村莊故事會全面發生。</p>
+
+ <h3>什麼是「奇點」</h3>
+ <div class="gapline rv" id="gapline">
+  <p class="lead">這裡說的奇點，是科技快到人跟不上的那一刻。做圖、寫字、剪片，AI 幾分鐘就完成。「做出東西」不再稀奇。稀奇的是別人信不信你，以及你拿不拿得出證據。</p>
+  <svg viewBox="0 0 420 230" role="img" aria-label="示意圖：做出東西的成本一路下降，被相信的成本沒有下降">
+   <line x1="40" y1="190" x2="400" y2="190" stroke="#E3E7E1" stroke-width="1.5"/><line x1="40" y1="20" x2="40" y2="190" stroke="#E3E7E1" stroke-width="1.5"/>
+   <path class="d" d="M40 52 C 150 54, 230 60, 400 58" fill="none" stroke="#2A4D3A" stroke-width="3.5"/>
+   <path class="d" d="M40 40 C 130 60, 190 150, 400 182" fill="none" stroke="#B8945F" stroke-width="3.5"/>
+   <text x="400" y="46" text-anchor="end" font-size="14" font-weight="700" fill="#2A4D3A">被相信的成本</text>
+   <text x="400" y="170" text-anchor="end" font-size="14" font-weight="700" fill="#8A6A36">做出東西的成本</text>
+   <text x="40" y="212" font-size="12.5" fill="#6E7C74">過去</text><text x="400" y="212" text-anchor="end" font-size="12.5" fill="#6E7C74">現在　示意圖，非實際數據</text>
+  </svg>
+ </div>
+
+ <h3>品牌治理，是幫你的名字管帳</h3>
+ <p class="ex-sub">把「你是誰、做什麼、說的話有沒有證據」整理成人和 AI 都查得到的紀錄。同一件事落在四種人身上，樣子不同。</p>
+ <div class="roles rv" id="roles">
+  <div><b>會計師</b><small>失去的</small><span class="lost">按工時計價的產出</span><small>剩下的</small><span class="keep">簽字責任與對證據的判斷</span></div>
+  <div><b>企業主</b><small>失去的</small><span class="lost">「投入 AI 就等於有競爭力」</span><small>剩下的</small><span class="keep">資源配置與內控設計</span></div>
+  <div><b>設計師</b><small>失去的</small><span class="lost">「我做得出來」的溢價</span><small>剩下的</small><span class="keep">知道該選哪一個，而且說得出理由</span></div>
+  <div><b>工程師</b><small>失去的</small><span class="lost">「寫得出來就有價值」</span><small>剩下的</small><span class="keep">節省與品質的可量化證明</span></div>
+ </div>
+ <p class="proof">四格最後都落在同一個詞：可證。</p>
+ <p class="ex-sub">一項無形資產要走到授權、融資或作價，得先答得出三個問題。品牌治理做的，就是平常把這三題的資料備好。</p>
+ <ol class="q3">
+  <li>這是誰的，主張得起來嗎。</li>
+  <li>值多少，用哪一套方法算的。</li>
+  <li>數字從哪裡來，追得回去嗎。</li>
+ </ol>
+</div></section>
+
+<section id="ipis" class="ipis"><div class="wrap">
+ <div class="ex-head"><span class="ex-no">2</span><h2>你的 IP，就是別人相信你的理由</h2></div>
+ <p class="ex-sub">這裡的 IP 指智慧財產，不是網路位址。它是創作、發明和商業標識形成的無形資產。</p>
+ <div class="types">
+  <div><b>著作權</b>文字、圖像、音樂、影片、角色設計<small>多數地區在創作完成時就受保護</small></div>
+  <div><b>商標</b>名稱與標誌<small>向主管機關申請註冊</small></div>
+  <div><b>專利</b>技術與設計<small>向主管機關申請</small></div>
+  <div><b>營業秘密</b>配方、名單、做法<small>靠保密措施維持</small></div>
+ </div>
+ <div class="two">
+  <div><p>在文創產業，IP 通常是一整組可以延伸的資產：角色、世界觀、標誌性的場景或主題曲。它可以授權、做成周邊、改編成影視或遊戲。</p><p style="margin-top:14px">個人也一樣。你的名字、作品和說話的方式加起來，就是你的 IP。AI 可以仿出風格，仿不出這些東西是你的，以及別人為什麼信你。</p></div>
+  <div class="sdo"><ul>
+   <li><b>留下創作證據。</b>草稿、檔案紀錄、時間戳記。</li>
+   <li><b>該申請的去申請。</b>商標和專利都要登記才有。</li>
+   <li><b>合作前寫清楚。</b>權利歸誰、授權範圍、分潤、期限。</li>
+  </ul></div>
+ </div>
+ <p class="note">以上是一般說明，不是法律意見。具體個案請諮詢律師。</p>
+</div></section>
+
 <section id="who"><div class="wrap">
- <div class="ex-head"><span class="ex-no">1</span><h2>你現在在哪個處境？</h2></div>
+ <div class="ex-head"><span class="ex-no">3</span><h2>你現在在哪個處境？</h2></div>
  <p class="ex-sub">選一個最像你的，看看這份自評能幫上什麼。以下故事是情境示意，不是真實個案。</p>
  <div class="who" role="tablist" aria-label="選擇你的身分">
   <button type="button" role="tab" aria-selected="true" data-who="creator">創作者、KOL、一人公司</button>
@@ -201,7 +337,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section id="triangle"><div class="wrap">
- <div class="ex-head"><span class="ex-no">2</span><h2>Symcio 怎麼看 IP：價值三角</h2></div>
+ <div class="ex-head"><span class="ex-no">4</span><h2>Symcio 怎麼看 IP：價值三角</h2></div>
  <p class="ex-sub">一個名字、一個角色或一個品牌值不值錢，我們看三件事。三件事是相乘，不是相加：只要一個角很弱，整體就會被拉下來。</p>
  <figure class="tri-photo">
   <img src="https://images.unsplash.com/photo-1785849382717-1ba311781f19?auto=format&fit=crop&w=1600&h=520&q=70" alt="台灣一條安靜的老街，兩旁是老房子與小店，有行人走過" loading="lazy" decoding="async" width="1600" height="520" onerror="this.parentNode.style.display='none'">
@@ -301,7 +437,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section id="quiz"><div class="wrap">
- <div class="ex-head"><span class="ex-no">3</span><h2>作答</h2></div>
+ <div class="ex-head"><span class="ex-no">5</span><h2>作答</h2></div>
  <p class="ex-sub">請依「最近一年的真實情況」作答，1＝完全不同意，5＝完全同意。沒有標準答案。</p>
  <div id="quizbox">
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -316,7 +452,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section id="result" class="hidden"><div class="wrap">
- <div class="ex-head"><span class="ex-no">4</span><h2>你的定位結果</h2></div>
+ <div class="ex-head"><span class="ex-no">6</span><h2>你的定位結果</h2></div>
  <div class="banner hidden" id="demo">這是範例作答，不是你的結果。</div>
  <p class="ex-sub">分數是你對自己的看法，只代表六個構面之間的相對高低。</p>
  <div class="top2" id="top2"></div>
@@ -353,15 +489,35 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </div></section>
 
 <section><div class="wrap">
- <div class="ex-head"><span class="ex-no">5</span><h2>這份問卷是什麼，不是什麼</h2></div>
+ <div class="ex-head"><span class="ex-no">7</span><h2>這份問卷是什麼，不是什麼</h2></div>
  <div class="two">
   <div><h3>是</h3><ul><li>幫你整理「我的 IP 目前靠什麼取信於人」的自評工具</li><li>六個構面：連結與感染力、專業深度、創作與表達、自律與一致性、商業敏感度、責任與風險意識</li><li>題目為原創，構念分類參考公有領域的 IPIP 題庫；不含任何商業測驗的題目</li></ul></div>
   <div><h3>不是</h3><ul><li>心理測驗。沒有信度與效度驗證，也沒有常模</li><li>評價、確信或認證；分數不代表 IP 的價值</li><li>聘用、診斷或對外排名的依據</li></ul></div>
  </div>
 </div></section>
 
+<section id="symcio" class="sdo"><div class="wrap">
+ <div class="ex-head"><span class="ex-no">8</span><h2>Symcio 做什麼，不做什麼</h2></div>
+ <p class="ex-sub">Symcio 提供量測與證據整理，不代做優化，也不保證成效。新媒體帶來聲量，BrandOS 把聲量留成紀錄，讓每一次曝光都沉澱為有證據的品牌資產。</p>
+ <div class="two">
+  <div><h3 style="margin-top:0">做的事</h3><ul>
+   <li><b>IP 定位自評。</b>免費，就是這一頁。找出最強的兩項，知道該先準備哪一種證據。</li>
+   <li><b>AI 可見度量測。</b>看你的品牌在 ChatGPT、Gemini 等 AI 的回答裡有沒有出現、被怎麼描述。</li>
+   <li><b>品牌證據整理。</b>把權屬、授權、收入與曝光紀錄整理成資料包，交給會計師、律師或評價機構使用。</li>
+   <li><b>持續監測。</b>用 BrandOS 定期追蹤這些數字的變化。</li>
+  </ul></div>
+  <div><h3 style="margin-top:0">不做的事</h3><ul>
+   <li><b>不出具確信、認證或估值。</b>正式意見由會計師與依法登錄的評價機構負責。</li>
+   <li><b>不代做優化，不賣曝光。</b>量測的人不該同時是把分數做高的人。</li>
+   <li><b>不發行、不交易任何代幣或碳權。</b></li>
+   <li><b>不保證成效。</b>量測告訴你現況，下一步由你決定。</li>
+  </ul></div>
+ </div>
+ <p class="note">想談量測或證據整理，寫信到 <a href="mailto:info@symcio.tw">info@symcio.tw</a>。</p>
+</div></section>
+
 <section><div class="wrap">
- <div class="ex-head"><span class="ex-no">6</span><h2>開源與系統整合</h2></div>
+ <div class="ex-head"><span class="ex-no">9</span><h2>開源與系統整合</h2></div>
  <p class="ex-sub">題目、計分規則與限制聲明放在同一個 JSON 檔：<a href="/ip/questionnaire.json" target="_blank" rel="noopener"><code>questionnaire.json</code></a>。其他系統可直接讀取並用相同規則計分。</p>
  <p class="note">開源授權尚未決定，確定後會在此公告；在那之前，請勿轉載或改作。</p>
 </div></section>
@@ -488,6 +644,32 @@ setWho('creator');
  if(!reduce&&'IntersectionObserver' in window){$('tri-hint').classList.add('pulse');
   new IntersectionObserver(function(es,ob){if(!es[0].isIntersecting||touched)return;ob.disconnect();
    set(PRE[0]);auto=setInterval(function(){if(touched)return;ai=(ai+1)%PRE.length;set(PRE[ai])},2600)},{threshold:.4}).observe(svg)}
+})();
+(function(){
+ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg';
+ var svg=$('vil-svg'),ORD=[0,6,3,9,1,7,4,2,8,5],shops=[],n=0,timer=0,touched=false;
+ function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+ for(var i=0;i<10;i++){var x=18+(i%5)*116,y=14+Math.floor(i/5)*128,g=el('g',{'class':'shop'},svg);
+  el('rect',{'class':'bb',x:x,y:y,width:92,height:7},g);var b=el('rect',{'class':'b',x:x,y:y,width:92,height:7},g);
+  el('rect',{'class':'h',x:x,y:y+16,width:92,height:52},g);var t=el('text',{'class':'t',x:x+46,y:y+48,'text-anchor':'middle'},g);t.textContent='AI';
+  for(var j=0;j<3;j++)el('circle',{cx:x+22+j*24,cy:y+84,r:7},g);shops.push({g:g,b:b})}
+ var MSG=['大家都有工作，也都在消費。十家店生意一樣好。','先改用 AI 的店成本變低，老闆很開心。','更多店跟進。被辭掉的同事沒了薪水，開始少上餐廳、少買衣服。','客人變少了，但每家店都覺得自己只是「省一點」。','每家店都省到了成本，全村的生意卻只剩原本的 '];
+ function draw(k){n=k;var emp=30-3*k,idx=Math.round(40+60*emp/30);
+  for(var i=0;i<10;i++){var on=ORD.indexOf(i)<k;shops[i].g.setAttribute('class','shop'+(on?' ai':''));shops[i].b.setAttribute('width',92*idx/100)}
+  $('vil-emp').textContent=emp;$('vil-idx').textContent=idx;$('vil-nv').textContent=k+' 家';$('vil-n').value=k;
+  $('vil-msg').textContent=k===0?MSG[0]:k<=3?MSG[1]:k<=6?MSG[2]:k<=9?MSG[3]:MSG[4]+idx+'。每個人都只是省一點，加起來卻是大家一起賺得更少。'}
+ function play(){clearInterval(timer);draw(0);if(reduce){draw(10);return}timer=setInterval(function(){if(n>=10){clearInterval(timer);return}draw(n+1)},850)}
+ $('vil-n').addEventListener('input',function(){touched=true;clearInterval(timer);draw(+this.value)});
+ $('vil-play').addEventListener('click',function(){touched=true;play()});
+ draw(0);
+ function count(b){var to=+b.getAttribute('data-count'),suf=b.getAttribute('data-suf')||'',pre=b.getAttribute('data-pre')||'',t0=0;
+  if(reduce)return;b.textContent=pre+'0'+suf;requestAnimationFrame(function f(t){if(!t0)t0=t;var q=Math.min(1,(t-t0)/1100);b.textContent=pre+Math.round(to*(1-Math.pow(1-q,3)))+suf;if(q<1)requestAnimationFrame(f)})}
+ var rv=document.querySelectorAll('.rv');
+ if(!('IntersectionObserver' in window)){rv.forEach(function(e){e.classList.add('in')});return}
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
+   if(e.target.id==='vil'){if(!touched)play();return}
+   e.target.classList.add('in');if(e.target.id==='stats')e.target.querySelectorAll('b[data-count]').forEach(count)})},{threshold:.35});
+ rv.forEach(function(e){io.observe(e)});io.observe($('vil'));
 })();
 var CONSENT_VERSION='2026-12-22-draft',isDemo=false,sent=false;
 var refM=/[?&]ref=([A-Za-z0-9_-]{1,64})(?:&|$)/.exec(location.search);
