@@ -47,3 +47,24 @@ export async function saveAdSpend(formData: FormData): Promise<void> {
   if (error) throw new Error(error.message);
   revalidatePath("/admin");
 }
+
+// IP 定位自評：依當事人要求刪除單筆，或刪除已過保存期限的資料
+export async function deleteIpAssessment(formData: FormData): Promise<void> {
+  assertAdmin();
+  const id = z.string().uuid().parse(formData.get("id"));
+  const sb = leadsSupabase();
+  if (!sb) throw new Error("supabase-not-configured");
+  const { error } = await sb.from("ip_self_assessments").delete().eq("id", id);
+  if (error) throw new Error(error.message);
+  revalidatePath("/admin/ip");
+}
+
+export async function purgeExpiredIpAssessments(): Promise<void> {
+  assertAdmin();
+  const sb = leadsSupabase();
+  if (!sb) throw new Error("supabase-not-configured");
+  const today = new Date().toISOString().slice(0, 10);
+  const { error } = await sb.from("ip_self_assessments").delete().lt("delete_after", today);
+  if (error) throw new Error(error.message);
+  revalidatePath("/admin/ip");
+}
