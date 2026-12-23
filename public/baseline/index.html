@@ -19,7 +19,7 @@
 {"@context":"https://schema.org","@type":"Organization","name":"BrandOS","url":"https://symcio.tw/baseline/","parentOrganization":{"@type":"Organization","name":"Symcio","url":"https://symcio.tw"},"email":"sall@symcio.tw","description":"品牌治理與 AI 可見度量測基礎設施。提供品牌 IP 估值前置證據整理、AIVI 可視度量測與品牌治理台帳服務。","areaServed":"TW","knowsAbout":["品牌估值","無形資產評價","ISO 10668","ISO 20671","AI 可見度","品牌治理"]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","name":"品牌IP估值前置檢核（對外識別基準表）","provider":{"@type":"Organization","name":"BrandOS"},"serviceType":"品牌IP估值前置證據整理與可估值就緒度初評","areaServed":"TW","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD","description":"免費初評：3 個工作天回覆可估值就緒度與 3 個待補缺口"}}
+{"@context":"https://schema.org","@type":"Service","name":"品牌IP估值前置檢核（對外識別基準表）","provider":{"@type":"Organization","name":"BrandOS"},"serviceType":"品牌IP估值前置證據整理與可估值就緒度初評","areaServed":"TW","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD","description":"免費初評：7–10 個工作天回覆可估值就緒度與 3 個待補缺口"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -262,7 +262,7 @@ footer a:hover{color:var(--brass)}
       </div>
       <div id="gaps"><b>最優先的缺口：</b><span id="gapList">完成左側自評後顯示</span></div>
       <a class="btn" style="width:100%;text-align:center;margin-top:22px" href="#baseline-form">送出基準表，換正式初評</a>
-      <p class="hint">本分數為自評參考，非評價結果、非評價報告。正式初評由 BrandOS 以公開資料複核後提供（免費、3 個工作天）。</p>
+      <p class="hint">本分數為自評參考，非評價結果、非評價報告。正式初評由 BrandOS 以公開資料複核後提供（免費、7–10 個工作天）。</p>
     </aside>
   </div>
 </div></section>
@@ -272,7 +272,7 @@ footer a:hover{color:var(--brass)}
   <div class="ex-head"><span class="ex-no">04</span><h2>從填表到可估值，三步</h2></div>
   <div class="steps">
     <div class="step"><span class="t">① 3 分鐘</span><span class="d">填寫下方對外識別基準表（自評分數自動附上）</span><span class="g">資料進入安全 CRM，不公開</span></div>
-    <div class="step"><span class="t">② 3 個工作天</span><span class="d">BrandOS 系統完成一致性檢核與 AI 可見度初測</span><span class="g">免費初評：就緒度複核＋ 3 個待補缺口</span></div>
+    <div class="step"><span class="t">② 7–10 個工作天</span><span class="d">BrandOS 系統完成一致性檢核與 AI 可見度初測</span><span class="g">免費初評：就緒度複核＋ 3 個待補缺口</span></div>
     <div class="step"><span class="t">③ 你決定</span><span class="d">零成本先補缺口，或啟動完整證據包與量測追蹤</span><span class="g">評價師可直接使用的底稿；評價報告由登錄評價機構出具</span></div>
   </div>
 </div></section>
@@ -320,9 +320,9 @@ footer a:hover{color:var(--brass)}
     </fieldset>
     <label class="consent"><input type="checkbox" name="gbaa_share_consent" value="同意">
       <span>（選填）我同意將本表單資料以<b>去識別化</b>方式分享予全球區塊鏈會計聯合會（GBAA），用於台灣品牌與無形資產產業資料庫之建置。</span></label>
-    <button class="btn" type="submit" style="width:100%;font-size:16.5px">送出基準表，取得免費初評（3 個工作天）</button>
+    <button class="btn" type="submit" style="width:100%;font-size:16.5px">送出基準表，取得免費初評（7–10 個工作天）</button>
     <p class="finehint">送出即表示同意 BrandOS 營運團隊依隱私權政策處理上述資料，僅用於初評回覆與相關服務通知，可隨時取消訂閱。</p>
-    <div id="form-msg">已收到您的基準表。初評將於 3 個工作天內寄至您的 Email。</div>
+    <div id="form-msg">已收到您的基準表。初評將於 7–10 個工作天內寄至您的 Email。</div>
   </form>
 </div></section>
 
@@ -455,7 +455,7 @@ document.getElementById("baselineForm").addEventListener("submit", async functio
     this.querySelectorAll("fieldset,button,.consent").forEach(el=>el.style.display="none");
   }catch(err){
     alert("送出失敗，請改以 Email 聯絡 sall@symcio.tw 或稍後再試。");
-    btn.disabled=false; btn.textContent="送出基準表，取得免費初評（3 個工作天）";
+    btn.disabled=false; btn.textContent="送出基準表，取得免費初評（7–10 個工作天）";
   }
 });
 </script>

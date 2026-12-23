@@ -22,7 +22,11 @@ export function TypeformEmbed() {
     const existing = document.querySelector<HTMLScriptElement>(
       'script[src*="embed.typeform.com/next"]',
     );
-    if (existing) return;
+    if (existing) {
+      // 由站內連結返回時，腳本已載入，需重新掛載
+      (window as unknown as { tf?: { load: () => void } }).tf?.load();
+      return;
+    }
 
     const script = document.createElement("script");
     script.src = "//embed.typeform.com/next/embed.js";
@@ -31,8 +35,9 @@ export function TypeformEmbed() {
   }, []);
 
   return (
+    <>
     <div
-      data-tf-live={FORM_ID}
+      data-tf-widget={FORM_ID}
       data-tf-opacity="100"
       data-tf-iframe-props={`title=Symcio Free Scan`}
       data-tf-transitive-search-params
@@ -40,5 +45,17 @@ export function TypeformEmbed() {
       className="min-h-[600px] w-full"
       style={{ height: "70vh" }}
     />
+    <p className="mt-3 text-xs text-muted">
+      表單沒有出現？
+      <a
+        href={`https://form.typeform.com/to/${FORM_ID}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-accent"
+      >
+        在新分頁開啟問卷
+      </a>
+    </p>
+    </>
   );
 }

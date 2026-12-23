@@ -57,7 +57,7 @@ export function FreeScanForm() {
           已收到
         </p>
         <h3 className="mt-2 text-2xl font-semibold text-ink">
-          掃描排程中,30 秒內寄出報告。
+          掃描排程中,3 天內寄出報告。
         </h3>
         <p className="mt-3 text-sm text-muted">
           請檢查信箱（含垃圾信夾）。沒收到請來信 info@symcio.tw。

@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   title: "定價方案 — Symcio BrandOS",
   description:
-    "Phase 1 診斷免費 · Phase 2 治理 NTD 30,000 起/月 · Phase 3 資產化客製。為有外銷、有品牌、缺合規資源的中小企業設計的三階段方案。",
+    "Phase 1 診斷免費 · Phase 2 治理 NTD 50,000 起/月 · Phase 3 資產化客製。為有外銷、有品牌、缺合規資源的中小企業設計的三階段方案。",
 };
 
 const PLANS = [
@@ -29,7 +29,7 @@ const PLANS = [
   },
   {
     name: "Phase 2 · 治理 Govern",
-    price: "NTD 30,000 起",
+    price: "NTD 50,000 起",
     period: "/月 · 月費制",
     tagline: "為外銷中小企業導入 ESG 內容自動化與資料治理。",
     items: [
