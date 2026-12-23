@@ -97,8 +97,17 @@ function extractFields(answers: TypeformAnswer[]): {
 } {
   const result: ReturnType<typeof extractFields> = {};
 
+  // 表單 ZZYlfK7A 的題目 ref 是 UUID，在這裡對應到欄位名稱
+  const KNOWN_REFS: Record<string, string> = {
+    "d9b01e47-8493-4184-942f-8cf947e18cb4": "company",
+    "61763f3f-f493-487c-8b35-13d625f4bb40": "brand_name",
+    "d8f5b18f-e3da-4586-8710-2622dafec4e5": "email",
+    "aa350654-2faf-40ff-95f9-f66504ce07d5": "industry",
+  };
+
   for (const a of answers) {
-    const ref = a.field.ref?.toLowerCase() ?? "";
+    const rawRef = a.field.ref?.toLowerCase() ?? "";
+    const ref = KNOWN_REFS[rawRef] ?? rawRef;
     const title = a.field.title?.toLowerCase() ?? "";
     const value =
       a.email ?? a.text ?? a.choice?.label ?? a.url ??

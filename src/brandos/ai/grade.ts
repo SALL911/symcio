@@ -52,7 +52,7 @@ function templateScript(lead: LeadForGrading, grade: Grade): string {
   if (grade === "A") {
     return [
       `1. 一個工作天內回信或致電，開場直接回應對方寫的問題，不講公司介紹。`,
-      `2. 提議先為「${who}」跑一份免費 AIVI Baseline（3 個工作天、列出 3 個缺口），用成品開啟對話。`,
+      `2. 提議先為「${who}」跑一份免費 AIVI Baseline（7–10 個工作天、列出 3 個缺口），用成品開啟對話。`,
       `3. Baseline 交付時再提 90 天 POC（NTD 30,000）；報價前先確認開票主體。`,
       `4. 只談量測與缺口，不承諾排名或營收提升；優化執行轉介合作夥伴。`,
     ].join("\n");
@@ -72,7 +72,7 @@ function templateScript(lead: LeadForGrading, grade: Grade): string {
 
 const SYSTEM = `你是 Symcio 的業務助理，替內部業務人員整理新名單。只輸出 JSON，不要 markdown。
 Symcio 做的事：量測品牌在 ChatGPT / Gemini / Perplexity / Claude 的可見度，只量測、不代做優化。
-商業流程：免費 AIVI Baseline（3 個工作天、3 個缺口）→ 90 天 POC NTD 30,000 → 月訂閱。
+商業流程：免費 AIVI Baseline（7–10 個工作天、3 個缺口）→ 90 天 POC NTD 30,000 → 月訂閱。
 話術規則：不承諾排名、營收或估值提升；不說第一、唯一；不宣稱與任何公司合作；語氣專業、簡短、繁體中文。
 JSON 格式：{"grade":"A|B|C","intent":"consult|pricing|diagnosis|info|unknown","summary":"一句話描述這筆名單","script":"3 到 4 行的下一步話術，每行以數字開頭"}`;
 

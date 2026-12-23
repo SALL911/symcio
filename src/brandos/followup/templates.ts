@@ -67,7 +67,7 @@ ${button("查看我的品牌結果", `${SITE}/audit?utm_source=email&utm_medium=
     subject: "需要一份完整的 AI 可見度基準報告嗎？",
     html: shell(
       `${hi}
-<p>如果你想要比免費診斷更完整的資料，我們可以為「${brand}」製作一份 AIVI Baseline：3 個工作天交付，列出 3 個最需要補的缺口，不收費。</p>
+<p>如果你想要比免費診斷更完整的資料，我們可以為「${brand}」製作一份 AIVI Baseline：7–10 個工作天交付，列出 3 個最需要補的缺口，不收費。</p>
 <p>有興趣的話，直接回覆這封信，告訴我們想量測的品牌名稱與主要競品即可。</p>
 <p>這是這個系列的最後一封信，之後不會再主動寄送。</p>`,
       p.unsubscribeUrl,

@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Symcio — BrandOS AI 基礎設施與 ESG AI 全識系統",
   description:
-    "為有外銷、有品牌、缺合規資源的中小企業設計。三階段流程 — 診斷 (BCI 免費)、治理 (ESG 內容自動化 30,000/月起)、資產化 (品牌估值 + DPP 合規)。",
+    "為有外銷、有品牌、缺合規資源的中小企業設計。三階段流程 — 診斷 (BCI 免費)、治理 (ESG 內容自動化 50,000/月起)、資產化 (品牌估值 + DPP 合規)。",
 };
 
 const STAGES = [
@@ -62,7 +62,7 @@ const PHASES = [
     code: "Phase 2",
     label: "治理",
     tagline: "月費制 · 持續交付",
-    pricing: "NTD 30,000 起",
+    pricing: "NTD 50,000 起",
     pricingNote: "/月 · 月費制",
     title: "ESG 內容自動化 + 資料治理",
     desc: "為有外銷、品牌、合規壓力的中小企業導入完整的數位治理與內容自動化系統。每月 30 則 ESG 自動內容,並接通 DPP 所需欄位結構。",
@@ -110,7 +110,7 @@ const PLANS = [
   },
   {
     name: "Phase 2 · 治理",
-    price: "NTD 30,000 起",
+    price: "NTD 50,000 起",
     period: "/月 · 月費制",
     items: [
       "30 則/月 ESG 自動內容",
