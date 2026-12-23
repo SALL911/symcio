@@ -4,10 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IP 定位自評｜30 題找出你的定位強項 — Symcio</title>
-<meta name="description" content="30 題、約 6 分鐘的個人 IP 定位自評：從連結、專業、創作、自律、商業、責任六個構面找出最強的兩項。結果預設只留在你的瀏覽器；你同意後才會傳送。">
+<meta name="description" content="AI 讓做出東西變便宜，被相信卻沒有。用可以拖拉的 IP 價值三角和 30 題自評，約 6 分鐘找出你的定位強項。適用創作者、企業、宮廟、商圈與活動團隊。結果預設只留在你的瀏覽器。">
 <link rel="canonical" href="https://symcio.tw/ip/">
 <meta property="og:title" content="IP 定位自評｜30 題找出你的定位強項 — Symcio">
-<meta property="og:description" content="約 6 分鐘，六個構面，結果預設只留在你的瀏覽器。試用版 v0.1。">
+<meta property="og:description" content="可以拖拉的 IP 價值三角，加上 30 題自評。約 6 分鐘，結果預設只留在你的瀏覽器。試用版 v0.1。">
+<meta property="og:url" content="https://symcio.tw/ip/"><meta property="og:site_name" content="Symcio"><meta name="twitter:card" content="summary">
 <meta property="og:type" content="website"><meta property="og:locale" content="zh_TW">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;600;700;900&display=swap" rel="stylesheet">
@@ -140,6 +141,19 @@ footer b{color:var(--forest);letter-spacing:.3em}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.gapline path.d{stroke-dashoffset:0;transition:none}.roles .lost{background-size:100% 1.5px;transition:none}.roles .keep{opacity:1;transition:none}}
 @media(max-width:820px){.vil,.gapline{grid-template-columns:1fr}.stats,.roles,.types{grid-template-columns:1fr 1fr}.q3{grid-template-columns:1fr}.stats b{font-size:40px}}
 .hidden{display:none}
+section[id]{scroll-margin-top:64px}
+.nav{gap:18px}
+.ver{white-space:nowrap;flex:none}
+.logo{flex:none}
+.toc{display:flex;gap:4px;margin:0 auto 0 18px;overflow-x:auto;scrollbar-width:none;font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;font-size:14px;color:var(--grey);text-decoration:none;padding:6px 10px;border-bottom:2px solid transparent;white-space:nowrap}
+.toc a:hover{color:var(--forest)}
+.toc a.on{color:var(--forest);font-weight:700;border-bottom-color:var(--brass)}
+.who-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn.busy{opacity:.7;cursor:progress}
+.btn.done{background:var(--sage);border-color:var(--sage);color:#fff;opacity:1}
+@media(max-width:820px){.toc{margin-left:6px}.toc a{padding:6px 8px;font-size:13.5px}.who button{font-size:14.5px;padding:9px 14px}}
 .who{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 22px}
 .who button{font-family:'Noto Sans TC','Noto Sans CJK TC',sans-serif;font-size:15.5px;padding:10px 18px;border:1px solid var(--forest);background:#fff;color:var(--forest);cursor:pointer;line-height:1.4}
 .who button[aria-selected=true]{background:var(--forest);color:#fff;font-weight:700}
@@ -216,7 +230,7 @@ footer b{color:var(--forest);letter-spacing:.3em}
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="https://symcio.tw">SYMCIO</a><span class="ver">試用版 v0.1</span></div></header>
+<header><div class="wrap nav"><a class="logo" href="https://symcio.tw">SYMCIO</a><nav class="toc" aria-label="本頁段落"><a href="#why">為什麼</a><a href="#ipis">你的 IP</a><a href="#who">處境</a><a href="#triangle">價值三角</a><a href="#quiz">作答</a><a href="#symcio">Symcio</a></nav><span class="ver">試用版 v0.1</span></div></header>
 
 <main>
 <div class="wrap masthead"><div class="mast-grid">
@@ -328,12 +342,16 @@ footer b{color:var(--forest);letter-spacing:.3em}
   <button type="button" role="tab" aria-selected="false" data-who="owner">中小企業主</button>
   <button type="button" role="tab" aria-selected="false" data-who="agency">設計公司、代理商</button>
   <button type="button" role="tab" aria-selected="false" data-who="brand">已有品牌或吉祥物的企業</button>
+  <button type="button" role="tab" aria-selected="false" data-who="temple">宮廟、信仰與地方文化</button>
+  <button type="button" role="tab" aria-selected="false" data-who="district">商圈、觀光與地方組織</button>
+  <button type="button" role="tab" aria-selected="false" data-who="events">活動公關、展覽與大型活動廠商</button>
   <button type="button" role="tab" aria-selected="false" data-who="other">其他</button>
  </div>
  <div class="story" aria-live="polite">
   <blockquote id="who-story"></blockquote>
   <div class="gain"><h3>這份自評能幫你</h3><p id="who-gain"></p></div>
  </div>
+ <div class="who-go"><a class="btn" href="#quiz">用這個身分開始作答</a> <a class="btn ghost" href="#triangle">先玩 IP 價值三角</a></div>
 </div></section>
 
 <section id="triangle"><div class="wrap">
@@ -579,7 +597,7 @@ function show(demo){
 }
 $('next').addEventListener('click',function(){if(step<order.length-1){step++;render();$('quiz').scrollIntoView()}else show(false)});
 $('prev').addEventListener('click',function(){if(step>0){step--;render();$('quiz').scrollIntoView()}});
-$('again').addEventListener('click',function(){sent=false;$('send').textContent='傳送我的結果';$('sendmsg').textContent='';$('s-agree').checked=false;syncSend();ans={};step=0;$('result').classList.add('hidden');render();$('quiz').scrollIntoView()});
+$('again').addEventListener('click',function(){sent=false;$('send').textContent='傳送我的結果';$('send').classList.remove('done','busy');$('sendmsg').textContent='';$('s-agree').checked=false;syncSend();ans={};step=0;$('result').classList.add('hidden');render();$('quiz').scrollIntoView()});
 $('csv').addEventListener('click',function(){
  var sc=compute(),rows=['item,construct,answer'];
  D.items.forEach(function(i){rows.push([i.id,i.construct,ans[i.id]].join(','))});
@@ -593,12 +611,21 @@ var WHO={
  owner:{s:'陳老闆做了二十五年的醬料，品牌在地方上人人知道。孩子準備接手，銀行和買家卻只看得到廠房和存貨。他知道品牌值錢，但帳上沒有這一筆。',g:'看清楚品牌現在靠什麼讓人信任。在傳承、融資或談價之前，知道該先補哪一塊證據。'},
  agency:{s:'Mia 的團隊幫品牌方做完一整套識別和吉祥物。結案那天，品牌方問：「這個以後值多少？」她答不出來。隔年，品牌方把預算拿去比價。',g:'在提案的第一次會議用這份自評打開話題，把「做設計」談成「建立資產」，讓品牌方留下來。'},
  brand:{s:'一家開了十年的烘焙坊，吉祥物印在包裝上、做成貼圖，也有廠商來問聯名。但授權給了誰、收過多少錢，沒有一張表說得清楚。有人出價想買品牌時，老闆不知道該怎麼開口。',g:'先看定位強項，再接上免費的前置檢核，盤點權屬和收入證據，為估值或出售做準備。'},
+ temple:{s:'一間香火兩百多年的宮廟，神尊的形象、廟徽和年度遶境，在地方上人人認得。文創商品、聯名和直播一年比一年多，圖是誰畫的、授權給了哪些廠商、收入怎麼入帳，卻散在不同委員和廠商手上。管理委員會一換屆，新的團隊就接不上。',g:'請主事者作答，先看清楚宮廟的名聲現在靠什麼讓人信任。再盤點形象、授權與活動紀錄，讓信仰資產不因人事更替而中斷。'},
+ district:{s:'一個商圈辦了十年的市集和節慶，累積了自己的名字、吉祥物和一群熟客。補助案一年一標，承辦的行銷公司換了，粉專、照片和合作店家名單也跟著被帶走。隔年，一切從頭來過。',g:'把商圈的名字、活動與合作關係當成大家共有的資產來看。知道哪些強項該留下紀錄，換了承辦單位也接得上。'},
+ events:{s:'阿哲的公司一年辦四十場活動，展覽、演唱會、宮廟慶典都做。每一場都把人聚起來了，結案報告裡卻只有人次和照片。主辦方問：「除了熱鬧，我們留下了什麼？」他答不出來，下一次只能再比價。',g:'用這份自評跟主辦方開場，把「辦一場活動」談成「累積一個 IP」。你服務的每個主辦方都可以先做一次，你帶來的人潮才會變成對方看得見的資產。'},
  other:{s:'不在上面幾種也沒關係。只要你有一個名字、一個角色或一個品牌，想知道別人為什麼相信它，這份自評就適用。',g:'用六分鐘整理出你目前最強的兩項，以及下一步該累積什麼。'}
 };
 function setWho(k){var w=WHO[k]||WHO.creator;$('who-story').textContent=w.s;$('who-gain').textContent=w.g;
  document.querySelectorAll('.who button').forEach(function(b){b.setAttribute('aria-selected',b.getAttribute('data-who')===k?'true':'false')})}
 document.querySelectorAll('.who button').forEach(function(b){b.addEventListener('click',function(){setWho(b.getAttribute('data-who'))})});
 setWho('creator');
+(function(){var links=document.querySelectorAll('.toc a');if(!links.length||!('IntersectionObserver' in window))return;
+ var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var a=map[e.target.id];if(!a)return;
+   links.forEach(function(x){x.classList.remove('on')});a.classList.add('on');
+   if(a.scrollIntoView&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-40})},{rootMargin:'-45% 0px -50% 0px'});
+ Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})})();
 (function(){
  var C=[210,233],V=[[210,40],[380,330],[40,330]],N=['影響力','變現力','穩定性'];
  var val=[60,60,60],shown=[0,0,0],raf=0,touched=false,auto=0,ai=0,locked=false,base=null;
@@ -681,14 +708,14 @@ $('send').addEventListener('click',function(){
  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){$('sendmsg').textContent='Email 格式不正確，請修改或留空。';return}
  var payload={answers:ans,consent:true,consent_version:CONSENT_VERSION,name:$('s-name').value.trim(),email:email,website:$('s-website').value};
  if(refM)payload.ref=refM[1];
- $('send').disabled=true;$('sendmsg').textContent='傳送中…';
+ $('send').disabled=true;$('send').classList.add('busy');$('send').classList.remove('done');$('send').textContent='傳送中…';$('sendmsg').textContent='';
  fetch('/api/ip-assessment',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
  .then(function(r){return r.json().catch(function(){return {ok:false}})})
  .then(function(j){
-  if(j&&j.ok){sent=true;$('sendmsg').textContent='已傳送，謝謝。要刪除請來信 sall@symcio.tw。';$('send').textContent='已傳送'}
-  else{$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()}
+  $('send').classList.remove('busy');if(j&&j.ok){sent=true;$('sendmsg').textContent='已傳送，謝謝。要刪除請來信 sall@symcio.tw。';$('send').textContent='已傳送 ✓';$('send').classList.add('done')}
+  else{$('send').textContent='再試一次';$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()}
  })
- .catch(function(){$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()});
+ .catch(function(){$('send').classList.remove('busy');$('send').textContent='再試一次';$('sendmsg').textContent='沒有傳送成功，你的結果仍在這個頁面上。可以稍後再試，或下載 CSV 寄給我們。';syncSend()});
 });
 if(location.hash==='#demo'){var ex=[4,4,5,2,4,4,3,5,2,4,3,4,4,2,5,3,4,3,2,4,3,2,4,3,3,5,3,1,5,3];D.items.forEach(function(it,i){ans[it.id]=ex[i]});step=order.length-1;isDemo=true;$('share').classList.add('hidden');render();show(true)}
 else render();
