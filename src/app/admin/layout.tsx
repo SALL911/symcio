@@ -24,6 +24,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             <Link href="/admin/ip" className="text-ink no-underline hover:text-accent">
               IP 自評
             </Link>
+            <Link href="/admin/members" className="text-ink no-underline hover:text-accent">
+              會員
+            </Link>
           </nav>
           <span className="ml-auto text-xs text-muted">內含個資，請勿截圖外流</span>
         </div>

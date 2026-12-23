@@ -1,8 +1,22 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { updateSession } from "@/lib/supabase/middleware";
 
-// 內部後台（/admin）以 HTTP Basic Auth 保護。
-// 未設定 ADMIN_USER / ADMIN_PASSWORD 時後台完全關閉（503），不會意外對外開放。
-export const config = { matcher: ["/admin/:path*"] };
+// 兩種保護，路徑互不重疊：
+//   1. 內部後台（/admin）以 HTTP Basic Auth 保護。
+//      未設定 ADMIN_USER / ADMIN_PASSWORD 時後台完全關閉（503），不會意外對外開放。
+//   2. 會員路徑（/member、/login、/signup，含 /en）更新登入狀態並做導向。
+//      公開行銷頁不在 matcher 內，不會多打一次 Supabase。
+export const config = {
+  matcher: [
+    "/admin/:path*",
+    "/member/:path*",
+    "/login",
+    "/signup",
+    "/en/member/:path*",
+    "/en/login",
+    "/en/signup",
+  ],
+};
 
 function safeEqual(a: string, b: string): boolean {
   // 固定時間比較，避免從回應時間猜出密碼
@@ -12,7 +26,12 @@ function safeEqual(a: string, b: string): boolean {
   return diff === 0;
 }
 
-export function middleware(req: NextRequest) {
+export async function middleware(req: NextRequest) {
+  if (!req.nextUrl.pathname.startsWith("/admin")) return updateSession(req);
+  return adminGate(req);
+}
+
+function adminGate(req: NextRequest) {
   const user = process.env.ADMIN_USER;
   const pass = process.env.ADMIN_PASSWORD;
   if (!user || !pass) {

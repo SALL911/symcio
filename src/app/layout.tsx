@@ -9,6 +9,9 @@ import { FunnelBeacon } from "@/components/FunnelBeacon";
 import { META_PIXEL_ID } from "@/brandos/meta/pixel";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { VisualMotion } from "@/components/VisualMotion";
+import { FloatingSocial } from "@/components/FloatingSocial";
+import { HtmlLang } from "@/components/HtmlLang";
+import { SAME_AS } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "Symcio — BrandOS AI 基礎設施與 ESG AI 全識系統",
@@ -39,10 +42,7 @@ const ORGANIZATION_SCHEMA = {
   url: "https://symcio.tw",
   description:
     "AI 品牌曝光量化方法論與工具集。跨四引擎觀察性指標,開源公開。",
-  sameAs: [
-    "https://github.com/sall911/symcio",
-    "https://discord.gg/jGWJr2Sd",
-  ],
+  sameAs: SAME_AS,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -81,6 +81,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <FunnelBeacon />
         <RevealOnScroll />
         <VisualMotion />
+        <HtmlLang />
         {children}
         {/* Meta Pixel noscript fallback。用 innerHTML 避免 React 對 <img> 自動 preload 造成 PageView 重複計算 */}
         <noscript
@@ -88,10 +89,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: `<img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1" />`,
           }}
         />
-        {/* Start of HubSpot Embed Code */}
+        <FloatingSocial />
+        {/* Start of HubSpot Embed Code — 帳號 244117180，與訂閱表單、會員同步同一個帳號 */}
         <Script
           id="hs-script-loader"
-          src="//js-na2.hs-scripts.com/245975397.js"
+          src="//js-na2.hs-scripts.com/244117180.js"
           strategy="afterInteractive"
           async
           defer

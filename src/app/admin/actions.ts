@@ -68,3 +68,17 @@ export async function purgeExpiredIpAssessments(): Promise<void> {
   if (error) throw new Error(error.message);
   revalidatePath("/admin/ip");
 }
+
+const MemberInput = z.object({ id: z.string().uuid() });
+
+/** 後台手動把一位會員重新同步到 HubSpot（例如 HubSpot 設定完成後補送）。 */
+export async function resyncMember(formData: FormData): Promise<void> {
+  assertAdmin();
+  const input = MemberInput.parse({ id: formData.get("id") });
+  const sb = leadsSupabase();
+  if (!sb) throw new Error("supabase-not-configured");
+  await sb.from("members").update({ crm_synced_at: null }).eq("id", input.id);
+  const { syncMemberById } = await import("@/lib/sync/member");
+  await syncMemberById(input.id);
+  revalidatePath("/admin/members");
+}

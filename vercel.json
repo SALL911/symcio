@@ -9,6 +9,10 @@
     {
       "path": "/api/cron/followups",
       "schedule": "7 1 * * *"
+    },
+    {
+      "path": "/api/cron/member-sync",
+      "schedule": "23 18 * * *"
     }
   ]
 }

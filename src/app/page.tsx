@@ -4,6 +4,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
+  alternates: { languages: { "zh-Hant": "/", en: "/en" } },
   title: "Symcio — BrandOS AI 基礎設施與 ESG AI 全識系統",
   description:
     "為有外銷、有品牌、缺合規資源的中小企業設計。三階段流程 — 診斷 (BCI 免費)、治理 (ESG 內容自動化 50,000/月起)、資產化 (品牌估值 + DPP 合規)。",

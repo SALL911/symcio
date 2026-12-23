@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 
 export const metadata: Metadata = {
   title: "GEO Entity Builder | Symcio BrandOS",
@@ -43,10 +44,11 @@ export default function EntityBuilderPage() {
           <Link href="/" className="font-mono text-sm font-medium no-underline">
             Symcio
           </Link>
-          <nav className="flex gap-5 text-sm text-muted">
+          <nav className="flex items-center gap-5 text-sm text-muted">
             <a href="/faq/" className="hover:text-accent no-underline">FAQ</a>
             <Link href="/pricing" className="hover:text-accent no-underline">定價</Link>
             <Link href="/about" className="hover:text-accent no-underline">關於</Link>
+            <LanguageSwitch tone="light" />
           </nav>
         </div>
       </header>
