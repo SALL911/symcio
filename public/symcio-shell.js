@@ -42,7 +42,7 @@
       key: "facebook",
       zh: "Facebook",
       en: "Facebook",
-      href: "https://www.facebook.com/Symcio.tw",
+      href: "https://www.facebook.com/symcioai",
       bg: "#1877F2",
       svg:
         '<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M13.5 21v-7.1h2.4l.4-2.900h-2.800V9.200c0-.8.2-1.4 1.4-1.400h1.500V5.200c-.3-.1-1.1-.2-2.1-.2-2.2 0-3.7 1.3-3.7 3.800V11H8.200v2.900h2.400V21h2.900z"/></svg>',
