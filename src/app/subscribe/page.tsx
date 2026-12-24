@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Script from "next/script";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 
 export const metadata: Metadata = {
   title: "訂閱 Symcio 全識週報｜品牌治理 × ESG AI",
@@ -32,10 +33,11 @@ export default function SubscribePage() {
           <Link href="/" className="font-mono text-sm font-medium no-underline">
             Symcio
           </Link>
-          <nav className="flex gap-5 text-sm text-muted">
+          <nav className="flex items-center gap-5 text-sm text-muted">
             <Link href="/tools/brand-check" className="hover:text-accent no-underline">健檢</Link>
             <a href="/faq/" className="hover:text-accent no-underline">FAQ</a>
             <Link href="/pricing" className="hover:text-accent no-underline">定價</Link>
+            <LanguageSwitch tone="light" />
           </nav>
         </div>
       </header>

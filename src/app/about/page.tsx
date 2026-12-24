@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { TypeformEmbed } from "@/components/TypeformEmbed";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 
 export const metadata: Metadata = {
+  alternates: { languages: { "zh-Hant": "/about", en: "/en/about" } },
   title: "關於 Symcio | BrandOS AI 基礎設施與 ESG AI",
   description:
     "Symcio 建立品牌治理到全識系統的 AI 基礎設施，以 BrandOS 四大模組與 ESG AI 三儀表板服務政府、媒體與金融決策。",
@@ -16,10 +18,11 @@ export default function AboutPage() {
           <Link href="/" className="font-mono text-sm font-medium no-underline">
             Symcio
           </Link>
-          <nav className="flex gap-5 text-sm text-muted">
+          <nav className="flex items-center gap-5 text-sm text-muted">
             <Link href="/tools/brand-check" className="hover:text-accent no-underline">健檢</Link>
             <a href="/faq/" className="hover:text-accent no-underline">FAQ</a>
             <Link href="/pricing" className="hover:text-accent no-underline">定價</Link>
+            <LanguageSwitch tone="light" />
           </nav>
         </div>
       </header>

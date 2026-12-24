@@ -13,10 +13,13 @@
  */
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
+import { localeOf } from "@/lib/i18n";
 
 const FORM_ID = "ZZYlfK7A";
 
 export function TypeformEmbed() {
+  const en = localeOf(usePathname() || "/") === "en";
   useEffect(() => {
     // Typeform's embed loader is idempotent — safe to add even if present
     const existing = document.querySelector<HTMLScriptElement>(
@@ -46,14 +49,14 @@ export function TypeformEmbed() {
       style={{ height: "70vh" }}
     />
     <p className="mt-3 text-xs text-muted">
-      表單沒有出現？
+      {en ? "Form not showing?" : "表單沒有出現？"}
       <a
         href={`https://form.typeform.com/to/${FORM_ID}`}
         target="_blank"
         rel="noopener noreferrer"
         className="text-accent"
       >
-        在新分頁開啟問卷
+        {en ? "Open the form in a new tab" : "在新分頁開啟問卷"}
       </a>
     </p>
     </>
