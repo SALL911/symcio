@@ -40,7 +40,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
     key: "facebook",
     label: "Facebook",
     labelEn: "Facebook",
-    href: "https://www.facebook.com/Symcio.tw",
+    href: "https://www.facebook.com/symcioai",
   },
   {
     key: "discord",
