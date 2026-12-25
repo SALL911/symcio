@@ -73,9 +73,9 @@ export function Footer() {
             <div className="flex items-center">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/symcio-logo-white.svg"
+                src="/symcio-owl.svg"
                 alt="Symcio"
-                className="h-8 w-auto"
+                className="h-10 w-auto"
               />
             </div>
             <p className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-[#A9C4B2]">

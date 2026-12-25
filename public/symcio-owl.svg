@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="132 132 760 760" role="img" aria-label="雪鴞標誌，橘色眼睛">
+<path d="M512 176C668 176 786 250 818 330Q842 400 842 492C842 704 704 830 512 884C320 830 182 704 182 492Q182 400 206 330C238 250 356 176 512 176Z" fill="#f2efe8"/>
+<path d="M512 884C320 830 182 704 182 492Q182 448 188 414C214 590 330 700 512 746C694 700 810 590 836 414Q842 448 842 492C842 704 704 830 512 884Z" fill="#cfcac0"/>
+<g transform="translate(378 512) scale(.9) translate(-378 -512)"><circle cx="378" cy="512" r="112" fill="#0b0b0b"/><circle cx="378" cy="512" r="88" fill="#f07d2e"/><circle cx="378" cy="512" r="50" fill="#0b0b0b"/><circle cx="398" cy="508" r="14" fill="#f2efe8"/></g><g transform="translate(646 512) scale(.9) translate(-646 -512)"><circle cx="646" cy="512" r="112" fill="#0b0b0b"/><circle cx="646" cy="512" r="88" fill="#f07d2e"/><circle cx="646" cy="512" r="50" fill="#0b0b0b"/><circle cx="666" cy="508" r="14" fill="#f2efe8"/></g>
+<g fill="#0b0b0b" transform="translate(512 0) scale(.96 1) translate(-512 -30)"><path d="M236 318C262 366 298 358 338 350C402 338 462 368 496 428C500 442 486 450 472 442C430 412 388 404 340 410C284 418 246 388 236 318Z"/><path transform="matrix(-1 0 0 1 1024 0)" d="M236 318C262 366 298 358 338 350C402 338 462 368 496 428C500 442 486 450 472 442C430 412 388 404 340 410C284 418 246 388 236 318Z"/></g>
+<path d="M452 540H572L512 660Z" fill="#f07d2e"/>
+<g fill="none" stroke="#0b0b0b" stroke-width="22" stroke-linejoin="miter">
+<path d="M458 720L512 752L566 720"/><path d="M476 780L512 802L548 780"/>
+</g>
+</svg>

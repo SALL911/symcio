@@ -48,9 +48,9 @@ export function Navigation() {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/symcio-logo-white.svg"
+            src="/symcio-owl.svg"
             alt="Symcio"
-            className="h-7 w-auto md:h-8"
+            className="h-9 w-auto md:h-10"
           />
         </Link>
 

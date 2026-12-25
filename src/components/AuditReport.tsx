@@ -491,13 +491,16 @@ function PdfContent({ result }: { result: ScoringResult }) {
       <div style={{ textAlign: "center", padding: "80px 0" }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/symcio-logo.svg"
+          src="/symcio-owl.svg"
           alt="Symcio"
           style={{
             height: 56,
             width: "auto",
             display: "inline-block",
             marginBottom: 16,
+            background: "#09170F",
+            borderRadius: 12,
+            padding: 8,
           }}
         />
         <div
